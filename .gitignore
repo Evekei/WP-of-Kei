@@ -1,0 +1,5 @@
+/examples_test/spacexpress/
+/examples_test/Subway game/*
+!/examples_test/Subway game/index.html
+!/examples_test/Subway game/src/
+!/examples_test/Subway game/styles/
