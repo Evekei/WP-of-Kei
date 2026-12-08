@@ -3,3 +3,9 @@
 !/examples_test/Subway game/index.html
 !/examples_test/Subway game/src/
 !/examples_test/Subway game/styles/
+
+/.portfolio-data/
+/static-release/site/
+/static-release/.export-*/
+__pycache__/
+.venv/

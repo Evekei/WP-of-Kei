@@ -4,9 +4,8 @@ import { resolve, dirname, join } from 'node:path';
 
 const frontend = fileURLToPath(new URL('../', import.meta.url));
 const examples = resolve(frontend, '../examples_test');
-const output = join(frontend, 'public', 'experiences');
-
-await rm(output, { recursive: true, force: true });
+const output = process.argv[2] || join(frontend, 'public', 'experiences');
+if (!process.argv[2]) await rm(output, { recursive: true, force: true });
 
 const projects = [
   ['Subway game', 'subway', ['index.html', 'styles', 'src']],
