@@ -1,0 +1,120 @@
+{
+  "case": "T05",
+  "status": "partial",
+  "first_ms": 36971.97359998245,
+  "complete_ms": 37052.314699976705,
+  "events": [
+    [
+      "stage",
+      28.541099978610873,
+      "searching"
+    ],
+    [
+      "stage",
+      19481.403499958105,
+      "answering"
+    ],
+    [
+      "delta",
+      36971.97359998245,
+      null
+    ],
+    [
+      "delta",
+      36978.86080003809,
+      null
+    ],
+    [
+      "delta",
+      36984.889399958774,
+      null
+    ],
+    [
+      "delta",
+      36988.736400031485,
+      null
+    ],
+    [
+      "delta",
+      36992.19160003122,
+      null
+    ],
+    [
+      "delta",
+      36995.828600018285,
+      null
+    ],
+    [
+      "delta",
+      37002.227999968454,
+      null
+    ],
+    [
+      "delta",
+      37009.84720000997,
+      null
+    ],
+    [
+      "complete",
+      37052.314699976705,
+      null
+    ]
+  ],
+  "stages": [
+    {
+      "route": "ordinary_http",
+      "rerank": false,
+      "query_count": 1,
+      "recall_ms": 77.84749998245388,
+      "score_ms": 0.01409999094903469,
+      "assembly_ms": 6.3937000231817365,
+      "pool": 39,
+      "scored": 0,
+      "parents": [
+        "1fff033be9f145c98eb30df763d305d5",
+        "53f5fe196ce04b7bae26ed2694d03f3f",
+        "57206d6ea7bc4a1da8580e7d1c46f99c"
+      ]
+    },
+    {
+      "route": "ordinary_http",
+      "rerank": true,
+      "query_count": 5,
+      "recall_ms": 138.5658000363037,
+      "score_ms": 18069.109899923205,
+      "assembly_ms": 10.99960005376488,
+      "pool": 86,
+      "scored": 86,
+      "parents": [
+        "1fff033be9f145c98eb30df763d305d5",
+        "53f5fe196ce04b7bae26ed2694d03f3f",
+        "6db4d82866584e21a719c38fe583bc23"
+      ]
+    }
+  ],
+  "model_calls": [
+    [
+      "rewrite",
+      1061.9363998994231
+    ],
+    [
+      "draft",
+      9822.269500000402
+    ],
+    [
+      "audit",
+      6291.623700060882
+    ],
+    [
+      "recheck",
+      1372.038200031966
+    ]
+  ],
+  "permitted_versions": 46,
+  "usage": [
+    {},
+    {},
+    {},
+    {}
+  ]
+}

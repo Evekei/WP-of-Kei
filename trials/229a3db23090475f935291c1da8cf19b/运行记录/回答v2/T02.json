@@ -1,0 +1,224 @@
+{
+  "case": "T02",
+  "result": {
+    "status": "partial",
+    "rows": [
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:2c8bfbe58c19f60eede3520f019e0dd883a8f5f16d4a6d89af7406456f24ec95"
+        ],
+        "该课件要求思考以下问题：如何进入国际市场？不同全球市场进入策略的优缺点是什么？"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:2c8bfbe58c19f60eede3520f019e0dd883a8f5f16d4a6d89af7406456f24ec95"
+        ],
+        "该课件要求思考以下问题：以什么方式细分全球市场以及如何细分？"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:2c8bfbe58c19f60eede3520f019e0dd883a8f5f16d4a6d89af7406456f24ec95"
+        ],
+        "该课件要求思考以下问题：考虑到企业自身差异和时机，你认为中国企业进入国际市场的主要进入策略是什么？并举例说明。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "facc734e7e2442f496916f41c8bcb53d:2c8bfbe58c19f60eede3520f019e0dd883a8f5f16d4a6d89af7406456f24ec95": [
+        {
+          "span_id": "S17",
+          "text": "2.How to enter the international markets?"
+        },
+        {
+          "span_id": "S18",
+          "text": "What are the advantages and"
+        },
+        {
+          "span_id": "S19",
+          "text": "disadvantages of different global market entry strategies?"
+        },
+        {
+          "span_id": "S20",
+          "text": "1.In what ways to segment the global market, and how?"
+        },
+        {
+          "span_id": "S22",
+          "text": "What do you think the main entry strategies Chinese enterprises use to enter"
+        },
+        {
+          "span_id": "S23",
+          "text": "international markets considering the variance of enterprise itself and timing."
+        },
+        {
+          "span_id": "S24",
+          "text": "Giving examples."
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "GM第一节课之后要求准备的内容",
+        "workshop的时间"
+      ],
+      "missing": [
+        "workshop的具体时间"
+      ],
+      "verdicts": {
+        "C1": "partial",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full"
+      },
+      "repaired": 0,
+      "added": 0,
+      "rejected_repairs": 1,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 6891,
+        "output_tokens": 520,
+        "total_tokens": 7411
+      },
+      "ms": 5728.7,
+      "response": {
+        "status": "partial",
+        "needs": [
+          "GM第一节课之后要求准备的内容",
+          "workshop的时间"
+        ],
+        "missing": [
+          "workshop的具体时间（证据中未提及）"
+        ],
+        "claims": [
+          {
+            "text": "在日期为2026/9/14的课件（Part II The Global Marketing Environment_202609.pdf，第42页）中，明确列出了“Prepare for next lecture”的任务。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S15"
+              }
+            ]
+          },
+          {
+            "text": "该课件要求思考以下问题：如何进入国际市场？不同全球市场进入策略的优缺点是什么？",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S17"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S18"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S19"
+              }
+            ]
+          },
+          {
+            "text": "该课件要求思考以下问题：以什么方式细分全球市场以及如何细分？",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S20"
+              }
+            ]
+          },
+          {
+            "text": "该课件要求思考以下问题：考虑到企业自身差异和时机，你认为中国企业进入国际市场的主要进入策略是什么？并举例说明。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S22"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S23"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S24"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 7430,
+        "output_tokens": 265,
+        "total_tokens": 7695
+      },
+      "ms": 3269.2,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "在日期为2026/9/14的课件（Part II The Global Marketing Environment_202609.pdf，第42页）中，列出了“Prepare for next lecture”的任务。",
+                "support": [
+                  {
+                    "evidence_id": "E1",
+                    "span_id": "S1"
+                  },
+                  {
+                    "evidence_id": "E1",
+                    "span_id": "S15"
+                  }
+                ]
+              }
+            ]
+          },
+          "C2": {
+            "status": "full",
+            "repairs": []
+          },
+          "C3": {
+            "status": "full",
+            "repairs": []
+          },
+          "C4": {
+            "status": "full",
+            "repairs": []
+          }
+        },
+        "additions": [],
+        "missing": [
+          "workshop的具体时间"
+        ]
+      }
+    },
+    {
+      "stage": "recheck",
+      "usage": {
+        "input_tokens": 768,
+        "output_tokens": 20,
+        "total_tokens": 788
+      },
+      "ms": 1775.0,
+      "response": {
+        "verdicts": {
+          "R1": "unsupported"
+        }
+      }
+    }
+  ],
+  "time_ms": 10774.0
+}

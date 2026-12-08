@@ -1,0 +1,268 @@
+{
+  "question": "Liu shixiong的那篇论文讲的是什么？",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344"
+        ],
+        "该论文的标题为《Advertising persuasion in China: Using Mandarin or Cantonese?》。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344"
+        ],
+        "论文的第一作者是 Shixiong Liu，其他作者包括 Xiaoshan Wen, Lina Wei 和 Weihong Zhao。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344"
+        ],
+        "研究旨在通过实验测试代言人口音（标准普通话与本地粤语）如何影响广告说服力，并考察产品涉入度（高或低）和广告诉求类型（理性或情感）的调节作用。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344"
+        ],
+        "结果显示，对于高涉入度产品，使用普通话而非粤语的广告能产生更高的说服力；而对于低涉入度产品，使用粤语而非普通话的广告能产生更高的说服力。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344"
+        ],
+        "此外，采用理性诉求的广告在使用普通话时比使用粤语时具有更高的说服力；而采用情感诉求的广告在使用粤语时比使用普通话时具有更高的说服力。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344": [
+        {
+          "span_id": "S1",
+          "text": "Advertising persuasion in China: Using Mandarin or Cantonese?"
+        },
+        {
+          "span_id": "S3",
+          "text": "Shixiong Liu a"
+        },
+        {
+          "span_id": "S4",
+          "text": ", Xiaoshan Wen a"
+        },
+        {
+          "span_id": "S5",
+          "text": ", Lina Wei a"
+        },
+        {
+          "span_id": "S6",
+          "text": ", Weihong Zhao b,"
+        },
+        {
+          "span_id": "S22",
+          "text": "Using Chinese samples, this"
+        },
+        {
+          "span_id": "S23",
+          "text": "study experimentally tests how a spokesperson's accents (standard Mandarin accent and local Cantonese"
+        },
+        {
+          "span_id": "S24",
+          "text": "accent) influence advertising persuasion across different product involvements (high- or low-involvement"
+        },
+        {
+          "span_id": "S25",
+          "text": "products) and different advertising appeals (rational or emotional ads)."
+        },
+        {
+          "span_id": "S26",
+          "text": "The results show that ads promoting"
+        },
+        {
+          "span_id": "S27",
+          "text": "high (low)-involvement products will produce higher persuasion when the ads use Mandarin (Cantonese)"
+        },
+        {
+          "span_id": "S28",
+          "text": "rather than Cantonese (Mandarin)."
+        },
+        {
+          "span_id": "S29",
+          "text": "In addition, ads with rational (emotional) appeals will result in higher"
+        },
+        {
+          "span_id": "S30",
+          "text": "persuasion when presented in Mandarin (Cantonese) rather than Cantonese (Mandarin)."
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "论文标题",
+        "作者信息",
+        "研究主题/目的",
+        "研究方法",
+        "主要发现"
+      ],
+      "missing": [],
+      "missing_unverified": false,
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full",
+        "C5": "full",
+        "C6": "full"
+      },
+      "omitted": {
+        "C6": "background"
+      },
+      "repaired": 0,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "stages": [
+    {
+      "status": "answered",
+      "needs": [
+        "论文标题",
+        "作者信息",
+        "研究主题/目的",
+        "研究方法",
+        "主要发现"
+      ],
+      "missing": [],
+      "claims": [
+        {
+          "text": "该论文的标题为《Advertising persuasion in China: Using Mandarin or Cantonese?》。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "论文的第一作者是 Shixiong Liu，其他作者包括 Xiaoshan Wen, Lina Wei 和 Weihong Zhao。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S3"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S4"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S6"
+            }
+          ]
+        },
+        {
+          "text": "研究旨在通过实验测试代言人口音（标准普通话与本地粤语）如何影响广告说服力，并考察产品涉入度（高或低）和广告诉求类型（理性或情感）的调节作用。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S22"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S23"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S24"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S25"
+            }
+          ]
+        },
+        {
+          "text": "结果显示，对于高涉入度产品，使用普通话而非粤语的广告能产生更高的说服力；而对于低涉入度产品，使用粤语而非普通话的广告能产生更高的说服力。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S26"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S27"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S28"
+            }
+          ]
+        },
+        {
+          "text": "此外，采用理性诉求的广告在使用普通话时比使用粤语时具有更高的说服力；而采用情感诉求的广告在使用粤语时比使用普通话时具有更高的说服力。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S29"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S30"
+            }
+          ]
+        },
+        {
+          "text": "该研究发表于 Journal of Business Research，2013年，页码范围为2383-2389。",
+          "support": [
+            {
+              "evidence_id": "E11",
+              "span_id": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verdicts": {
+        "C1": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C2": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C3": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C4": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C5": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C6": {
+          "status": "full",
+          "role": "background"
+        }
+      },
+      "additions": [],
+      "missing": []
+    }
+  ],
+  "seconds": 10.94
+}

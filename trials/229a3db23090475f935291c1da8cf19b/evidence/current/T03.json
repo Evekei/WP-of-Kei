@@ -1,0 +1,313 @@
+{
+  "question": "大数据的成绩评定方式是怎么样的？有什么作业？",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "总评成绩由平时成绩（40%）和期末闭卷考试成绩（60%）组成。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "平时成绩包括考勤（5%）、平时作业（20%）和课程大作业成绩（15%）。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9",
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "课程设有“课程大作业”，占总评成绩的15%，要求以团队形式完成，小组人数为5–7人。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "课程大作业的主题涉及各种行业具体问题或典型数据挖掘任务，可参考Kaggle.com、和鲸社区及企业大数据比赛。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "课程大作业的提交物包括预计10分钟左右的团队汇报和大作业技术报告。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "课程大作业要求小组成员各司其职，负责收集数据与资料、软件技能应用、制作PPT和汇报、撰写技术报告，并在报告中写明各人员工作贡献。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9": [
+        {
+          "span_id": "S3",
+          "text": "‣ 总评成绩 = 平时成绩 (40%) + 期末闭卷考试成绩 (60%)"
+        },
+        {
+          "span_id": "S4",
+          "text": "‣ 平时成绩包括："
+        },
+        {
+          "span_id": "S5",
+          "text": "• 考勤 (5%)"
+        },
+        {
+          "span_id": "S6",
+          "text": "• 平时作业 (20%)"
+        },
+        {
+          "span_id": "S7",
+          "text": "• 课程大作业成绩 (15%)"
+        }
+      ],
+      "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e": [
+        {
+          "span_id": "S4",
+          "text": "• 小组人数要求：5 – 7 人"
+        },
+        {
+          "span_id": "S1",
+          "text": "• 主题：各种行业具体问题、典型数据挖掘任务(可参考"
+        },
+        {
+          "span_id": "S2",
+          "text": "Kaggle.com, 和鲸社区，JD/阿里等公司大数据比赛)"
+        },
+        {
+          "span_id": "S3",
+          "text": "• 提交：团队汇报 (预计10分钟左右) ，大作业技术报告"
+        },
+        {
+          "span_id": "S5",
+          "text": "• 小组成员各司其职"
+        },
+        {
+          "span_id": "S6",
+          "text": "‣ 收集数据与资料/行业问题、软件技能、做ppt和汇报、"
+        },
+        {
+          "span_id": "S7",
+          "text": "做技术报告"
+        },
+        {
+          "span_id": "S8",
+          "text": "‣ 在报告写明各人员工作贡献；"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "大数据课程的成绩评定方式",
+        "大数据课程的作业类型"
+      ],
+      "missing": [],
+      "missing_unverified": false,
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full",
+        "C5": "full",
+        "C6": "full",
+        "C7": "full",
+        "C8": "unsupported"
+      },
+      "omitted": {
+        "C3": "duplicate",
+        "C8": "off_topic"
+      },
+      "repaired": 0,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "stages": [
+    {
+      "status": "answered",
+      "needs": [
+        "大数据课程的成绩评定方式",
+        "大数据课程的作业类型"
+      ],
+      "missing": [],
+      "claims": [
+        {
+          "text": "总评成绩由平时成绩（40%）和期末闭卷考试成绩（60%）组成。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S3"
+            }
+          ]
+        },
+        {
+          "text": "平时成绩包括考勤（5%）、平时作业（20%）和课程大作业成绩（15%）。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S4"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S7"
+            }
+          ]
+        },
+        {
+          "text": "课程设有“平时作业”，占总评成绩的20%。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S6"
+            }
+          ]
+        },
+        {
+          "text": "课程设有“课程大作业”，占总评成绩的15%，要求以团队形式完成，小组人数为5–7人。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S7"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S4"
+            }
+          ]
+        },
+        {
+          "text": "课程大作业的主题涉及各种行业具体问题或典型数据挖掘任务，可参考Kaggle.com、和鲸社区及企业大数据比赛。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S1"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S2"
+            }
+          ]
+        },
+        {
+          "text": "课程大作业的提交物包括预计10分钟左右的团队汇报和大作业技术报告。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S3"
+            }
+          ]
+        },
+        {
+          "text": "课程大作业要求小组成员各司其职，负责收集数据与资料、软件技能应用、制作PPT和汇报、撰写技术报告，并在报告中写明各人员工作贡献。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S7"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S8"
+            }
+          ]
+        },
+        {
+          "text": "大纲规定的实验环节包括：实验1（数据预处理）、实验2（关联分析）、实验3（决策树）、实验4（贝叶斯分类）、实验5（支持向量机）和实验7（聚类）。",
+          "support": [
+            {
+              "evidence_id": "E6",
+              "span_id": "S4"
+            },
+            {
+              "evidence_id": "E6",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E6",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E6",
+              "span_id": "S7"
+            },
+            {
+              "evidence_id": "E6",
+              "span_id": "S8"
+            },
+            {
+              "evidence_id": "E6",
+              "span_id": "S9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verdicts": {
+        "C1": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C2": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C3": {
+          "status": "full",
+          "role": "duplicate"
+        },
+        "C4": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C5": {
+          "status": "full",
+          "role": "essential"
+        },
+        "C6": {
+          "status": "full",
+          "role": "essential"
+        },
+        "C7": {
+          "status": "full",
+          "role": "essential"
+        },
+        "C8": {
+          "status": "unsupported",
+          "role": "off_topic"
+        }
+      },
+      "additions": [],
+      "missing": []
+    }
+  ],
+  "seconds": 11.11
+}

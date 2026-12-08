@@ -1,0 +1,308 @@
+{
+  "case": "T06",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:c1c36243a7c6a00cb7c898ff5d4e5e0b53822bd25a4669aa52fa7f6c3c2f0a0f",
+          "77f4fe2ead64489ab49b2530e1cd8457:919953ca51b6dbf43a252876ed56d40068e489102ad0a575f6988cdc9d52761f"
+        ],
+        "数字金融资料中提到的北大创业咖啡馆是“一八九八咖啡馆”。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:1056893cdb2bbe395a853b7688b0c67f83e77365e4a5f398083751b9b1033d74"
+        ],
+        "该咖啡馆的董事长是杨勇。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:1056893cdb2bbe395a853b7688b0c67f83e77365e4a5f398083751b9b1033d74"
+        ],
+        "杨勇是北京大学金融数学系97级本科校友。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:f1c2bbf969d51131e6e5b9cd051a2424eca78ea322c4b7c3d2a18827dee29cc7",
+          "77f4fe2ead64489ab49b2530e1cd8457:c1c36243a7c6a00cb7c898ff5d4e5e0b53822bd25a4669aa52fa7f6c3c2f0a0f"
+        ],
+        "一八九八咖啡馆是由北京大学200位校友企业家、创业者依托北京大学校友创业联合会联合创建的。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:c1c36243a7c6a00cb7c898ff5d4e5e0b53822bd25a4669aa52fa7f6c3c2f0a0f"
+        ],
+        "该咖啡馆是国内首家校友创业主题咖啡馆。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:c1c36243a7c6a00cb7c898ff5d4e5e0b53822bd25a4669aa52fa7f6c3c2f0a0f"
+        ],
+        "其命名“一八九八”是为了纪念北京大学的诞生。"
+      ],
+      [
+        [
+          "77f4fe2ead64489ab49b2530e1cd8457:919953ca51b6dbf43a252876ed56d40068e489102ad0a575f6988cdc9d52761f"
+        ],
+        "在数字金融语境下，2014年被称为中国众筹元年，北大一八九八咖啡馆带动了中国式众筹的兴起。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "77f4fe2ead64489ab49b2530e1cd8457:c1c36243a7c6a00cb7c898ff5d4e5e0b53822bd25a4669aa52fa7f6c3c2f0a0f": [
+        {
+          "span_id": "S1",
+          "text": "一八九八咖啡"
+        },
+        {
+          "span_id": "S6",
+          "text": "友创业联合会联合创建的，是国内首家校友创业主题咖啡馆，之所以以‘一八九八’"
+        },
+        {
+          "span_id": "S7",
+          "text": "来命名，是为了纪念北京大学的诞生。”"
+        }
+      ],
+      "77f4fe2ead64489ab49b2530e1cd8457:919953ca51b6dbf43a252876ed56d40068e489102ad0a575f6988cdc9d52761f": [
+        {
+          "span_id": "S3",
+          "text": "2014年——将成为中国众筹元年，北大一八九八咖啡馆带动中国式众筹的兴"
+        }
+      ],
+      "77f4fe2ead64489ab49b2530e1cd8457:1056893cdb2bbe395a853b7688b0c67f83e77365e4a5f398083751b9b1033d74": [
+        {
+          "span_id": "S1",
+          "text": "一八九八咖啡馆董事长、北京大学金融数学系97级本科校友杨勇说，它的魅力"
+        }
+      ],
+      "77f4fe2ead64489ab49b2530e1cd8457:f1c2bbf969d51131e6e5b9cd051a2424eca78ea322c4b7c3d2a18827dee29cc7": [
+        {
+          "span_id": "S1",
+          "text": "“一八九八咖啡馆是由北京大学2〇〇位校友企业家、创业者依托北京大学校"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "数字金融资料中提到的北大创业咖啡馆是谁"
+      ],
+      "missing": [],
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "partial",
+        "C5": "full",
+        "C6": "full",
+        "C7": "full"
+      },
+      "repaired": 1,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 3392,
+        "output_tokens": 526,
+        "total_tokens": 3918
+      },
+      "ms": 5253.1,
+      "response": {
+        "status": "answered",
+        "needs": [
+          "数字金融资料中提到的北大创业咖啡馆是谁"
+        ],
+        "missing": [],
+        "claims": [
+          {
+            "text": "数字金融资料中提到的北大创业咖啡馆是“一八九八咖啡馆”。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S3"
+              }
+            ]
+          },
+          {
+            "text": "该咖啡馆的董事长是杨勇。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "杨勇是北京大学金融数学系97级本科校友。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "一八九八咖啡馆是由北京大学200位校友企业家、创业者依托北京大学校友创业联合会联合创建的。",
+            "support": [
+              {
+                "evidence_id": "E5",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "该咖啡馆是国内首家校友创业主题咖啡馆。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S6"
+              }
+            ]
+          },
+          {
+            "text": "其命名“一八九八”是为了纪念北京大学的诞生。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S7"
+              }
+            ]
+          },
+          {
+            "text": "在数字金融语境下，2014年被称为中国众筹元年，北大一八九八咖啡馆带动了中国式众筹的兴起。",
+            "support": [
+              {
+                "evidence_id": "E7",
+                "span_id": "S3"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 3958,
+        "output_tokens": 504,
+        "total_tokens": 4462
+      },
+      "ms": 4224.1,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S3"
+              }
+            ]
+          },
+          "C2": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              }
+            ]
+          },
+          "C3": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              }
+            ]
+          },
+          "C4": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "一八九八咖啡馆是由北京大学200位校友企业家、创业者依托北京大学校友创业联合会联合创建的。",
+                "support": [
+                  {
+                    "evidence_id": "E5",
+                    "span_id": "S1"
+                  },
+                  {
+                    "evidence_id": "E2",
+                    "span_id": "S6"
+                  }
+                ]
+              }
+            ]
+          },
+          "C5": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S6"
+              }
+            ]
+          },
+          "C6": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S7"
+              }
+            ]
+          },
+          "C7": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E7",
+                "span_id": "S3"
+              }
+            ]
+          }
+        },
+        "additions": [],
+        "missing": []
+      }
+    },
+    {
+      "stage": "recheck",
+      "usage": {
+        "input_tokens": 896,
+        "output_tokens": 20,
+        "total_tokens": 916
+      },
+      "ms": 972.4,
+      "response": {
+        "verdicts": {
+          "R1": "full"
+        }
+      }
+    }
+  ],
+  "time_ms": 10450.9
+}

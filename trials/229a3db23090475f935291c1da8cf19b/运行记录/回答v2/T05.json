@@ -1,0 +1,439 @@
+{
+  "case": "T05",
+  "result": {
+    "status": "partial",
+    "rows": [
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:463635dec3e997834cbed09b79d540048bbdbf8e3a4f6c3dcca1a72398738e0b"
+        ],
+        "社会心理学存在“心理学的社会心理学”和“社会学的社会心理学”两种不同的说法。"
+      ],
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:964e273db945ef58e2f35009da2609e0e66aeda29e9a12cc8d37e0288a1b20ca"
+        ],
+        "社会心理学的理论视角包括社会文化视角、进化论视角、社会学习视角和社会认知视角。"
+      ],
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:463635dec3e997834cbed09b79d540048bbdbf8e3a4f6c3dcca1a72398738e0b"
+        ],
+        "社会学的社会心理学采用社会学方法，研究个人与个人之间、组织机构与个人之间、正式组织与非正式组织之间的交往。"
+      ],
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:8cedaa9e9b695a01a5020794ea31c4cd2a532daa4d9bd3c6e34aa9c27b10e3c9"
+        ],
+        "进化论视角认为人类的社会行为根源于生理、心理上的先天倾向，这种倾向曾经帮助祖先存活及繁衍。"
+      ],
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:5c184c948a9f6ab92cef1d70c2c2e0fa018816e75f4f27b4cc9e6a788cf849e5"
+        ],
+        "社会学习视角认为个体的社会行为是受过去的奖惩学习经历所驱动的。"
+      ],
+      [
+        [
+          "1fff033be9f145c98eb30df763d305d5:14c5acf37b469c935d7afb3f62455254c75a935df6893dff0e0255641249441a"
+        ],
+        "社会认知视角下，Tang et al. (2022) 的研究指出个体的道德注意力水平决定了其对亲组织不道德行为的关注点（非道德性质或亲组织性质），进而影响情感反应（厌恶或欣赏）和举动。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "1fff033be9f145c98eb30df763d305d5:463635dec3e997834cbed09b79d540048bbdbf8e3a4f6c3dcca1a72398738e0b": [
+        {
+          "span_id": "S5",
+          "text": "• 在社会心理学内部，就存在所谓的“心理学的社会心理学”和“社会学的社"
+        },
+        {
+          "span_id": "S6",
+          "text": "会心理学”两种不同的说法。"
+        },
+        {
+          "span_id": "S10",
+          "text": "Ø社会学的社会心理学，则采用社会学方法，"
+        },
+        {
+          "span_id": "S11",
+          "text": "“研究不同水平"
+        },
+        {
+          "span_id": "S12",
+          "text": "的交往，即个人与个人之间、组织机构与个人之间、正式组"
+        },
+        {
+          "span_id": "S13",
+          "text": "织与非正式组织之间的交往。"
+        }
+      ],
+      "1fff033be9f145c98eb30df763d305d5:964e273db945ef58e2f35009da2609e0e66aeda29e9a12cc8d37e0288a1b20ca": [
+        {
+          "span_id": "S1",
+          "text": "社会心理学的理论视角"
+        },
+        {
+          "span_id": "S2",
+          "text": "• 社会文化视角"
+        },
+        {
+          "span_id": "S3",
+          "text": "• 进化论视角"
+        },
+        {
+          "span_id": "S4",
+          "text": "• 社会学习视角"
+        },
+        {
+          "span_id": "S5",
+          "text": "• 社会认知视角"
+        }
+      ],
+      "1fff033be9f145c98eb30df763d305d5:8cedaa9e9b695a01a5020794ea31c4cd2a532daa4d9bd3c6e34aa9c27b10e3c9": [
+        {
+          "span_id": "S2",
+          "text": "• 进化论视角：认为人类的社会行为根源于生理、"
+        },
+        {
+          "span_id": "S3",
+          "text": "心理上的先天倾向，这种倾向曾经帮助我们的"
+        },
+        {
+          "span_id": "S4",
+          "text": "祖先存活及繁衍。"
+        }
+      ],
+      "1fff033be9f145c98eb30df763d305d5:5c184c948a9f6ab92cef1d70c2c2e0fa018816e75f4f27b4cc9e6a788cf849e5": [
+        {
+          "span_id": "S2",
+          "text": "• 社会学习视角：认为个体的社会行为是受过去"
+        },
+        {
+          "span_id": "S3",
+          "text": "的奖惩学习经历所驱动的（Allport 1924，Hull"
+        },
+        {
+          "span_id": "S4",
+          "text": "1934）。"
+        }
+      ],
+      "1fff033be9f145c98eb30df763d305d5:14c5acf37b469c935d7afb3f62455254c75a935df6893dff0e0255641249441a": [
+        {
+          "span_id": "S1",
+          "text": "个体的道德注意力水平的高低决定了个体是选择性"
+        },
+        {
+          "span_id": "S2",
+          "text": "关注这一行为的非道德性质，亦或是选择性关注这"
+        },
+        {
+          "span_id": "S3",
+          "text": "一行为的亲组织性质，从而影响了个体对这种行为"
+        },
+        {
+          "span_id": "S4",
+          "text": "的情感反应（厌恶或是欣赏），最终影响个体的举"
+        },
+        {
+          "span_id": "S5",
+          "text": "动（对行为实施者的排斥或是帮助）"
+        },
+        {
+          "span_id": "S6",
+          "text": "u 如何看待具有双面性质的事件？"
+        },
+        {
+          "span_id": "S7",
+          "text": "例如，其他人的亲组织不道德行为？"
+        },
+        {
+          "span_id": "S8",
+          "text": "（Tang et al.,2022)"
+        },
+        {
+          "span_id": "S9",
+          "text": "社会认知视角"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "社会心理学的不同视角",
+        "提到的情绪相关实验"
+      ],
+      "missing": [
+        "提到的那个情绪相关的实验的具体描述"
+      ],
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "partial",
+        "C4": "unsupported"
+      },
+      "repaired": 0,
+      "added": 4,
+      "rejected_repairs": 2,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 2985,
+        "output_tokens": 519,
+        "total_tokens": 3504
+      },
+      "ms": 5029.5,
+      "response": {
+        "status": "answered",
+        "needs": [
+          "社会心理学的不同视角",
+          "提到的情绪相关实验"
+        ],
+        "missing": [],
+        "claims": [
+          {
+            "text": "社会心理学存在“心理学的社会心理学”和“社会学的社会心理学”两种不同的说法。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S5"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S6"
+              }
+            ]
+          },
+          {
+            "text": "社会心理学的理论视角包括社会文化视角、进化论视角、社会学习视角和社会认知视角。",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S3"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S4"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S5"
+              }
+            ]
+          },
+          {
+            "text": "课件中未提及具体的情绪相关实验，仅在社会文化视角下列举了“中国人‘坐月子’的风俗”等文化现象作为例子。",
+            "support": [
+              {
+                "evidence_id": "E4",
+                "span_id": "S7"
+              }
+            ]
+          },
+          {
+            "text": "在《社会心理学 3社会中的自我课件》第16页提到了Schachter（1964）关于为激发状态寻找解释的观点，但未描述具体实验过程。",
+            "support": [
+              {
+                "evidence_id": "E6",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E6",
+                "span_id": "S2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 3519,
+        "output_tokens": 1034,
+        "total_tokens": 4553
+      },
+      "ms": 8889.6,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "full"
+          },
+          "C2": {
+            "status": "full"
+          },
+          "C3": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "《社会心理学 1绪论课件》的社会文化视角部分列举了“中国人‘坐月子’的风俗”等文化现象，未提及具体的情绪相关实验。",
+                "support": [
+                  {
+                    "evidence_id": "E4",
+                    "span_id": "S7"
+                  }
+                ]
+              }
+            ]
+          },
+          "C4": {
+            "status": "unsupported"
+          }
+        },
+        "additions": [
+          {
+            "text": "心理学的社会心理学采用心理学方法，研究人的思想、情感和行为怎样受到真实的和想象的他人存在影响。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S8"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S9"
+              }
+            ]
+          },
+          {
+            "text": "社会学的社会心理学采用社会学方法，研究个人与个人之间、组织机构与个人之间、正式组织与非正式组织之间的交往。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S10"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S11"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S12"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S13"
+              }
+            ]
+          },
+          {
+            "text": "进化论视角认为人类的社会行为根源于生理、心理上的先天倾向，这种倾向曾经帮助祖先存活及繁衍。",
+            "support": [
+              {
+                "evidence_id": "E9",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E9",
+                "span_id": "S3"
+              },
+              {
+                "evidence_id": "E9",
+                "span_id": "S4"
+              }
+            ]
+          },
+          {
+            "text": "社会学习视角认为个体的社会行为是受过去的奖惩学习经历所驱动的。",
+            "support": [
+              {
+                "evidence_id": "E8",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E8",
+                "span_id": "S3"
+              },
+              {
+                "evidence_id": "E8",
+                "span_id": "S4"
+              }
+            ]
+          },
+          {
+            "text": "社会认知视角下，Tang et al. (2022) 的研究指出个体的道德注意力水平决定了其对亲组织不道德行为的关注点（非道德性质或亲组织性质），进而影响情感反应（厌恶或欣赏）和举动。",
+            "support": [
+              {
+                "evidence_id": "E7",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S3"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S4"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S5"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S6"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S7"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S8"
+              },
+              {
+                "evidence_id": "E7",
+                "span_id": "S9"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "提到的那个情绪相关的实验的具体描述"
+        ]
+      }
+    },
+    {
+      "stage": "recheck",
+      "usage": {
+        "input_tokens": 2106,
+        "output_tokens": 60,
+        "total_tokens": 2166
+      },
+      "ms": 1504.9,
+      "response": {
+        "verdicts": {
+          "R1": "unsupported",
+          "R2": "partial",
+          "R3": "full",
+          "R4": "full",
+          "R5": "full",
+          "R6": "full"
+        }
+      }
+    }
+  ],
+  "time_ms": 15425.4
+}

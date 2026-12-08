@@ -1,0 +1,220 @@
+{
+  "cases": {
+    "T01": {
+      "context": [
+        "culture",
+        "power",
+        "individual",
+        "uncertainty",
+        "gender",
+        "long",
+        "short"
+      ],
+      "draft": [
+        "culture",
+        "power",
+        "individual",
+        "uncertainty",
+        "gender",
+        "long",
+        "short"
+      ],
+      "final": [
+        "culture",
+        "power",
+        "individual",
+        "uncertainty",
+        "gender",
+        "long",
+        "short"
+      ],
+      "strict": [
+        "culture",
+        "dimensions",
+        "orientation"
+      ],
+      "inaccurate_claims": {},
+      "rows": 14,
+      "status": "answered",
+      "calls": 2,
+      "ms": 18865.2,
+      "input_tokens": 11779,
+      "output_tokens": 2155
+    },
+    "T02": {
+      "context": [],
+      "draft": [],
+      "final": [],
+      "strict": [],
+      "inaccurate_claims": {
+        "1": "引用了其他课次的准备事项",
+        "2": "引用了其他课次的准备事项",
+        "3": "引用了其他课次的准备事项"
+      },
+      "rows": 3,
+      "status": "partial",
+      "calls": 3,
+      "ms": 10774.0,
+      "input_tokens": 15089,
+      "output_tokens": 805
+    },
+    "T03": {
+      "context": [
+        "ratio",
+        "weights",
+        "members",
+        "topic",
+        "presentation",
+        "report",
+        "contribution"
+      ],
+      "draft": [
+        "ratio",
+        "weights",
+        "members",
+        "topic",
+        "presentation",
+        "report",
+        "contribution"
+      ],
+      "final": [
+        "ratio",
+        "weights",
+        "members",
+        "topic",
+        "presentation",
+        "report",
+        "contribution"
+      ],
+      "strict": [
+        "grading",
+        "assignments"
+      ],
+      "inaccurate_claims": {},
+      "rows": 10,
+      "status": "answered",
+      "calls": 3,
+      "ms": 13613.6,
+      "input_tokens": 8107,
+      "output_tokens": 1115
+    },
+    "T04": {
+      "context": [
+        "title",
+        "design",
+        "involvement",
+        "appeals"
+      ],
+      "draft": [
+        "title",
+        "involvement",
+        "appeals"
+      ],
+      "final": [
+        "title",
+        "involvement",
+        "appeals"
+      ],
+      "strict": [
+        "results"
+      ],
+      "inaccurate_claims": {},
+      "rows": 6,
+      "status": "answered",
+      "calls": 2,
+      "ms": 13643.7,
+      "input_tokens": 14372,
+      "output_tokens": 1444
+    },
+    "T05": {
+      "context": [
+        "views",
+        "sociocultural",
+        "evolution",
+        "learning"
+      ],
+      "draft": [
+        "views"
+      ],
+      "final": [
+        "views",
+        "evolution",
+        "learning"
+      ],
+      "strict": [],
+      "inaccurate_claims": {},
+      "rows": 6,
+      "status": "partial",
+      "calls": 3,
+      "ms": 15425.4,
+      "input_tokens": 8610,
+      "output_tokens": 1613
+    },
+    "T06": {
+      "context": [
+        "identity",
+        "alumnus",
+        "founders"
+      ],
+      "draft": [
+        "identity",
+        "alumnus",
+        "founders"
+      ],
+      "final": [
+        "identity",
+        "alumnus",
+        "founders"
+      ],
+      "strict": [
+        "identity"
+      ],
+      "inaccurate_claims": {
+        "7": "引用断行，并把预测表述改成既成事实"
+      },
+      "rows": 7,
+      "status": "answered",
+      "calls": 3,
+      "ms": 10450.9,
+      "input_tokens": 8246,
+      "output_tokens": 1050
+    },
+    "T07": {
+      "context": [
+        "industry_1",
+        "industry_2",
+        "case_1"
+      ],
+      "draft": [
+        "industry_1",
+        "industry_2",
+        "case_1"
+      ],
+      "final": [
+        "industry_1",
+        "industry_2",
+        "case_1"
+      ],
+      "strict": [],
+      "inaccurate_claims": {},
+      "rows": 4,
+      "status": "answered",
+      "calls": 3,
+      "ms": 8812.1,
+      "input_tokens": 6397,
+      "output_tokens": 727
+    }
+  },
+  "totals": {
+    "context": 28,
+    "draft": 24,
+    "final": 26,
+    "strict": 7,
+    "inaccurate_claims": 4,
+    "rows": 50,
+    "calls": 19,
+    "input_tokens": 72600,
+    "output_tokens": 8909,
+    "median_ms": 13613.6
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "case": "T01",
+  "status": "answered",
+  "first_ms": 37912.35590004362,
+  "complete_ms": 38030.4570000153,
+  "events": [
+    [
+      "stage",
+      5.863899947144091,
+      "searching"
+    ],
+    [
+      "stage",
+      22187.013900023885,
+      "answering"
+    ],
+    [
+      "delta",
+      37912.35590004362,
+      null
+    ],
+    [
+      "delta",
+      37916.37470002752,
+      null
+    ],
+    [
+      "delta",
+      37920.55539996363,
+      null
+    ],
+    [
+      "delta",
+      37925.99989997689,
+      null
+    ],
+    [
+      "delta",
+      37931.15329998545,
+      null
+    ],
+    [
+      "delta",
+      37935.35459996201,
+      null
+    ],
+    [
+      "delta",
+      37939.71930001862,
+      null
+    ],
+    [
+      "delta",
+      37946.78210001439,
+      null
+    ],
+    [
+      "delta",
+      37951.77949999925,
+      null
+    ],
+    [
+      "delta",
+      37959.33059998788,
+      null
+    ],
+    [
+      "delta",
+      37965.13240004424,
+      null
+    ],
+    [
+      "delta",
+      37969.29120004643,
+      null
+    ],
+    [
+      "delta",
+      37977.3736000061,
+      null
+    ],
+    [
+      "delta",
+      37981.4100000076,
+      null
+    ],
+    [
+      "delta",
+      37985.384100000374,
+      null
+    ],
+    [
+      "delta",
+      37991.04069999885,
+      null
+    ],
+    [
+      "complete",
+      38030.4570000153,
+      null
+    ]
+  ],
+  "stages": [
+    {
+      "route": "ordinary_http",
+      "rerank": false,
+      "query_count": 1,
+      "recall_ms": 97.53390005789697,
+      "score_ms": 0.005499925464391708,
+      "assembly_ms": 121.50580005254596,
+      "pool": 30,
+      "scored": 0,
+      "parents": [
+        "facc734e7e2442f496916f41c8bcb53d",
+        "b1b50537ecac48a6b203b17adee5164d",
+        "b85d5e418691434cbdfc6de710bf7895"
+      ]
+    },
+    {
+      "route": "ordinary_http",
+      "rerank": true,
+      "query_count": 5,
+      "recall_ms": 145.00869996845722,
+      "score_ms": 20351.68419999536,
+      "assembly_ms": 11.717099929228425,
+      "pool": 67,
+      "scored": 67,
+      "parents": [
+        "facc734e7e2442f496916f41c8bcb53d",
+        "b1b50537ecac48a6b203b17adee5164d",
+        "6db4d82866584e21a719c38fe583bc23"
+      ]
+    }
+  ],
+  "model_calls": [
+    [
+      "rewrite",
+      1373.2949999393895
+    ],
+    [
+      "draft",
+      12534.799200017005
+    ],
+    [
+      "audit",
+      3185.612400062382
+    ]
+  ],
+  "permitted_versions": 44,
+  "usage": [
+    {},
+    {},
+    {}
+  ]
+}

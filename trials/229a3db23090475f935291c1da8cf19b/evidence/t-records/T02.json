@@ -1,0 +1,75 @@
+{
+  "case": "T02",
+  "status": "insufficient",
+  "first_ms": null,
+  "complete_ms": 11752.166300080717,
+  "events": [
+    [
+      "stage",
+      4.819300025701523,
+      "searching"
+    ],
+    [
+      "stage",
+      8650.259000016376,
+      "answering"
+    ],
+    [
+      "complete",
+      11752.166300080717,
+      null
+    ]
+  ],
+  "stages": [
+    {
+      "route": "ordinary_http",
+      "rerank": false,
+      "query_count": 1,
+      "recall_ms": 45.7962000509724,
+      "score_ms": 0.00879995059221983,
+      "assembly_ms": 3.7551000714302063,
+      "pool": 28,
+      "scored": 0,
+      "parents": [
+        "facc734e7e2442f496916f41c8bcb53d",
+        "61b5515a043d42af81259927e7ad2007",
+        "cf866f03578a43e18415a78d4b54efa4"
+      ]
+    },
+    {
+      "route": "ordinary_http",
+      "rerank": true,
+      "query_count": 5,
+      "recall_ms": 98.71689998544753,
+      "score_ms": 6825.398500077426,
+      "assembly_ms": 11.809999938122928,
+      "pool": 46,
+      "scored": 46,
+      "parents": [
+        "facc734e7e2442f496916f41c8bcb53d",
+        "61b5515a043d42af81259927e7ad2007",
+        "cf866f03578a43e18415a78d4b54efa4"
+      ]
+    }
+  ],
+  "model_calls": [
+    [
+      "rewrite",
+      1581.8763000424951
+    ],
+    [
+      "draft",
+      1749.8703999444842
+    ],
+    [
+      "audit",
+      1302.2020999342203
+    ]
+  ],
+  "permitted_versions": 44,
+  "usage": [
+    {},
+    {},
+    {}
+  ]
+}

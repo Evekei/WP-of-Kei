@@ -1,0 +1,1379 @@
+{
+  "case": "T01",
+  "model": "qwen3.8-flash",
+  "question": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+  "direct": {
+    "answer": "文化通常被定义为共享的价值观、信念、规范、符号和行为模式，这些要素在特定群体中代代相传并影响其成员的生活方式。吉尔特·霍夫斯塔德（Geert Hofstede）的文化维度理论模型最初包含四个维度，后扩展为六个：1. 权力距离（Power Distance）：社会对权力分配不平等的接受程度；2. 个人主义与集体主义（Individualism vs. Collectivism）：个体是倾向于独立行动还是融入紧密的群体；3. 男性化与女性化（Masculinity vs. Femininity）：社会更重视竞争成就（男性化）还是生活质量与关怀（女性化）；4. 不确定性规避（Uncertainty Avoidance）：社会成员面对模糊或未知情境时的焦虑程度及对规则的依赖；5. 长期导向与短期导向（Long-term vs. Short-term Orientation）：社会更注重未来回报和节俭（长期）还是尊重传统和即时满足（短期）；6. 放纵与约束（Indulgence vs. Restraint）：社会允许自由满足基本欲望的程度 vs. 通过严格社会规范进行抑制。"
+  },
+  "materials_provided": false,
+  "harness": {
+    "status": "answered",
+    "answer": "Global Marketing · 文化是由一群人类建立并代代相传的生活方式。 [2]\n\nGlobal Marketing · 文化包含有意识和无意识的价值观、观念、态度和符号。 [2]\n\nGlobal Marketing · 文化在社会制度中表现出来。 [2]\n\nGlobal Marketing · 文化既包括物理层面（如服装和工具），也包括非物理层面（如宗教、态度、信仰和价值观）。 [2]\n\nGlobal Marketing · 霍夫斯泰德将文化定义为“心灵的集体编程”，它区分了一类人与另一类人。 [2]\n\nGlobal Marketing · 在霍夫斯泰德看来，国家、民族、性别群体、组织或家庭都可被视为一种类别。 [2]\n\nGlobal Marketing · 霍夫斯坦德模型指出各民族在工作相关的价值观念上存在四个明显差别维度：权威等级关系、个人与群体关系、不确定状态规避倾向、男性化倾向。 [1]\n\nGlobal Marketing · 权利距离（Power Distance）是指社会承认的权力在组织机构中不平等分配的范围，也可以理解为职工与管理者之间的社会距离。 [6]\n\nGlobal Marketing · 个人主义（Individualism）涉及社会中个人与群体之间的关系。 [1]\n\nGlobal Marketing · 不确定性规避（Uncertainty Avoidance）是指一个社会感受到的不确定性和模糊情景的威胁，并试图通过提供职业安全、建立正式规则等手段来避免这些情景的程度。 [5]\n\nGlobal Marketing · 男性度/女性度（Masculinity/Femininity）涉及性别角色的期望，例如男性化文化强调成功、物质导向和独立，而女性化文化强调生活质量、人情导向和相互依赖。 [1] [5]\n\nGlobal Marketing · 霍夫斯泰德在九十年代重复研究时增加了第五个维度：长期导向与短期导向（Long vs Short Term Orientation）。 [4]\n\nGlobal Marketing · 长期取向强调节俭、坚忍不拔和为了实现目标而恒久忍耐；短期导向强调守常、尊重传统和注重眼前利益。 [4]",
+    "evidence": [
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n32\r\nHofstede’s Cultural Typology\r\n霍夫斯坦德跨文化模型\r\n• 荷兰心理性家、管理学家霍夫斯坦德(Geere Hofstede )在20世纪60年代末，对IBM公\r\n司在世界各地72个国家和地区的分公司的116000名员工作问卷调查。最后选取了40个\r\n国家的72215个被试；1980年发表《文化的结果》。\r\n• 结论：在与工作有关的种种价值观念中，各民族在下列四方面具有明显差别：\r\n1、权威等级关系(power distance)；\r\n2、个人与群体关系(individualism Vs. collectivism)；\r\n3、不确定状态规避倾向(uncertainty avoidance)；\r\n4、男性化倾向(femininity Vs. masculinity)\r\n[5、长期导向（Long-term Orientation）]\r\nHofstede’s Cultural Typology\r\n霍夫斯坦德跨文化模型\r\n2.个人主义：\r\n社会中个人与群\r\n体之间的关系\r\n4.不确定性规避：\r\n对不同危险事物 霍夫斯泰德 的典型反应 模型\r\n3.男性度：\r\n性别角色的期望\r\n1.权利距离：\r\n人与人之间平等的\r\n期望",
+        "locator": {
+          "type": "page",
+          "page": 32,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original",
+        "cited_spans": [
+          {
+            "span_id": "S10",
+            "text": "• 结论：在与工作有关的种种价值观念中，各民族在下列四方面具有明显差别："
+          },
+          {
+            "span_id": "S11",
+            "text": "1、权威等级关系(power distance)；"
+          },
+          {
+            "span_id": "S12",
+            "text": "2、个人与群体关系(individualism Vs."
+          },
+          {
+            "span_id": "S13",
+            "text": "collectivism)；"
+          },
+          {
+            "span_id": "S14",
+            "text": "3、不确定状态规避倾向(uncertainty avoidance)；"
+          },
+          {
+            "span_id": "S15",
+            "text": "4、男性化倾向(femininity Vs."
+          },
+          {
+            "span_id": "S16",
+            "text": "masculinity)"
+          },
+          {
+            "span_id": "S20",
+            "text": "2.个人主义："
+          },
+          {
+            "span_id": "S21",
+            "text": "社会中个人与群"
+          },
+          {
+            "span_id": "S22",
+            "text": "体之间的关系"
+          },
+          {
+            "span_id": "S25",
+            "text": "3.男性度："
+          },
+          {
+            "span_id": "S26",
+            "text": "性别角色的期望"
+          }
+        ]
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n18\r\nSociety, Culture, and Global Consumer Culture\r\n• Culture–ways of living, built up by a group of human beings, that are \r\ntransmitted from one generation to another\r\n• Culture has both conscious and unconscious values, ideas, attitudes, \r\nand symbols\r\n• Culture is acted out in social institutions\r\n• Culture is both physical (clothing and tools) and nonphysical (religion, \r\nattitudes, beliefs, and values)\r\nSociety, Culture, and Global Consumer Culture\r\n“Culture is the collective programming of the mind that distinguishes \r\nthe members of one category of people from those of another.”\r\nGeert Hofstede\r\n• A nation, an ethic group, a gender group, an organization, or a \r\nfamily may be considered as a category.",
+        "locator": {
+          "type": "page",
+          "page": 18,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original",
+        "cited_spans": [
+          {
+            "span_id": "S4",
+            "text": "• Culture–ways of living, built up by a group of human beings, that are"
+          },
+          {
+            "span_id": "S5",
+            "text": "transmitted from one generation to another"
+          },
+          {
+            "span_id": "S6",
+            "text": "• Culture has both conscious and unconscious values, ideas, attitudes,"
+          },
+          {
+            "span_id": "S7",
+            "text": "and symbols"
+          },
+          {
+            "span_id": "S8",
+            "text": "• Culture is acted out in social institutions"
+          },
+          {
+            "span_id": "S9",
+            "text": "• Culture is both physical (clothing and tools) and nonphysical (religion,"
+          },
+          {
+            "span_id": "S10",
+            "text": "attitudes, beliefs, and values)"
+          },
+          {
+            "span_id": "S12",
+            "text": "“Culture is the collective programming of the mind that distinguishes"
+          },
+          {
+            "span_id": "S13",
+            "text": "the members of one category of people from those of another.”"
+          },
+          {
+            "span_id": "S15",
+            "text": "• A nation, an ethic group, a gender group, an organization, or a"
+          },
+          {
+            "span_id": "S16",
+            "text": "family may be considered as a category."
+          }
+        ]
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:aea3d160bea099e806ffff68d48ce6644a724013f22222d7128468ad3da7874f",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n31\r\n日本人\r\n中国人\r\n阿拉伯人\r\n俄国人（苏联）\r\n希腊人\r\n墨西哥人\r\n西班牙人\r\n意大利人\r\n法国人\r\n法籍加拿大人\r\n英国人\r\n英籍加拿大人\r\n美国人\r\n北欧人\r\n德国人\r\n德籍瑞士人\r\n高语境\r\n低语境 O’Hara-Deveraux and Johnson 1994\r\n民族文化和语境\r\n跨文化沟通语境\r\n跨文化沟通语境\r\n人力资源\r\n市场/销售\r\n管理\r\n产品制造\r\n研究和开发\r\n技术\r\n信息系统\r\n工程师\r\n财务\r\n高语境\r\n低语境\r\nO’Hara-Deveraux and Johnson 1994\r\n职业文化和语境",
+        "locator": {
+          "type": "page",
+          "page": 31,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n36\r\nHofstede的文化维度理论\r\n十年之后（九十年代）,霍夫斯泰德又重复了十年前的研究,包括\r\n更多的国家和地区,这次研究不仅证实了这四个维度,而且又发现了一\r\n个新的维度,即长远导向与短期导向。\r\n• 第五个维度从对于世界各地的23个国家的学生的研究中得出。这项研究使\r\n用的是由中国学者设计的调查问卷，可以说是注重德行而不是真理。\r\n• 长期取向强调节俭和坚忍不拔，为了实现目标，以坚强的毅力恒久忍耐，\r\n拼搏到底。短期导向强调的是个人的守常，尊重传统，着重眼前的利益，\r\n并注重负担社会责任的价值。这一维度的积极与消极的价值取向都可以在\r\n孔子的教义中找到， 然而这一维度也适用于没有儒家传统的国家。\r\n5、长期取向与短期取向（long vs short term orientation）",
+        "locator": {
+          "type": "page",
+          "page": 36,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original",
+        "cited_spans": [
+          {
+            "span_id": "S4",
+            "text": "十年之后（九十年代）,霍夫斯泰德又重复了十年前的研究,包括"
+          },
+          {
+            "span_id": "S5",
+            "text": "更多的国家和地区,这次研究不仅证实了这四个维度,而且又发现了一"
+          },
+          {
+            "span_id": "S6",
+            "text": "个新的维度,即长远导向与短期导向。"
+          },
+          {
+            "span_id": "S16",
+            "text": "5、长期取向与短期取向（long vs short term orientation）"
+          },
+          {
+            "span_id": "S10",
+            "text": "• 长期取向强调节俭和坚忍不拔，为了实现目标，以坚强的毅力恒久忍耐，"
+          },
+          {
+            "span_id": "S11",
+            "text": "拼搏到底。"
+          },
+          {
+            "span_id": "S12",
+            "text": "短期导向强调的是个人的守常，尊重传统，着重眼前的利益，"
+          },
+          {
+            "span_id": "S13",
+            "text": "并注重负担社会责任的价值。"
+          }
+        ]
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n35\r\n男性化文化 女性化文化\r\n成功是人生的真正尺度 人生重要的是生活质量\r\n金钱和物质导向 人情导向、有谊和环境更重要\r\n人最理想的状态是独立 同舟共济，相互依赖最理想\r\n敬慕成功的强者 同情生活中的弱者和不幸者\r\n美在规模、速度之中 美在小巧、缓慢之中\r\n男人要有主见，女人应当关怀体贴 男人也应体贴关心\r\n人生在于工作 工作是为了生活，而不是相反\r\n收入比闲暇更重要 闲暇比收入更重要\r\n相信X理论（人生厌恶工作） 相信Y理论（人生乐在劳作之中）\r\n性别角色的文化差别\r\n•不确定性规避是指一个社会感受到的不确定性和模糊情景的威胁， 并试图提供较大\r\n的职业安全， 建立更正式的规则， 不容忍偏离观点和行为， 相信绝对知识和专家评\r\n定的手段来避免这些情景（Uncertainty Avoidance is the extent to which the members of \r\nsociety are uncomfortable with unclear, ambiguous, or unstructured situations.）\r\n4、不确定性规避（Uncertainty Avoidance）\r\n•不确定性规避具有强与弱的显著差\r\n异。 不确定性规避的强弱， 也是用\r\n不确定性规避指数（UAI：\r\nUncertainty Avoidance Index）的量值\r\n来表示",
+        "locator": {
+          "type": "page",
+          "page": 35,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original",
+        "cited_spans": [
+          {
+            "span_id": "S14",
+            "text": "•不确定性规避是指一个社会感受到的不确定性和模糊情景的威胁， 并试图提供较大"
+          },
+          {
+            "span_id": "S15",
+            "text": "的职业安全， 建立更正式的规则， 不容忍偏离观点和行为， 相信绝对知识和专家评"
+          },
+          {
+            "span_id": "S16",
+            "text": "定的手段来避免这些情景（Uncertainty Avoidance is the extent to which the members of"
+          },
+          {
+            "span_id": "S17",
+            "text": "society are uncomfortable with unclear, ambiguous, or unstructured situations.）"
+          },
+          {
+            "span_id": "S3",
+            "text": "男性化文化 女性化文化"
+          },
+          {
+            "span_id": "S4",
+            "text": "成功是人生的真正尺度 人生重要的是生活质量"
+          },
+          {
+            "span_id": "S5",
+            "text": "金钱和物质导向 人情导向、有谊和环境更重要"
+          },
+          {
+            "span_id": "S6",
+            "text": "人最理想的状态是独立 同舟共济，相互依赖最理想"
+          }
+        ]
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n33\r\n•权力距离是民族文化的第一个维度。 权力距离是指社会承认的权力在组织机构中不平\r\n等分配的范围。 权力距离也可以理解为职工与管理者之间的社会距离 (Power Distance is \r\nthe extent to which the less powerful members of a society accept---even expect---power to \r\nbe distributed unequally.) •权力距离具有大与小的显著差异， 它代表两个极端的民族文化的程度差异， 但大多\r\n数民族位于两个极端之间的某处。\r\n1、权力距离（Power Distance）\r\n•权力距离的大小可以用权力距离指数（PDI：\r\nPower Distance Index）的量值来表示 。\r\n权力差距指标在社会规范上的意义\r\n低权力差距指标 高权力差距指标\r\n1.降低不公平 1.划分高低阶级\r\n2.全体彼此依赖 2.依赖领导者\r\n3.全体权力平等 3.管理者有特权\r\n4.强调酬赏性、法定性及专家性权力 4.强调强制性及参照性权力\r\n5.上阶层与下阶层最后是和谐的 5.上阶层与下阶层最后是冲突的\r\n6.管理者与被管理者被认为是同等的 6.管理者与被管理者被认为是不同的",
+        "locator": {
+          "type": "page",
+          "page": 33,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original",
+        "cited_spans": [
+          {
+            "span_id": "S4",
+            "text": "权力距离是指社会承认的权力在组织机构中不平"
+          },
+          {
+            "span_id": "S5",
+            "text": "等分配的范围。"
+          },
+          {
+            "span_id": "S6",
+            "text": "权力距离也可以理解为职工与管理者之间的社会距离 (Power Distance is"
+          },
+          {
+            "span_id": "S7",
+            "text": "the extent to which the less powerful members of a society accept---even expect---power to"
+          },
+          {
+            "span_id": "S8",
+            "text": "be distributed unequally.)"
+          }
+        ]
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n17\r\ncustom\r\nattitudes\r\nculture\r\nideas\r\nsymbols\r\nvalue\r\nBehaviour \r\ncultural differences \r\nand similarities \r\nCultural factor\r\n1.High- and Low-Context Cultures \r\n2. Communication and Negotiation\r\nApproaches:\r\n1.Maslow’s hierarchy of needs\r\n2. Hofstede’s cultural typology\r\n3. Self-reference criterion (SRC) and perception\r\n4. Environmental Sensitivity\r\nCulture\r\n• Society, Culture, and Consumer Culture\r\n• Hall’s Theory\r\n• Maslow’s Hierarchy\r\n• Hofstede’s Cultural Typology\r\n• Ethnocentricity and\r\nSelf-Reference Criterion\r\n• Diffusion Theory African Market\r\nSocial and Cultural Environment Study \r\nPerspective",
+        "locator": {
+          "type": "page",
+          "page": 17,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "荷兰心理性家、管理学家霍夫斯坦德（GeereHofstede）在20世纪60年代末，对IBM公",
+        "locator": {
+          "type": "page",
+          "page": 32,
+          "bbox": [
+            0.125,
+            0.20917,
+            0.87145,
+            0.22379
+          ],
+          "method": "ocr",
+          "confidence": 0.994
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "ocr",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2026/9/14\r\n37\r\n根据霍夫斯泰德《管理理论的文化约束》(1993 )的研究，10个国家\r\n的文化五维度量化数据高低见下表\r\n长期导向 不确定性\r\n回避 国家或地区 权力距离 个人导向性 男性度\r\n美国 40 (下) 91 (上) 62 (上) 46(下) 29(下)\r\n德国 35 (下) 67 (上) 66 (上) 65(中) 31(中)\r\n日本 54 (中) 46 (中) 95 (上) 92(上) 80(上)\r\n法国 68 (上) 71 (上) 43 (中) 86(上) 30(下)\r\n荷兰 38 (下) 80 (上) 14 (下) 53(中) 44(中)\r\n中国香港 68 (上) 25 (下) 57 (上) 29(下) 96(上)\r\n印尼 78 (上) 14 (下) 46 (中) 48(下) 25(下)\r\n西非 77 (上) 20 (下) 46 (中) 54(中) 16(下)\r\n中国 80 (上) 20 (下) 50 (中) 60(中) 118(上)\r\n俄罗斯 95 (上) 50 (中) 40 (下) 90(上) 10(下)\r\nhttps://www.theculturefactor.com/country-comparison-tool",
+        "locator": {
+          "type": "page",
+          "page": 37,
+          "offset": 0
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "Hofstede's Cultural Typology",
+        "locator": {
+          "type": "page",
+          "page": 32,
+          "bbox": [
+            0.28764,
+            0.13256,
+            0.74858,
+            0.16381
+          ],
+          "method": "ocr",
+          "confidence": 0.9905
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "ocr",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "2. Hofstede's cultural typology",
+        "locator": {
+          "type": "page",
+          "page": 17,
+          "bbox": [
+            0.56392,
+            0.34879,
+            0.76918,
+            0.36442
+          ],
+          "method": "ocr",
+          "confidence": 0.9982
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "ocr",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      },
+      {
+        "evidence_id": "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+        "source_version_id": "facc734e7e2442f496916f41c8bcb53d",
+        "kind": "document",
+        "title": "Part II The Global Marketing Environment_202609.pdf",
+        "project_id": "53d12350207840bca1f257552f326fb5",
+        "excerpt": "根据霍夫斯泰德《管理理论的文化约束》（1993）的研究，10个国家",
+        "locator": {
+          "type": "page",
+          "page": 37,
+          "bbox": [
+            0.16619,
+            0.12601,
+            0.86293,
+            0.14466
+          ],
+          "method": "ocr",
+          "confidence": 0.9988
+        },
+        "media_type": "application/pdf",
+        "extraction_method": "ocr",
+        "created_at": "2026-12-01T09:54:14.575628+00:00",
+        "original_url": "/api/v1/sources/facc734e7e2442f496916f41c8bcb53d/original"
+      }
+    ],
+    "follow_up": null,
+    "coverage_note": "已展示 12 条证据。另有 24 条候选未展示。",
+    "project_id": null,
+    "as_of": null,
+    "can_confirm": true,
+    "_scopes": [
+      "4c54938c1252497b83e6989d50722f69",
+      "53d12350207840bca1f257552f326fb5",
+      "8b49f1713bdd4fb2935ba742c5323238",
+      "bc1b9c56baba4a3f8cdef515cade20d2",
+      "f28c3531fbf643fcbf53f6b8c545adba",
+      "team"
+    ],
+    "_project": null,
+    "_model": {
+      "rewrites": "accepted",
+      "answer": "accepted"
+    },
+    "_topic": {
+      "topic": "cf4b817ae1e7a3d14cb9814107f65d8a2ff4b07530aacf622e1d13531f1b9139",
+      "snapshot": {
+        "3e6d7177f1ac481f8fb96e39d743820c": [
+          "team",
+          "succeeded",
+          "9fb678993c3fee10179614826c4112efec205497b3f3eeab9d306e20c4a51b9f",
+          "2026-12-01T10:49:14.419112+00:00"
+        ],
+        "cf866f03578a43e18415a78d4b54efa4": [
+          "team",
+          "succeeded",
+          "8035e4053a90c5a6603791b3d8e6919d675a29219ec4bf0ef9f8c3ad09c782bb",
+          "2026-12-01T10:49:09.224464+00:00"
+        ],
+        "6db4d82866584e21a719c38fe583bc23": [
+          "team",
+          "succeeded",
+          "ef72952af20921f6b73425bd68ac73f4d7bc91f7e909f8473b2729bd3a23a091",
+          "2026-12-01T10:49:12.178229+00:00"
+        ],
+        "7dacf399ba514b79b900e2454562631b": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "24d7e109a8faff2c1f1d8c5762cac9c411d1224dbd7dabebf3684c6347d9cf78",
+          "2026-12-01T10:00:43.434006+00:00"
+        ],
+        "0c5df73b3f384df19bc00335c000d0ef": [
+          "team",
+          "partial",
+          "7186c1028b6d99d73b0ff11908413859e3bf016b1a293878d4161da47bcaf907",
+          "2026-12-02T12:42:51.969664+00:00"
+        ],
+        "47f8ce4e1a3842838e49dbdf1a8c19dd": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "c9106f6e5c356719e583f074217753bc913e97939f0734491d5a361d0b87f33d",
+          "2026-12-01T10:24:39.996761+00:00"
+        ],
+        "53f5fe196ce04b7bae26ed2694d03f3f": [
+          "bc1b9c56baba4a3f8cdef515cade20d2",
+          "partial",
+          "582aad259c3b621375e5e7c5561bd29e1b288f4455ebab4353a8b5638ea84f9e",
+          "2026-12-01T10:45:42.662227+00:00"
+        ],
+        "5d8d1b0c395d409288e1a3bb739d11d8": [
+          "team",
+          "succeeded",
+          "6ef9cab4fa591d832c4cc45f237aee88415df4810fbc37e34466debfb199252e",
+          "2026-12-02T12:46:17.791870+00:00"
+        ],
+        "b4b72f05311d461e85e1f3c0b4d37004": [
+          "team",
+          "partial",
+          "7b8c5d2c31d683cacd72060f5757f5c3b931b643c72ea56dd2b6d6bc765cfa14",
+          "2026-12-02T12:46:59.230643+00:00"
+        ],
+        "70fbdc015ce14e0ba24ccc2823ab8f66": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "d1f49cf3f1633368692e18640867539a34e0ae24962495bc87e4386d1ce23031",
+          "2026-12-01T16:49:04.697150+00:00"
+        ],
+        "05c00ba414e6462187374ba14e2784c8": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "c229f1bf8c44dd80d82c98e95367a7a374db0d90d86f8f07d0f5d5c27bed5303",
+          "2026-12-01T10:25:10.003514+00:00"
+        ],
+        "f7353fed23d24d4c806438cf443ce52a": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "succeeded",
+          "074fcdd0a850d81c247f7ab3873cf738520f43ac8f6db1fee8e5c2a1435b3c36",
+          "2026-12-01T10:27:22.693489+00:00"
+        ],
+        "57206d6ea7bc4a1da8580e7d1c46f99c": [
+          "team",
+          "succeeded",
+          "353aea3bf42970a5a0d3e28bab7844a6f713cef7971f62e40e7bc4cfc9385bd0",
+          "2026-12-01T10:49:10.035077+00:00"
+        ],
+        "1fff033be9f145c98eb30df763d305d5": [
+          "bc1b9c56baba4a3f8cdef515cade20d2",
+          "partial",
+          "ca7f7f52958b53ae8c759c7321653115d2877da261ab6ade02019996d4736169",
+          "2026-12-01T10:36:59.927148+00:00"
+        ],
+        "2df9b57c2946460fbe54621650a6c9f3": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "2d0ef564a9f27d522795ee88890d3637510c38d3d182e174e65cfd5e4897307d",
+          "2026-12-01T10:15:27.580778+00:00"
+        ],
+        "77f4fe2ead64489ab49b2530e1cd8457": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "partial",
+          "d3584aaf59922ed112b1d13ad5eceb76db0b7a41dd9c998d807c101d3fbbd3b9",
+          "2026-12-01T10:27:22.483502+00:00"
+        ],
+        "8931e9b1fc354e4d82c363a5309f1d7f": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "9b2cbf649d7c75ad99d2bee7122bb026fce6728f2d822ed3d2104762ec36775a",
+          "2026-12-01T16:49:09.644277+00:00"
+        ],
+        "6ab1c736aebe48f98714ac5f08525525": [
+          "team",
+          "succeeded",
+          "fd9c581cdb2bf12fefe24bdd730d14dfea34adc8ad7873a6b6668192ff47a450",
+          "2026-12-01T10:49:13.975678+00:00"
+        ],
+        "812cce4c68464962bf323f81cdfdedb7": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "47c2f4d69442239d8d15338b2e5b330ebd4a49ac38f653bcf3879e03eae89db8",
+          "2026-12-01T10:13:52.445244+00:00"
+        ],
+        "d93bd671a1c74f75a872e1c6c81cf3d7": [
+          "team",
+          "succeeded",
+          "9143fb0d0bf3db74544d9719159cb2845ad371ce14d81a9762142603e71def4a",
+          "2026-12-02T12:46:18.120699+00:00"
+        ],
+        "a8eba598bf0341879f16d8d0895c54a9": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "f68be298a559f2bfd55aad7ce4a9e0b15f9f3954fb7ca6f39e1fb4eee42c10e7",
+          "2026-12-01T10:25:09.339381+00:00"
+        ],
+        "2938466d81d94ddb9252e4bbdab33287": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "5d2e4267096907b352b17eedfe8024ce384e62b62eb6fac15bde8580a8fb273c",
+          "2026-12-01T10:04:13.434695+00:00"
+        ],
+        "8b980b9115644b18adb21d61ff634f2e": [
+          "team",
+          "succeeded",
+          "970f388bf392c3e4fdea9eb8de6b64b4e306f499296cea49aae5d7cbc25ebc0d",
+          "2026-12-02T12:46:17.098561+00:00"
+        ],
+        "a12add29021a406ca773cc656b36fc5b": [
+          "team",
+          "succeeded",
+          "9ee7d8289283a6cfd2d11c04b80c192571298e7fe11850245b127419d8b61245",
+          "2026-12-02T12:42:37.837084+00:00"
+        ],
+        "e3cc9c7cb2aa4268b7252f92596d3a5d": [
+          "team",
+          "succeeded",
+          "37280c6667c42d7ecee480b67ffdfa5a60ac225f3b922140700de9e3bb692c0d",
+          "2026-12-02T12:37:06.442142+00:00"
+        ],
+        "2ece8cc1de17472ebfc7922439a9a383": [
+          "team",
+          "partial",
+          "81829cd754d476585906c01a5b648011b69626d504db20dbe3f330d17a70fc08",
+          "2026-12-02T12:37:29.332728+00:00"
+        ],
+        "867c9bc005434ff09afd3269a3506400": [
+          "team",
+          "succeeded",
+          "64c43350e43cb12e22a07bbc60c2cbe0feaa9709759b2dcf6a2b2fac32811893",
+          "2026-12-02T12:46:20.917643+00:00"
+        ],
+        "b4abe6a4487146dca0d12f596a0fd29c": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "af00f60c1a531e6b0c68a21174923033f41ac157e912c1f22440f01bce263436",
+          "2026-12-01T10:25:08.811945+00:00"
+        ],
+        "b1b50537ecac48a6b203b17adee5164d": [
+          "team",
+          "succeeded",
+          "540665ffc0b5997b4f814a0e72bc40cc220103fc454aa9136f97f1dfc73379e5",
+          "2026-12-01T10:49:11.603770+00:00"
+        ],
+        "30c5ee27bc7543b59b8836cdb25739ea": [
+          "team",
+          "succeeded",
+          "fda996e8323dae07225e8535ff5308d144e10e1bf34edb79d4e5c4d7f09b7664",
+          "2026-12-02T12:46:16.676077+00:00"
+        ],
+        "fac03f108ab54b1e8d155fa2bf0c2f7e": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "3cd350001e76265ef7b25b52087d8ca5ceebb32d3e830008a29ef254a0f29a6b",
+          "2026-12-01T10:22:52.218726+00:00"
+        ],
+        "b8a30f5e10314fe7bfc2d6dd9d328230": [
+          "team",
+          "succeeded",
+          "01426929360b023ccbb9062dfdbe0c6ca0de150f17d8e90bd2bdd380e7238227",
+          "2026-12-02T12:46:17.605240+00:00"
+        ],
+        "6de023203ff2429ab06b66a82c4c7cdb": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "558762e4b0da5bcd0601ab8ef0b2f05fd3370d0a41dadf4fc905e4ed81f7340f",
+          "2026-12-01T16:49:38.965356+00:00"
+        ],
+        "b7c0d6baadc74e5fb38444b180239870": [
+          "bc1b9c56baba4a3f8cdef515cade20d2",
+          "partial",
+          "f627a828844cd8cae6793c8c020fafb42b8b404f86484bd30e4bd7c7806aa291",
+          "2026-12-01T10:42:43.215622+00:00"
+        ],
+        "c6de702f86da44fea71ae3db87fbf760": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "c13c8fd36339b0edb029db30666f4c6956ed3e7fea1672fe3b16474990f460a8",
+          "2026-12-01T10:25:09.639529+00:00"
+        ],
+        "ad37a99172764fada8077d66977eb975": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "0dfb3c45595c5bc445c3416d2e747d9c931c9c6941f9b11bffdfda56aa8d45c7",
+          "2026-12-01T10:12:13.536021+00:00"
+        ],
+        "80c3d8917087490d8009e67f0385d5c0": [
+          "53d12350207840bca1f257552f326fb5",
+          "succeeded",
+          "4b12620acfed56d8fd61d53e50be8cb5c58ecd2d91243ea82d83d0b9dd79e080",
+          "2026-12-05T01:30:28.593810+00:00"
+        ],
+        "4a98dc4416e949a2aefedf0db8bdf418": [
+          "team",
+          "succeeded",
+          "ad7e279b14fdb5e9b085de173226850dcb87dfbf84007604851025fd5e55734b",
+          "2026-12-02T12:46:17.318815+00:00"
+        ],
+        "000027f3f9af4f709257baae9e068d9b": [
+          "team",
+          "succeeded",
+          "51bd94f17a0330c5972b5a8fa5567060db3ba35e979a18e4d5126afc42645f14",
+          "2026-12-02T12:46:20.749672+00:00"
+        ],
+        "b85d5e418691434cbdfc6de710bf7895": [
+          "team",
+          "succeeded",
+          "62e78c1713e52ad0c29e25a3b3a190ed871fe400e3f67d4f8e0fc65f31bc3d5a",
+          "2026-12-01T10:49:10.440478+00:00"
+        ],
+        "c249c3a4c1e04b0e9ffcb4e3c09f161d": [
+          "team",
+          "succeeded",
+          "4ac4b5a2a95079884c8f17e6bc7dacd25af0e67b41042fd303d3f572c6f13208",
+          "2026-12-02T12:40:49.427394+00:00"
+        ],
+        "0101c90da76544e6a0128f6f386f5a3b": [
+          "team",
+          "succeeded",
+          "d299d020af61c2de2e29b743519f209bd99f98df5a406dc5b9293deeece037cb",
+          "2026-12-01T10:49:13.402432+00:00"
+        ],
+        "6d7193eff9ed4e0b81b5a45b54d27ddb": [
+          "team",
+          "succeeded",
+          "759a17170705b27fe2e89d6f9cb2799d60ec80ffa50d25e0be46e6eee795ec99",
+          "2026-12-02T12:46:18.755575+00:00"
+        ],
+        "9bfe5ab222fb436d9ce6c838b9c2040c": [
+          "team",
+          "succeeded",
+          "16a151f30d7a3a758b75ee6d8f18fb9d78c66f070da53f98ca9c98ab80f53756",
+          "2026-12-01T10:49:13.321395+00:00"
+        ],
+        "304e05e3c20c4c76b11a68f1e6419da4": [
+          "team",
+          "succeeded",
+          "6b06e6598998328b38b00732934672c72adeda4a564d04d4b12dc5f22f1cdd46",
+          "2026-12-02T12:46:17.388253+00:00"
+        ],
+        "897f0419ff164c209cb8ebcbf388dc68": [
+          "team",
+          "succeeded",
+          "273f4b7d2aa7baa25779112ee65c233e293f26c3e2c944a46bf21c4dcae553f9",
+          "2026-12-01T10:49:12.622003+00:00"
+        ],
+        "1e0591c412aa4f7cb0b5fdd965170d6c": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "06081c06eeb61922f769131e79437cd92c3ccfe15e291711286057ebfbe14651",
+          "2026-12-01T10:25:09.004131+00:00"
+        ],
+        "585a6fe56c9543d68c1485c3273b7b90": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "partial",
+          "463cb5ee83b65b5f8325e35e4ae63caf8edaa243b0d4b5913f8bdb477b748500",
+          "2026-12-01T10:25:14.711192+00:00"
+        ],
+        "d1b4bb2fcb68460ea6c0de7b023ea612": [
+          "53d12350207840bca1f257552f326fb5",
+          "partial",
+          "2125884395297afee5c69c799d328ce059402f5ac8c065f5cb17202855e40a7f",
+          "2026-12-01T09:55:48.829625+00:00"
+        ],
+        "5a6108be84e6447e85ac322a529d10a2": [
+          "team",
+          "succeeded",
+          "eaaf0a820eb10bd4ae7ba04bb981a5db2f39afd3b9bd4fba99efa1f56f3ab0e9",
+          "2026-12-01T10:49:13.178121+00:00"
+        ],
+        "c7389a7c99144fb18bdaf84703ce93a6": [
+          "team",
+          "succeeded",
+          "2b147d841744ac89853a54aa26294de35c809c90841711d76e04cd30bbe8763f",
+          "2026-12-02T12:35:58.711179+00:00"
+        ],
+        "436c698626cd42fc8673eb7ab5405b41": [
+          "team",
+          "succeeded",
+          "d54ba50ebc6f7f7567e0e6a5f62c6f540c9e08d18c66e94bc57170664e2a98b6",
+          "2026-12-02T12:46:18.458657+00:00"
+        ],
+        "2e0c59e3b99f4515bb41ceb4004bddb9": [
+          "team",
+          "succeeded",
+          "7c89482bf0a165a986e68f450213e3144c35eec2216ac46f5d3610246608d895",
+          "2026-12-02T12:46:19.576614+00:00"
+        ],
+        "0f2e7a19b17945a99e16162ff3d5e1f3": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "partial",
+          "5b84d96cb9dfc1f0bfb5d5ad53a8bac852dee9df20cc2cf7771dae7eeb787ec8",
+          "2026-12-01T10:32:29.571892+00:00"
+        ],
+        "8812a67970164a4180a3b8632a6a4cc7": [
+          "team",
+          "succeeded",
+          "4631ec83e617217efa96e3c8266f97a3edaa2bf0e3ba55bf8ba27b84a5d170c3",
+          "2026-12-01T10:49:12.931227+00:00"
+        ],
+        "e3cf1aa0d24243e79fc516bf001b2edf": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "succeeded",
+          "a7e68dabf527b8a67544760d5acecd41fb0cb6d2c259fdde86292493f0d9d165",
+          "2026-12-01T10:32:29.695051+00:00"
+        ],
+        "c410fd18c24d4d3b8b37ffe077834b17": [
+          "team",
+          "succeeded",
+          "2104c442ae85593d44cdb27493a8b1ceab28df7650336f01ef4ef5188e6c6ea3",
+          "2026-12-02T12:46:18.272004+00:00"
+        ],
+        "facc734e7e2442f496916f41c8bcb53d": [
+          "53d12350207840bca1f257552f326fb5",
+          "partial",
+          "27311c3f69edcb414db1194a3cb25220e37836337ed9544b1e08d5a7eea7c7a8",
+          "2026-12-01T09:59:30.665366+00:00"
+        ],
+        "be1e4a5022794a039ae9292e5787dd9d": [
+          "team",
+          "succeeded",
+          "f13c9095114fe26cae03403aa844fd0a41011d0a406433758fa23bc9f61bc197",
+          "2026-12-02T12:46:19.726913+00:00"
+        ],
+        "0042e73b4ffc448a8c9583751a828aa7": [
+          "8b49f1713bdd4fb2935ba742c5323238",
+          "partial",
+          "dda52f9be00f572c7de1b73b4ddb0644f0c83a27a0b78b7701cbdb525eb12f59",
+          "2026-12-01T10:30:46.461674+00:00"
+        ],
+        "bc2e42cc419943e797cfa55574fd3853": [
+          "team",
+          "succeeded",
+          "62c18a810c3bbbd1369bc1da51016d64b211ebd8c9830a3b0b2e0569e465a37b",
+          "2026-12-01T10:49:10.944363+00:00"
+        ],
+        "7e57fed63faf4f93ac384fc9891d1e85": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "83370196292561641e60566690381326c1a0728700295b4c56eb84840a4ad493",
+          "2026-12-01T16:49:23.810894+00:00"
+        ],
+        "731e427e913546fb92ac99e4103d83ba": [
+          "team",
+          "succeeded",
+          "214ec2e95356a49be629250dd940ab05209cd32f77bc24b9053bb1baf954558c",
+          "2026-12-02T12:46:20.140252+00:00"
+        ],
+        "218f403e42ff4417a373e21412af8aa7": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "84066968d7f02d6895777b805aabfbaa643a352a72c197886675d21fb1addc3f",
+          "2026-12-01T10:25:09.488055+00:00"
+        ],
+        "727f3614406a42aa9a3c2c84dbc13daf": [
+          "team",
+          "succeeded",
+          "b7fb82ddb534f2b27e2842915965d470eb24fc363183b9328962ac4af3b6ca6c",
+          "2026-12-01T10:49:12.704495+00:00"
+        ],
+        "c4efb8692c33453fb7d282034ec03e4a": [
+          "team",
+          "succeeded",
+          "7c6790c076183be8695b212a97779ce2f1389048f63fc679f5a6f704a894e71d",
+          "2026-12-01T10:49:08.844509+00:00"
+        ],
+        "5a81d7bb396c419289c29458eae2b814": [
+          "team",
+          "succeeded",
+          "900dbd340f3bcfe7ee8437c15ab3836a35d5ece66e6e58e94158bd3513045c25",
+          "2026-12-02T12:46:16.918192+00:00"
+        ],
+        "61b5515a043d42af81259927e7ad2007": [
+          "team",
+          "succeeded",
+          "f90dfe41637d49398423460daac2b6a2a0ab4bb7e84884c5f756733a01268eda",
+          "2026-12-01T10:49:08.563136+00:00"
+        ],
+        "acc4de113f734b2abb819e00acc689e1": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "28702a309fa5deab58081e0db20f2360388d34c2fea4fbbe96d239cd6c603d5b",
+          "2026-12-01T10:25:09.050156+00:00"
+        ],
+        "e36de7d9634e4f2cb7ccb6d983825c12": [
+          "team",
+          "succeeded",
+          "5923e5aeeab9203a8ed3eeb61175a1944691449b7eda9dfd3d80169909dfe597",
+          "2026-12-02T12:46:18.582402+00:00"
+        ],
+        "66b29b583af746828ee915caaacce6d6": [
+          "4c54938c1252497b83e6989d50722f69",
+          "succeeded",
+          "7e558710e092b314f92b3564f9db669a6a1a47a42323323eb88db2b00cfab3ff",
+          "2026-12-01T16:49:46.609566+00:00"
+        ],
+        "6dcdd2bafd1b4c1b83d6ec5c6abddbf5": [
+          "team",
+          "succeeded",
+          "989e6e7357bfe9a30770d9200a84c3ecb06fad75b281505c7e450cb0f0c76568",
+          "2026-12-02T12:46:19.927338+00:00"
+        ],
+        "f7433362b8c14241a9ebbdba824151fc": [
+          "f28c3531fbf643fcbf53f6b8c545adba",
+          "partial",
+          "211d0b811621a558d2e520cdb2c36483b5876f8ef0720a44cfa6bb5dbd4635b4",
+          "2026-12-01T10:17:33.436486+00:00"
+        ],
+        "a649e204f1b144e688212a519dd55f92": [
+          "bc1b9c56baba4a3f8cdef515cade20d2",
+          "partial",
+          "9830f566414db54c55de2deab4f8cfc18d34746740cb0566714c595729054d1d",
+          "2026-12-01T10:49:08.334384+00:00"
+        ],
+        "6429d7b5ac064be189478563c329b78f": [
+          "team",
+          "succeeded",
+          "e8f72f389f9a47548af2994180e030c404864a704f02cd77698d305d2cfac740",
+          "2026-12-02T12:46:19.414529+00:00"
+        ]
+      },
+      "manual": [],
+      "route": "full"
+    },
+    "_verified": true,
+    "_claims": [],
+    "_retrieval": {
+      "engine": "llamaindex",
+      "rewrites": [
+        "文化的定义 definition of culture",
+        "霍夫斯塔德文化维度模型 Hofstede's cultural dimensions theory",
+        "Hofstede model components dimensions",
+        "文化概念与文化模型 relationship between culture and models"
+      ],
+      "subquestions": {},
+      "stages": [
+        {
+          "query": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+          "route": "keyword",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "6db4d82866584e21a719c38fe583bc23:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "b1b50537ecac48a6b203b17adee5164d:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "facc734e7e2442f496916f41c8bcb53d:a79ab2d022d54d709302362cb2298382c0c65430ae19de4ab1762ba78ffa7c6d",
+            "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc",
+            "47f8ce4e1a3842838e49dbdf1a8c19dd:625adc4145b24d1c1715b38018f2dfd286dcccedf703d6f720022eb19397c7dc",
+            "6db4d82866584e21a719c38fe583bc23:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "b1b50537ecac48a6b203b17adee5164d:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "bc2e42cc419943e797cfa55574fd3853:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "53f5fe196ce04b7bae26ed2694d03f3f:74dc7031ab97d2d0366fb393edddee90fb5c649e14a5a5b5e20de39a434debf0",
+            "0042e73b4ffc448a8c9583751a828aa7:a1874add133df7d29bad4376efcb378cd790408efa296f26d8ffcd7902c0879b",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:e1f351b75eace5af1a2eb31fb2823b1cbd6535482c910266805ae95f5ac1698e",
+            "ad37a99172764fada8077d66977eb975:ad2a595cb9c46c43f3e044b3403b292b1c582a107a7c39002fa1593540db2db5",
+            "b85d5e418691434cbdfc6de710bf7895:eefdec37aad437b33eec204115c0a9136c5edeabfe6e145bd8f386860819bdf2",
+            "53f5fe196ce04b7bae26ed2694d03f3f:a38103e582a8b3fa6dce161321f586582b094433b951119e8b395b41194e1e68",
+            "53f5fe196ce04b7bae26ed2694d03f3f:f85fe98b5df119d97b4d86f2ffd4c2b9d0aa43e51b1aec167b77ed5fc09125d7",
+            "77f4fe2ead64489ab49b2530e1cd8457:919953ca51b6dbf43a252876ed56d40068e489102ad0a575f6988cdc9d52761f",
+            "1fff033be9f145c98eb30df763d305d5:90ed4c8fdc06a378cdb5695019d446b7bdeb7ca8f3332a253670cdd260fcca08",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:9fe9d770ac59bdab6161eb988824a36d2e5b50e0264ec8387164717cc62d00a1",
+            "6db4d82866584e21a719c38fe583bc23:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "b1b50537ecac48a6b203b17adee5164d:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:23dae7d52076e76a10e9cce7889d61b6fbea5b4c1377cd55177959a183f0ec5d",
+            "53f5fe196ce04b7bae26ed2694d03f3f:0b5cf66bf3dee30b16170fc2dac53c926a019b63aacb603c5fe7d111e691a5e2",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "a8eba598bf0341879f16d8d0895c54a9:fcfacca4e61b22ef57e64d9ba20e50e841f4324dc1665a82b58132e19aa38658",
+            "ad37a99172764fada8077d66977eb975:0860b8da1591093f98975e4d5734d96414e3153f32921fcb0d6b40885a0dc9a7",
+            "ad37a99172764fada8077d66977eb975:bbe40c11054ed0a496c2590163e650e5414fe95383507b0381dcba65b51de7f0",
+            "ad37a99172764fada8077d66977eb975:bdd7d371711759b45d990caa41f16506d3994fe10d1a9f6b179441600801c51a",
+            "ad37a99172764fada8077d66977eb975:cb7f063eae2c794c253480958a92ce901e075ca90b8ab164243fc2d16375aed3",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:5d7c2ba61752f3be4d906bc628a498e6fb160f2bb84e1216c2a499f96f96f04b",
+            "b85d5e418691434cbdfc6de710bf7895:96ea8e2de601efb286a203dea9810bc8384efe27dd935a95421a6361e9480eff"
+          ]
+        },
+        {
+          "query": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+          "route": "semantic",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "facc734e7e2442f496916f41c8bcb53d:c119b78ae090f6ad061ce5985c45b3f3b616e1a860cbabf6fb9f27064c9d7592",
+            "facc734e7e2442f496916f41c8bcb53d:b8b26d70cafe3cb4864e948a2a5e5eaaa49cc9d4d7ce292ec5021a2214340466",
+            "facc734e7e2442f496916f41c8bcb53d:0056bf6556e66a711816f572637664ce172a50dec2178a6370b464d8fa79615a",
+            "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+            "b7c0d6baadc74e5fb38444b180239870:db6ed66dab634cf701c0913b42d4ae4a044140f05f011aac8d612032849b8716",
+            "6429d7b5ac064be189478563c329b78f:2b5827f5916e74777bf6d2d79693351ae930f8361131861c971b504a29ab760b",
+            "facc734e7e2442f496916f41c8bcb53d:6df111fd0d82fa761ddd5e83f514b98baca381d35c9e049cde1b4478d60defcb",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "facc734e7e2442f496916f41c8bcb53d:7e0197b92cbf6dc5979fe08348465bf66060ed5437ea8f954bfa8484dae446a8",
+            "facc734e7e2442f496916f41c8bcb53d:9bdda2200ef28ed04a3756a519c7de23232f28129f96410bff4f18734320fc2a",
+            "facc734e7e2442f496916f41c8bcb53d:aea3d160bea099e806ffff68d48ce6644a724013f22222d7128468ad3da7874f",
+            "facc734e7e2442f496916f41c8bcb53d:a1d055a918427a32bcc2f4638ee134f0d8feb2d46e6bbd61a07087c7bdbf9850",
+            "b1b50537ecac48a6b203b17adee5164d:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "b7c0d6baadc74e5fb38444b180239870:6f96afcf57855c536575b8e5d1545b2631a40414b911aa6f875b2cf1712ef1fb",
+            "1fff033be9f145c98eb30df763d305d5:43363f187a0230ffc8d3c9ad12eb916325b2f5f0e95db902b07b7fc3af797089",
+            "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc"
+          ]
+        },
+        {
+          "route": "selection",
+          "selected": [
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+            "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "b1b50537ecac48a6b203b17adee5164d:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "b1b50537ecac48a6b203b17adee5164d:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "facc734e7e2442f496916f41c8bcb53d:a79ab2d022d54d709302362cb2298382c0c65430ae19de4ab1762ba78ffa7c6d",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de"
+          ],
+          "related": [],
+          "dropped": 11
+        },
+        {
+          "query": "文化的定义 definition of culture",
+          "route": "keyword",
+          "candidates": [
+            "6db4d82866584e21a719c38fe583bc23:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "b1b50537ecac48a6b203b17adee5164d:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "a8eba598bf0341879f16d8d0895c54a9:3656aaa4a92e562836e8c7eab11d8d45c8822582b5596761de6601c774f310e5",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:6e4455a84e818914f3ca8090fa8ded5e2740d788ecfe2807e5c271b9b9b19233",
+            "6db4d82866584e21a719c38fe583bc23:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "b1b50537ecac48a6b203b17adee5164d:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "bc2e42cc419943e797cfa55574fd3853:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "b85d5e418691434cbdfc6de710bf7895:0e620e80e4838da948a054647f8517c7a9791c2e777570e816b1112372c11449",
+            "c4efb8692c33453fb7d282034ec03e4a:e7a961e1ad321f7f60e6ab4194af88f52570db5a099b3ee27578656edfd2a60d",
+            "53f5fe196ce04b7bae26ed2694d03f3f:74dc7031ab97d2d0366fb393edddee90fb5c649e14a5a5b5e20de39a434debf0",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:e1f351b75eace5af1a2eb31fb2823b1cbd6535482c910266805ae95f5ac1698e",
+            "facc734e7e2442f496916f41c8bcb53d:a69b18e880fa103d30bec2843006f000d2c1300f48d0b1f1d900af2aa4f1fb0e",
+            "0042e73b4ffc448a8c9583751a828aa7:a1874add133df7d29bad4376efcb378cd790408efa296f26d8ffcd7902c0879b",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "ad37a99172764fada8077d66977eb975:ad2a595cb9c46c43f3e044b3403b292b1c582a107a7c39002fa1593540db2db5",
+            "6db4d82866584e21a719c38fe583bc23:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "b1b50537ecac48a6b203b17adee5164d:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "bc2e42cc419943e797cfa55574fd3853:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "b85d5e418691434cbdfc6de710bf7895:eefdec37aad437b33eec204115c0a9136c5edeabfe6e145bd8f386860819bdf2",
+            "6db4d82866584e21a719c38fe583bc23:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "b1b50537ecac48a6b203b17adee5164d:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:74f03f89b684cd85edb3e832b83274dfeb8e8bcb2ccf33ab832c7270bd6e84eb",
+            "6db4d82866584e21a719c38fe583bc23:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "b1b50537ecac48a6b203b17adee5164d:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "bc2e42cc419943e797cfa55574fd3853:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "53f5fe196ce04b7bae26ed2694d03f3f:a38103e582a8b3fa6dce161321f586582b094433b951119e8b395b41194e1e68",
+            "53f5fe196ce04b7bae26ed2694d03f3f:f85fe98b5df119d97b4d86f2ffd4c2b9d0aa43e51b1aec167b77ed5fc09125d7",
+            "77f4fe2ead64489ab49b2530e1cd8457:919953ca51b6dbf43a252876ed56d40068e489102ad0a575f6988cdc9d52761f",
+            "facc734e7e2442f496916f41c8bcb53d:f778d488e1f8be95cd25a14df6870205a93e426d1f4c95fe2011701c63702b5a",
+            "1fff033be9f145c98eb30df763d305d5:90ed4c8fdc06a378cdb5695019d446b7bdeb7ca8f3332a253670cdd260fcca08",
+            "b85d5e418691434cbdfc6de710bf7895:abb8efaf573cbfd8646853f88f7c6045d36865337eb74c380ecc5f54921e6031",
+            "a8eba598bf0341879f16d8d0895c54a9:234753cb1d0bb5d32e6559476d4d344098072b697a8ada1502a9f436542246e1"
+          ]
+        },
+        {
+          "query": "文化的定义 definition of culture",
+          "route": "semantic",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "facc734e7e2442f496916f41c8bcb53d:6df111fd0d82fa761ddd5e83f514b98baca381d35c9e049cde1b4478d60defcb",
+            "b7c0d6baadc74e5fb38444b180239870:db6ed66dab634cf701c0913b42d4ae4a044140f05f011aac8d612032849b8716",
+            "1fff033be9f145c98eb30df763d305d5:43363f187a0230ffc8d3c9ad12eb916325b2f5f0e95db902b07b7fc3af797089",
+            "facc734e7e2442f496916f41c8bcb53d:cc29fdfe4e75736836f3bba1f55e03f54a66b6053138b99c2ad5c5a0e9a1e730",
+            "facc734e7e2442f496916f41c8bcb53d:c2aa6de235b38d70693eec5860888343d81f999e8eb42eb6ef987f2d99ce4903",
+            "b7c0d6baadc74e5fb38444b180239870:c9d45ad9237acf1d2b75bad6cb447e86578e7e0806e88fbc7646ce2faf1ba9c5",
+            "b7c0d6baadc74e5fb38444b180239870:6f96afcf57855c536575b8e5d1545b2631a40414b911aa6f875b2cf1712ef1fb",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "facc734e7e2442f496916f41c8bcb53d:7e0197b92cbf6dc5979fe08348465bf66060ed5437ea8f954bfa8484dae446a8",
+            "c4efb8692c33453fb7d282034ec03e4a:e7a961e1ad321f7f60e6ab4194af88f52570db5a099b3ee27578656edfd2a60d",
+            "b7c0d6baadc74e5fb38444b180239870:9c28f94de6dd5de636bb7e1e0a514337308095840568165478d18bee57b92a76",
+            "facc734e7e2442f496916f41c8bcb53d:bc0d2886946de548ac110b97c6797a8737c449c0d33317ac4cb4e387dcdfc4a3",
+            "b7c0d6baadc74e5fb38444b180239870:d3cbe41c4632a036ba28e3c1095c59d9412f2674755b11ba6edf18d5151847ee",
+            "facc734e7e2442f496916f41c8bcb53d:b7b5a44d93f8518606662ce473d631393e432755b4db70d0db1e8e57ad3a6064",
+            "b7c0d6baadc74e5fb38444b180239870:601925fc4567393e2972054faee86fc6f3429e0d347fbbd09100c9ab793ad84c",
+            "61b5515a043d42af81259927e7ad2007:6ea815c49e1f4eeb513ba06db6146a27259cd96f36e1edfc0e5ca059c0a59985",
+            "b7c0d6baadc74e5fb38444b180239870:185b77dd2065ee4277e58dde47706109be85a387998d4ff7b1630708cd6215a5",
+            "b7c0d6baadc74e5fb38444b180239870:ba8556053d826738fe501cebcf521fc38ec9e359b1c9c2477f4bc66cf56c3359",
+            "61b5515a043d42af81259927e7ad2007:0e339fc60a935537a5d718a916f9b7bc414aca1e314fc595aa1769a7a2cb57ee",
+            "c4efb8692c33453fb7d282034ec03e4a:d83c08b19964ffe4939ab1e14a18cbc3cba4b58db152a58737ff5893472f2e53",
+            "b7c0d6baadc74e5fb38444b180239870:e2d899fccb9397798378ec27658797408d3f1445cca606f500246023362e8109",
+            "8812a67970164a4180a3b8632a6a4cc7:b8470685ef3f8fed42cc4bd0fcd46bbb4c4a61577bf84883272bc2a38df5c7ac",
+            "b1b50537ecac48a6b203b17adee5164d:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94"
+          ]
+        },
+        {
+          "query": "霍夫斯塔德文化维度模型 Hofstede's cultural dimensions theory",
+          "route": "keyword",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "facc734e7e2442f496916f41c8bcb53d:0056bf6556e66a711816f572637664ce172a50dec2178a6370b464d8fa79615a",
+            "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+            "facc734e7e2442f496916f41c8bcb53d:b8b26d70cafe3cb4864e948a2a5e5eaaa49cc9d4d7ce292ec5021a2214340466",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "6db4d82866584e21a719c38fe583bc23:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "b1b50537ecac48a6b203b17adee5164d:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "bc2e42cc419943e797cfa55574fd3853:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "facc734e7e2442f496916f41c8bcb53d:0bb430aa4d874c82650a4812102c79a4902449e4d97b32b6da8fdf056b99c8f5",
+            "000027f3f9af4f709257baae9e068d9b:449086e636404106846abbed8cb19cced2da1e496eb5d11841c801381ac74831",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:e1f351b75eace5af1a2eb31fb2823b1cbd6535482c910266805ae95f5ac1698e",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "b85d5e418691434cbdfc6de710bf7895:eefdec37aad437b33eec204115c0a9136c5edeabfe6e145bd8f386860819bdf2",
+            "80c3d8917087490d8009e67f0385d5c0:601548d74a5e365f9b0865b90f894ad985e63b4cbff548e0899f2d7559b3fa2e",
+            "facc734e7e2442f496916f41c8bcb53d:b7b5a44d93f8518606662ce473d631393e432755b4db70d0db1e8e57ad3a6064",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:cb905265be5ce809e971614b73b1ab57e107409e3f9840a3c66c5e4c7a5314e8",
+            "6db4d82866584e21a719c38fe583bc23:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "b1b50537ecac48a6b203b17adee5164d:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "bc2e42cc419943e797cfa55574fd3853:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "000027f3f9af4f709257baae9e068d9b:fad9facaddb632a83bdeec989fb882688dc06d3f8baeba3e6a4358fb5d74b967",
+            "facc734e7e2442f496916f41c8bcb53d:a79ab2d022d54d709302362cb2298382c0c65430ae19de4ab1762ba78ffa7c6d",
+            "6ab1c736aebe48f98714ac5f08525525:c4629ea141618dae4a2b8cb52d8d78b95a83789a16b25abc63db142f9d111227",
+            "b85d5e418691434cbdfc6de710bf7895:e791fec9f1531965358c2f52a96d56122797eed046e384435c14997f153ac5f5",
+            "facc734e7e2442f496916f41c8bcb53d:c119b78ae090f6ad061ce5985c45b3f3b616e1a860cbabf6fb9f27064c9d7592",
+            "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc",
+            "2e0c59e3b99f4515bb41ceb4004bddb9:4279eef449f8e5e5d001031d39f499ade22514053502a9c4165735b6a7875c93",
+            "a12add29021a406ca773cc656b36fc5b:4279eef449f8e5e5d001031d39f499ade22514053502a9c4165735b6a7875c93",
+            "facc734e7e2442f496916f41c8bcb53d:dde401fe6d9c2d435c63f46d51dbc4e1481c7e7f646217e6e81523975aba218c",
+            "6db4d82866584e21a719c38fe583bc23:30e3454cbf4f9d54562d8162ab4e8f0cb947562a5cdd1506310b52b101fe0a9e"
+          ]
+        },
+        {
+          "query": "霍夫斯塔德文化维度模型 Hofstede's cultural dimensions theory",
+          "route": "semantic",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:0056bf6556e66a711816f572637664ce172a50dec2178a6370b464d8fa79615a",
+            "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "facc734e7e2442f496916f41c8bcb53d:b8b26d70cafe3cb4864e948a2a5e5eaaa49cc9d4d7ce292ec5021a2214340466",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "c4efb8692c33453fb7d282034ec03e4a:e7a961e1ad321f7f60e6ab4194af88f52570db5a099b3ee27578656edfd2a60d",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "6db4d82866584e21a719c38fe583bc23:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "facc734e7e2442f496916f41c8bcb53d:60880b760e8f556a12b3e4743e1ffe8daeb3411078094dd81267cbe2bd28ed13",
+            "facc734e7e2442f496916f41c8bcb53d:9bdda2200ef28ed04a3756a519c7de23232f28129f96410bff4f18734320fc2a",
+            "bc2e42cc419943e797cfa55574fd3853:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "facc734e7e2442f496916f41c8bcb53d:c119b78ae090f6ad061ce5985c45b3f3b616e1a860cbabf6fb9f27064c9d7592",
+            "b7c0d6baadc74e5fb38444b180239870:7862e737246bca8457267b46208b4b3fb002882bba57365d4446a7212820ffc5",
+            "b7c0d6baadc74e5fb38444b180239870:9258f969a7e6d6144f1a68657bd181ae7a9643925fc3e4c7211b24e526223ed4",
+            "b7c0d6baadc74e5fb38444b180239870:77b334765588a2f7c8cd9a752eda74a5c563227ca0dcc35913de5dd2b12cc5c6",
+            "b7c0d6baadc74e5fb38444b180239870:dc10e337390735b64d51551d371dec45842a95a38d34a9cf665a73619ed6b7b8",
+            "897f0419ff164c209cb8ebcbf388dc68:d4edaaaa462fea95f96e79303f66eda1ed8fefb37f779faaa6cd3dba5594f639",
+            "facc734e7e2442f496916f41c8bcb53d:5b521d2541e73996b0049c5ec682cc49e5e078f7ac87ab0ef2e8d7e8eac5fd10",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de"
+          ]
+        },
+        {
+          "query": "Hofstede model components dimensions",
+          "route": "keyword",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:0056bf6556e66a711816f572637664ce172a50dec2178a6370b464d8fa79615a",
+            "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+            "facc734e7e2442f496916f41c8bcb53d:b8b26d70cafe3cb4864e948a2a5e5eaaa49cc9d4d7ce292ec5021a2214340466",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "facc734e7e2442f496916f41c8bcb53d:0bb430aa4d874c82650a4812102c79a4902449e4d97b32b6da8fdf056b99c8f5",
+            "000027f3f9af4f709257baae9e068d9b:449086e636404106846abbed8cb19cced2da1e496eb5d11841c801381ac74831",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "812cce4c68464962bf323f81cdfdedb7:f1c0c32965b75aecb04ffabfa54f584027bf27f28ce57d41547e6e641d903921",
+            "8b980b9115644b18adb21d61ff634f2e:21d30a9cf70079337dadbca58cd21b36fbc6f2fd21631f582ddeb3b4537ac4ec",
+            "7dacf399ba514b79b900e2454562631b:701343aee1b554476962f71f9ba2ff5f484a1e7e0d5a1e64114f40174f34e513",
+            "ad37a99172764fada8077d66977eb975:c3bb31d94e9930477887863910879c70e7ad574104d49d018717ee3bcbc49901",
+            "7dacf399ba514b79b900e2454562631b:306c545b6447c1c424652c4e92b8b5b3997029f7d2efb8f8e68aa776d07600ec",
+            "fac03f108ab54b1e8d155fa2bf0c2f7e:a285f5a06d3d18a3c4ca7cad6407f4b3f436486e9fa2de999ff99f3e943549cb",
+            "fac03f108ab54b1e8d155fa2bf0c2f7e:e0e5e1595efd2448b487ddfd179d5202a4db33e87aff6d9fd80c187e764ac8fb",
+            "7dacf399ba514b79b900e2454562631b:60642e52c757d98ad67a9d8a4773120c39e0c648659d288bc9589f391bdda750",
+            "e3cc9c7cb2aa4268b7252f92596d3a5d:9af8060ff882606e4b462d6ae35cd39f4db5ce5c4fbcda9658b5773349882853",
+            "e3cc9c7cb2aa4268b7252f92596d3a5d:d87434588aa7547e1462f686aec002f19e8fcaf1e97fac5237cf970251bb9164",
+            "5a81d7bb396c419289c29458eae2b814:52389b526c72d3be33c6dbeb9c13f677b8d78839bd734fdeac6ddf4d6a1c1786",
+            "c7389a7c99144fb18bdaf84703ce93a6:4977549c5d2dc9b938aabec691fc46384c3d7bf2e639e14326888ee18e8461c3",
+            "c4efb8692c33453fb7d282034ec03e4a:4fa46d71f1278cc1b7de69221657790e759bea7f58e1cd7cd9594c230d4c22b8",
+            "5a81d7bb396c419289c29458eae2b814:17a44cd861d1e18ad273e22784df89396c8f232a1822869d5724371e2ce879a6",
+            "5a81d7bb396c419289c29458eae2b814:05405978bba35161c7891e3839dc2bb9d858e7ef4902598ce116dfeba29456fa",
+            "2ece8cc1de17472ebfc7922439a9a383:8ce23b68ad839be1733734881b29ccdfbe1146af59068d6389294b88cd533d76",
+            "731e427e913546fb92ac99e4103d83ba:4aa5026d0dae74015a183f5f2e95732a9523a2f6fa08f6e0a1f311d700ecaf2a",
+            "000027f3f9af4f709257baae9e068d9b:48ed3464e9f7ba2920aca82633a7de3653b926844fbb5dc19381a4fb7b3c7b6e",
+            "b4b72f05311d461e85e1f3c0b4d37004:6e906a37ecab5834d57d81a3d15d9deebbe9be9612112e22810c05244952da3b",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "8b980b9115644b18adb21d61ff634f2e:102f42c1eda8f9d3bf07f233c512dedccb292f803d1716d49b7ca925012547be",
+            "c7389a7c99144fb18bdaf84703ce93a6:102c5cc8b9014fba5891dc0631fa393df609f48c7540b27585ff1ca19557c41d",
+            "b4b72f05311d461e85e1f3c0b4d37004:e27d94924bed2d61a8b2885123417786a6331fd0e5b41a3818185271cd3345fd",
+            "867c9bc005434ff09afd3269a3506400:f98884f58fd4c482ebf1ab5302d4153f2149f254dfc7bc9d0a115c07be9b723f"
+          ]
+        },
+        {
+          "query": "Hofstede model components dimensions",
+          "route": "semantic",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "812cce4c68464962bf323f81cdfdedb7:a06bbad30cbdf34c61d323dab18bb50bf0b3e8901b0e32ffda95609c16597168",
+            "2938466d81d94ddb9252e4bbdab33287:13983e36315a660ff8bb1b76ab8dbb41c86b54c774cc3c923523f1f8f922212a",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "812cce4c68464962bf323f81cdfdedb7:0d37a684d9681ef4eb4f548f555ecd6e40673d63d166eb0218fbf975f1470a59",
+            "2df9b57c2946460fbe54621650a6c9f3:105a0a3e7acc192a26aecf0b4fd76b96dad6c2080847f07987f2870492f88814",
+            "2df9b57c2946460fbe54621650a6c9f3:a022c76a4392fc10b01ca0d45856bff0e5c107bbf399d85dc6c5f16f1a7dcd83",
+            "812cce4c68464962bf323f81cdfdedb7:f218b50317976fb4f3cd79abc6c2acf996b2d5eed36b61189d9780f239f1c584",
+            "731e427e913546fb92ac99e4103d83ba:4b14744c44d0b8e416daaaeb2b6576cfcb0e3f5df6187de97dffb80001794a04",
+            "ad37a99172764fada8077d66977eb975:109b1247120c4d6d871eb83fb3e3a3488819ebc884f4ac2a3d6c6ce78f115367",
+            "2938466d81d94ddb9252e4bbdab33287:2411f558d40e9cbabfc83d95c056a7e9c080b19a3f0eaab821f483f8181033f3",
+            "ad37a99172764fada8077d66977eb975:bdd7d371711759b45d990caa41f16506d3994fe10d1a9f6b179441600801c51a",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "2938466d81d94ddb9252e4bbdab33287:364c1b02cf8bb470b3928e4086cc44f84cd982171104864b68ddcc9e63c928df",
+            "f7433362b8c14241a9ebbdba824151fc:0f0fe734edbb5fe7b708e11a84909edd8205e311333b781b3759f9d9d68d2916",
+            "f7433362b8c14241a9ebbdba824151fc:a3ea4db54054ea6c57376b40074712f5e8c0ac2244c93f0d2aa0874482753d00",
+            "f7433362b8c14241a9ebbdba824151fc:05709c95766c0a59e9806d1e889d26fb014a4559da9e045f04fdbb2806bc0947",
+            "2938466d81d94ddb9252e4bbdab33287:ac3bc36c842984939116e91b570293b55ad151a865b51e576b2dbbf1653575d8",
+            "731e427e913546fb92ac99e4103d83ba:54f4ebd648343d6986c5e2a2c85b7aa137263deca45247e38a956e3123b087c9",
+            "2df9b57c2946460fbe54621650a6c9f3:ee50e379f64bf0a69d882ff63598bc96bf8968c94b99866c592a08eee04ba667",
+            "61b5515a043d42af81259927e7ad2007:c76662efbbc9afd6aec7e665d8c6e85db979961584c01e1d2468abce9e7557ef",
+            "ad37a99172764fada8077d66977eb975:561bec95b50486402213f9ffbd67f65a00c6b1a2d40fa8c169be54c8da967b4c",
+            "2938466d81d94ddb9252e4bbdab33287:ee5ad0e2647c08af0d27d9cd747a5a9a4b2c7cae4d8e5863786eeb089b5091cf",
+            "fac03f108ab54b1e8d155fa2bf0c2f7e:3a222cb570bd053ba292447d5c89f69276c5498762518ac266abf654f02b48aa"
+          ]
+        },
+        {
+          "query": "文化概念与文化模型 relationship between culture and models",
+          "route": "keyword",
+          "candidates": [
+            "6db4d82866584e21a719c38fe583bc23:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "b1b50537ecac48a6b203b17adee5164d:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "bc2e42cc419943e797cfa55574fd3853:2269fca212d965d07a4f211e640500e277e0f7d2102fe5dd3f657ef8397440d5",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:e1f351b75eace5af1a2eb31fb2823b1cbd6535482c910266805ae95f5ac1698e",
+            "f7433362b8c14241a9ebbdba824151fc:a56a67936783edb89c1dada33d0dd4482f74a75e24e67f60633f4a6c65c2a413",
+            "7dacf399ba514b79b900e2454562631b:2825303db4caba8ba634f4abda62d4af6800d6d446079a9ccf5508fd4194c08f",
+            "b85d5e418691434cbdfc6de710bf7895:eefdec37aad437b33eec204115c0a9136c5edeabfe6e145bd8f386860819bdf2",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:6e4455a84e818914f3ca8090fa8ded5e2740d788ecfe2807e5c271b9b9b19233",
+            "6db4d82866584e21a719c38fe583bc23:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "b1b50537ecac48a6b203b17adee5164d:fb533e0b647a64add0be859c80dad5682651a6de163af2fadc8dacec9ef482aa",
+            "6db4d82866584e21a719c38fe583bc23:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "b1b50537ecac48a6b203b17adee5164d:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "bc2e42cc419943e797cfa55574fd3853:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:74f03f89b684cd85edb3e832b83274dfeb8e8bcb2ccf33ab832c7270bd6e84eb",
+            "b85d5e418691434cbdfc6de710bf7895:0e620e80e4838da948a054647f8517c7a9791c2e777570e816b1112372c11449",
+            "0042e73b4ffc448a8c9583751a828aa7:01faa9b25cf9b9f4491c5a329e911445648eeb9a603eb76a3a406dff0254c504",
+            "6db4d82866584e21a719c38fe583bc23:9f047c15167e0ca238450b737902cd8402f077fe55d27933122d2c60bec5c992",
+            "b1b50537ecac48a6b203b17adee5164d:9f047c15167e0ca238450b737902cd8402f077fe55d27933122d2c60bec5c992",
+            "bc2e42cc419943e797cfa55574fd3853:9f047c15167e0ca238450b737902cd8402f077fe55d27933122d2c60bec5c992",
+            "b85d5e418691434cbdfc6de710bf7895:abb8efaf573cbfd8646853f88f7c6045d36865337eb74c380ecc5f54921e6031",
+            "0042e73b4ffc448a8c9583751a828aa7:ac424bc53e4b36cc111dc0c9daf1cc06868e5a858e83e0e83d218003e8813a80",
+            "2df9b57c2946460fbe54621650a6c9f3:83c4bccf0d14dc1f2ffd036bd63ab6e708f3af92e553d4e6d7e1d5c9417d7901",
+            "0042e73b4ffc448a8c9583751a828aa7:38dbbb5fafc81cd97e33b7ecf0d621d26de06ee3a4075014ad8ea17714180d20",
+            "0042e73b4ffc448a8c9583751a828aa7:4c4c85661ca29ba6318a3474ed7431574afdb093e24579d11c07c2062f156baf",
+            "0042e73b4ffc448a8c9583751a828aa7:bde05436a08111e2da4101cd96b0b78acc93bb79d1cb95e419f3fe93b30db276",
+            "0042e73b4ffc448a8c9583751a828aa7:d77ef36c552e86980dbcfddc14a00d792eccbcd31ba0c5a5b89103dc1895d853",
+            "a649e204f1b144e688212a519dd55f92:b651ba82c71477e53e1e0612b508cc2d4e0a8ef67cf2cf15a22a5f8083087dff",
+            "6db4d82866584e21a719c38fe583bc23:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "b1b50537ecac48a6b203b17adee5164d:5534d6c8ae8f62cceb9af3e4410fe11e628ac9a43ba61a78ea3e977c609afc94",
+            "facc734e7e2442f496916f41c8bcb53d:a69b18e880fa103d30bec2843006f000d2c1300f48d0b1f1d900af2aa4f1fb0e",
+            "53f5fe196ce04b7bae26ed2694d03f3f:5f6d19248af8dd2c1ae2a158ef9524718290c5590becd93b207210f43ed089d3",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+          ]
+        },
+        {
+          "query": "文化概念与文化模型 relationship between culture and models",
+          "route": "semantic",
+          "candidates": [
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "facc734e7e2442f496916f41c8bcb53d:a208b8bc426483c0887b131f710279d26c10a42bc6cdb6cc23c47970b0f8aa23",
+            "b85d5e418691434cbdfc6de710bf7895:0e620e80e4838da948a054647f8517c7a9791c2e777570e816b1112372c11449",
+            "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+            "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "53f5fe196ce04b7bae26ed2694d03f3f:74dc7031ab97d2d0366fb393edddee90fb5c649e14a5a5b5e20de39a434debf0",
+            "facc734e7e2442f496916f41c8bcb53d:c2aa6de235b38d70693eec5860888343d81f999e8eb42eb6ef987f2d99ce4903",
+            "6db4d82866584e21a719c38fe583bc23:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "bc2e42cc419943e797cfa55574fd3853:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "53f5fe196ce04b7bae26ed2694d03f3f:0b5cf66bf3dee30b16170fc2dac53c926a019b63aacb603c5fe7d111e691a5e2",
+            "fac03f108ab54b1e8d155fa2bf0c2f7e:7d3c13ca9c64cf41c5ebee00735ecc947e3f3da89b472c751740f9ec510bfcce",
+            "facc734e7e2442f496916f41c8bcb53d:6df111fd0d82fa761ddd5e83f514b98baca381d35c9e049cde1b4478d60defcb",
+            "b1b50537ecac48a6b203b17adee5164d:68b96f34e77a98ee090cf977ba6adc440b0232ab889d7ea30035276bbf561925",
+            "b7c0d6baadc74e5fb38444b180239870:db6ed66dab634cf701c0913b42d4ae4a044140f05f011aac8d612032849b8716",
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "57206d6ea7bc4a1da8580e7d1c46f99c:6e4455a84e818914f3ca8090fa8ded5e2740d788ecfe2807e5c271b9b9b19233",
+            "facc734e7e2442f496916f41c8bcb53d:b7b5a44d93f8518606662ce473d631393e432755b4db70d0db1e8e57ad3a6064",
+            "b7c0d6baadc74e5fb38444b180239870:4f1888857f189f35a12629eeae9c7457ce460318f1123b0688e038877416ae53",
+            "f7433362b8c14241a9ebbdba824151fc:2c44e4609c98836d3ebd4c5345e86eec49aba7ed21d7a785c0aca23d24fd0b38",
+            "facc734e7e2442f496916f41c8bcb53d:c119b78ae090f6ad061ce5985c45b3f3b616e1a860cbabf6fb9f27064c9d7592",
+            "facc734e7e2442f496916f41c8bcb53d:bc0d2886946de548ac110b97c6797a8737c449c0d33317ac4cb4e387dcdfc4a3",
+            "6db4d82866584e21a719c38fe583bc23:a0159d041470a371e68534bd0ac0bf2f84219268aba080ded34b723b0f66291a",
+            "b85d5e418691434cbdfc6de710bf7895:eefdec37aad437b33eec204115c0a9136c5edeabfe6e145bd8f386860819bdf2"
+          ]
+        },
+        {
+          "route": "context_rerank",
+          "mode": "standard",
+          "pool_size": 44,
+          "parents": [
+            "facc734e7e2442f496916f41c8bcb53d",
+            "b1b50537ecac48a6b203b17adee5164d",
+            "6db4d82866584e21a719c38fe583bc23"
+          ],
+          "reused": 0,
+          "elapsed_ms": 23453.6
+        },
+        {
+          "route": "selection",
+          "selected": [
+            "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb",
+            "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a",
+            "facc734e7e2442f496916f41c8bcb53d:aea3d160bea099e806ffff68d48ce6644a724013f22222d7128468ad3da7874f",
+            "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb",
+            "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394",
+            "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c",
+            "facc734e7e2442f496916f41c8bcb53d:a3461834843a367989acfd79d255de05069fb9697e3f5fc0a7d55fd6db2992de",
+            "facc734e7e2442f496916f41c8bcb53d:c41209915b1b3019ec680ad5d7cef9dc9c9997bd03637f90b9b396fcd66cb1fc",
+            "facc734e7e2442f496916f41c8bcb53d:7008ea74aa89856ab07eed85d983c9981706f44d0ef0c9a9df3dc79251ab82ed",
+            "facc734e7e2442f496916f41c8bcb53d:8395266038d25a6fe30d0b21d58d5dc75a7546ab41fef9d496b614cd257cdb6f",
+            "facc734e7e2442f496916f41c8bcb53d:555717a7e5c54fff5a5cd4e7eb72532f81d435e81a256c685d130bbe21e2292b",
+            "facc734e7e2442f496916f41c8bcb53d:bb5eed939b7ee51db2abbeb6a231672291e6ff0c109d7c5201ab5843776313b9"
+          ],
+          "related": [],
+          "dropped": 24
+        },
+        {
+          "route": "synthesis",
+          "needs": [
+            "文化的定义是什么？",
+            "霍夫斯塔德的模型是怎么样的？"
+          ],
+          "missing": [],
+          "missing_unverified": false,
+          "verdicts": {
+            "C1": "full",
+            "C2": "full",
+            "C3": "full",
+            "C4": "full",
+            "C5": "full",
+            "C6": "full",
+            "C7": "unsupported",
+            "C8": "unsupported",
+            "C9": "full",
+            "C10": "full",
+            "C11": "full",
+            "C12": "full",
+            "C13": "full",
+            "C14": "full",
+            "C15": "full"
+          },
+          "omitted": {
+            "C7": "background",
+            "C8": "background"
+          },
+          "repaired": 0,
+          "added": 0,
+          "rejected_repairs": 0,
+          "invalid_draft_claims": 0,
+          "recheck_failed": false
+        }
+      ],
+      "retrieval_ms": 23922.2,
+      "total_ms": 47013.9,
+      "model_usage": [
+        {
+          "input_tokens": 88,
+          "output_tokens": 63,
+          "total_tokens": 151
+        },
+        {
+          "input_tokens": 5334,
+          "output_tokens": 2171,
+          "total_tokens": 7505
+        },
+        {
+          "input_tokens": 7255,
+          "output_tokens": 437,
+          "total_tokens": 7692
+        }
+      ],
+      "follow_up": "standalone",
+      "follow_up_ms": 17.1
+    },
+    "search_mode": "standard",
+    "time_range": {},
+    "query_id": "a41c4342cb6f4b92aaf5868123e2082c",
+    "question": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+    "session_id": "e32fac38a0b54e15b5c139a1d2503a3c",
+    "parent_query_id": null,
+    "_source_ids": null,
+    "_lookup": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+    "_asked_at": "2026-12-05T01:30:37.282293+00:00"
+  },
+  "harness_record": "sourcefold-relevance-live-20261205/browser-culture.json",
+  "limitation": "Direct run is new; Harness is an actual earlier production record, not a simultaneous paired benchmark."
+}

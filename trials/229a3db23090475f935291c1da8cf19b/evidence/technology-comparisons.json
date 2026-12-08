@@ -1,0 +1,159 @@
+{
+  "provenance": "Historical executed experiments; consolidated 2026-12-05, not a new simultaneous evaluation.",
+  "scoring": {
+    "strict_points": 14,
+    "facts": 40,
+    "T02_workshop_date": "not scored until evidence available"
+  },
+  "versions": {
+    "baseline": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "IM2_v2": [
+      3,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "ordinary_v2": [
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0
+    ]
+  },
+  "fixed_pool_ranking": [
+    {
+      "method": "BGE",
+      "context": 22,
+      "answer": 13,
+      "strict": 4,
+      "score_seconds": 166.4,
+      "hardware": "CPU"
+    },
+    {
+      "method": "Contextual BGE",
+      "context": 28,
+      "answer": 14,
+      "strict": 4,
+      "score_seconds": 187.49,
+      "hardware": "CPU"
+    },
+    {
+      "method": "ColBERT",
+      "context": 16,
+      "answer": 9,
+      "strict": 3,
+      "score_seconds": 0.205,
+      "hardware": "GPU; vectors ready; encoding 15.35s separately"
+    },
+    {
+      "method": "Qwen3-Reranker-0.6B",
+      "context": 22,
+      "answer": 11,
+      "strict": 3,
+      "score_seconds": 14.46,
+      "hardware": "GPU"
+    },
+    {
+      "method": "BGE-Small cosine",
+      "context": 13,
+      "answer": 5,
+      "strict": 1,
+      "score_seconds": 0.00748,
+      "hardware": "CPU; cached vectors; read 1.27s separately"
+    }
+  ],
+  "fixed_evidence_synthesis": {
+    "before": {
+      "facts": 14,
+      "strict": 4,
+      "input_tokens": 28542,
+      "output_tokens": 3365,
+      "median_seconds": 6.07
+    },
+    "v2": {
+      "facts": 26,
+      "strict": 7,
+      "input_tokens": 72600,
+      "output_tokens": 8909,
+      "median_seconds": 13.61
+    }
+  },
+  "full_rerank": {
+    "before": {
+      "scored": 112,
+      "context": 15,
+      "strict": 2,
+      "median_seconds": 12.3
+    },
+    "after": {
+      "scored": 908,
+      "context": 22,
+      "strict": 4,
+      "median_seconds": 194.8
+    }
+  },
+  "need_id_experiment": {
+    "before": {
+      "completed": 7,
+      "facts": 25,
+      "strict": 5
+    },
+    "new_first_run": {
+      "completed": 5,
+      "facts": 17,
+      "strict": 5
+    },
+    "format_repair": {
+      "facts": 25,
+      "strict": 5
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/history/2026-12-02-retrieval.md",
+      "sections": [
+        "T01–T07 主评测基线",
+        "RRF 全量候选进入 BGE"
+      ],
+      "sha256": "374d2700712295a86b85b127428da2caf32ed5ab905759f8ceff800cd2aaabe8"
+    },
+    {
+      "path": "docs/history/2026-12-04-sourcefold-combined.md",
+      "sections": [
+        "七题对照",
+        "BGE-Small 同池复测"
+      ],
+      "sha256": "68e1cc3be2223881af65fc57f4bfc1fc2ae7bfdd96fad8893efce5103ced2d9e"
+    },
+    {
+      "path": "docs/history/2026-12-04-sourcefold-im1-rankers.md",
+      "sections": [
+        "七题对照",
+        "回答生成与引用核验 v2"
+      ],
+      "sha256": "af5f74bcef63346f2a28907d1a455456496657f66256f3f6e85d639a844f5622"
+    },
+    {
+      "path": "docs/search-depth.md",
+      "sections": [
+        "普通档回答得分",
+        "七题切题核验对照"
+      ],
+      "sha256": "09bf00927f78225f8cd9912a8a77e49dfdff6f5bc64e266f4de195be2b8592f1"
+    }
+  ]
+}

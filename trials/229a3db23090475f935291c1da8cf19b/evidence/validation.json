@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Hong_Kong",
+  "checks": [
+    {
+      "command": "python -m pytest -q backend/tests",
+      "result": "34 passed, 1 warning in 113.32s",
+      "scope": "current root source; copied backend parity checked"
+    },
+    {
+      "command": "npm.cmd run build",
+      "result": "passed",
+      "scope": "delivered source"
+    },
+    {
+      "command": "node demo/check-regression.mjs",
+      "result": "T03/T05/T06/T07 passed",
+      "scope": "delivered source"
+    },
+    {
+      "command": "python scripts/submission_t_evidence.py",
+      "result": "Qwen T01 direct response and T07 actual model accepted; feedback, Wiki revisions 1/2, four date checks passed; permission revocation 404"
+    },
+    {
+      "check": "Word rendering",
+      "result": "main report 7 pages, run guide 2 pages; rendered with local Office COM and visually inspected every page"
+    },
+    {
+      "check": "source parity and credential exclusion",
+      "result": "src/backend/public byte parity passed; active API key absent in all delivery files; runtime DB/cache files excluded"
+    },
+    {
+      "check": "root demo",
+      "result": "index.html byte-identical to frozen demo/index.html"
+    }
+  ],
+  "limitations": [
+    "No new simultaneous full T01-T07 relevance-v1 evaluation",
+    "T07 supplement is explicitly derived maintenance sample, not new original notice",
+    "No clean-machine dependency/model download test",
+    "HTML actual browser visual acceptance not performed in this task"
+  ],
+  "source_snapshot": "current working tree, not just Git HEAD",
+  "zip_created": false,
+  "report_revision": {
+    "date": "2026-12-05",
+    "file": "SourceFold参赛报告_新版.docx",
+    "pages": 8,
+    "verification": "All 8 rendered pages visually inspected; diagram embedded in Word; source behavior checked against production modules. No model or product tests re-run for this prose-only revision."
+  },
+  "report_completion": {
+    "date": "2026-12-05",
+    "file": "SourceFold参赛报告_补全版.docx",
+    "pages": 15,
+    "preserved": "All author-edited paragraph/table XML blocks retained in order",
+    "checks": [
+      "all rendered pages visually inspected",
+      "six required categories indexed and substantive excerpts included",
+      "historical groups and comparability limits documented",
+      "source-only ZIP isolation and build verified"
+    ],
+    "not_executed": "No new model experiments or full backend suite for this document/package-only update"
+  },
+  "prompt_revision": {
+    "file": "SourceFold参赛报告_提示词修订版.docx",
+    "pages": 15,
+    "basis": "PROMPTS.md P01-P06 and implementation/experiment ledger",
+    "checks": [
+      "all pages rendered and visually inspected",
+      "unrelated report XML blocks preserved",
+      "21 source files copied byte-for-byte including PROMPTS.md",
+      "configured workspace/process credentials excluded from selected copied files"
+    ],
+    "model_tests_run": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "source": "current working tree, runtime files copied byte-for-byte",
+  "zip": "SourceFold-source-20261205.zip",
+  "sha256": "4e3c122be54d29c08fa5dcd3a8fcb67e0aea38cfbb3f4c25db346f502f88093f",
+  "files": 926,
+  "checks": [
+    "explicit directory/file allowlist",
+    "symlinks excluded",
+    "all configured workspace keys and current-process credentials excluded",
+    "private-key and live-key pattern scan",
+    "runtime source parity",
+    "ZIP CRC and per-file SHA-256"
+  ],
+  "excluded": [
+    ".git",
+    ".bytedance",
+    ".env and credential files",
+    "runtime databases and logs",
+    "private originals and chats",
+    "model weights",
+    "dependency installations",
+    "other project repositories"
+  ],
+  "findings": [],
+  "limitations": "Does not prove absence of arbitrary unknown secret formats; fixture PDFs/images are synthetic. Installation on a clean target machine has not been tested.",
+  "build_check": "npm.cmd run build passed in the source-only staging tree; tsc and Vite build completed in 2.45s"
+}

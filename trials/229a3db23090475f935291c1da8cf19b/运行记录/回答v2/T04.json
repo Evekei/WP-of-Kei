@@ -1,0 +1,360 @@
+{
+  "case": "T04",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8"
+        ],
+        "Liu Shixiong的论文题为《Advertising persuasion in China: Using Mandarin or Cantonese?》，发表于2013年的Journal of Business Research。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344",
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:0cb3ab0fd8bf4738fea21404362914ae32972fc09234b32e7a0625a95b4cdb0f"
+        ],
+        "该研究通过实验探讨在中国语境下，发言人使用标准普通话口音与本地粤语口音如何影响广告说服力。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344",
+          "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8"
+        ],
+        "研究考察了产品涉入度（高或低）和广告诉求（理性或感性）对口音效果的调节作用。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344",
+          "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8"
+        ],
+        "结果显示，推广高涉入度产品时，使用普通话的广告比粤语广告产生更高的说服力；推广低涉入度产品时则相反。"
+      ],
+      [
+        [
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344",
+          "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8"
+        ],
+        "在广告诉求方面，理性诉求的广告使用普通话比粤语更具说服力，而感性诉求的广告使用粤语比普通话更具说服力。"
+      ],
+      [
+        [
+          "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8",
+          "e3cc9c7cb2aa4268b7252f92596d3a5d:3c7f7f4202d434fb3d1e8899d497e44efd5660a140832296a43412b764b29551"
+        ],
+        "研究指出，口音对广告效果的影响依赖于产品属性和诉求情境，而非标准口音始终占优。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "6db4d82866584e21a719c38fe583bc23:318d85279368b174b444e1d49a8304f5c8113fed5849623635a1b92f5dc7bdf8": [
+        {
+          "span_id": "S1",
+          "text": "中国广告受众／广州大学生 | Shixiong Liu; Xiaoshan Wen; Lina Wei; Weihong Zhao | Advertising persuasion in China: Using Mandarin or Cantonese?"
+        },
+        {
+          "span_id": "S2",
+          "text": "Journal of Business Research, 66, 2013 | 广告语言／口音：普通话vs.粤语 | 品牌态度；广告内容无提示回忆；品牌名称识别 | 未检验独立中介变量 | 产品涉入：高vs.低；广告诉求：理性vs.感性 | 口音的地位／亲和线索；产品涉入与广告诉求匹配视角 | 高涉入产品以普通话广告更有效，低涉入产品以粤语广告更有效；理性诉求更适配普通话，感性诉求更适配粤语。结果体现口音／语言效果依赖产品与诉求情境，而非标准口音始终占优。"
+        }
+      ],
+      "e3cc9c7cb2aa4268b7252f92596d3a5d:f4b7bc5fa3bd3f65dbad2c8eb12c102d1e94d5d3d84b3243a09d3219cdf03344": [
+        {
+          "span_id": "S23",
+          "text": "study experimentally tests how a spokesperson's accents (standard Mandarin accent and local Cantonese"
+        },
+        {
+          "span_id": "S24",
+          "text": "accent) influence advertising persuasion across different product involvements (high- or low-involvement"
+        },
+        {
+          "span_id": "S25",
+          "text": "products) and different advertising appeals (rational or emotional ads)."
+        },
+        {
+          "span_id": "S27",
+          "text": "high (low)-involvement products will produce higher persuasion when the ads use Mandarin (Cantonese)"
+        },
+        {
+          "span_id": "S28",
+          "text": "rather than Cantonese (Mandarin)."
+        },
+        {
+          "span_id": "S29",
+          "text": "In addition, ads with rational (emotional) appeals will result in higher"
+        },
+        {
+          "span_id": "S30",
+          "text": "persuasion when presented in Mandarin (Cantonese) rather than Cantonese (Mandarin)."
+        }
+      ],
+      "e3cc9c7cb2aa4268b7252f92596d3a5d:0cb3ab0fd8bf4738fea21404362914ae32972fc09234b32e7a0625a95b4cdb0f": [
+        {
+          "span_id": "S26",
+          "text": "advertising persuasiveness in a Chinese context."
+        }
+      ],
+      "e3cc9c7cb2aa4268b7252f92596d3a5d:3c7f7f4202d434fb3d1e8899d497e44efd5660a140832296a43412b764b29551": [
+        {
+          "span_id": "S1",
+          "text": "CrossMark"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "论文主题/研究问题",
+        "主要发现/结论"
+      ],
+      "missing": [],
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full",
+        "C5": "full",
+        "C6": "full"
+      },
+      "repaired": 0,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 6815,
+        "output_tokens": 785,
+        "total_tokens": 7600
+      },
+      "ms": 8000.2,
+      "response": {
+        "status": "answered",
+        "needs": [
+          "论文主题/研究问题",
+          "主要发现/结论"
+        ],
+        "missing": [],
+        "claims": [
+          {
+            "text": "Liu Shixiong的论文题为《Advertising persuasion in China: Using Mandarin or Cantonese?》，发表于2013年的Journal of Business Research。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          {
+            "text": "该研究通过实验探讨在中国语境下，发言人使用标准普通话口音与本地粤语口音如何影响广告说服力。",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S23"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S24"
+              },
+              {
+                "evidence_id": "E8",
+                "span_id": "S26"
+              }
+            ]
+          },
+          {
+            "text": "研究考察了产品涉入度（高或低）和广告诉求（理性或感性）对口音效果的调节作用。",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S24"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S25"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          {
+            "text": "结果显示，推广高涉入度产品时，使用普通话的广告比粤语广告产生更高的说服力；推广低涉入度产品时则相反。",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S27"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S28"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          {
+            "text": "在广告诉求方面，理性诉求的广告使用普通话比粤语更具说服力，而感性诉求的广告使用粤语比普通话更具说服力。",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S29"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S30"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          {
+            "text": "研究指出，口音对广告效果的影响依赖于产品属性和诉求情境，而非标准口音始终占优。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E4",
+                "span_id": "S1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 7557,
+        "output_tokens": 659,
+        "total_tokens": 8216
+      },
+      "ms": 5642.0,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          "C2": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S23"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S24"
+              },
+              {
+                "evidence_id": "E8",
+                "span_id": "S26"
+              }
+            ]
+          },
+          "C3": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S24"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S25"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          "C4": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S27"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S28"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          "C5": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E3",
+                "span_id": "S29"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S30"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              }
+            ]
+          },
+          "C6": {
+            "status": "full",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S31"
+              },
+              {
+                "evidence_id": "E3",
+                "span_id": "S32"
+              }
+            ]
+          }
+        },
+        "additions": [],
+        "missing": []
+      }
+    }
+  ],
+  "time_ms": 13643.7
+}

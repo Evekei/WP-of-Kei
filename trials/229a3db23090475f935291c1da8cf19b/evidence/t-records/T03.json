@@ -1,0 +1,105 @@
+{
+  "case": "T03",
+  "status": "partial",
+  "first_ms": 25581.13130007405,
+  "complete_ms": 25652.926100068726,
+  "events": [
+    [
+      "stage",
+      4.091000068001449,
+      "searching"
+    ],
+    [
+      "stage",
+      9840.738300001249,
+      "answering"
+    ],
+    [
+      "delta",
+      25581.13130007405,
+      null
+    ],
+    [
+      "delta",
+      25589.194800006226,
+      null
+    ],
+    [
+      "delta",
+      25597.68950007856,
+      null
+    ],
+    [
+      "delta",
+      25602.380700060166,
+      null
+    ],
+    [
+      "delta",
+      25606.363099999726,
+      null
+    ],
+    [
+      "complete",
+      25652.926100068726,
+      null
+    ]
+  ],
+  "stages": [
+    {
+      "route": "ordinary_http",
+      "rerank": false,
+      "query_count": 1,
+      "recall_ms": 112.77449992485344,
+      "score_ms": 0.004300032742321491,
+      "assembly_ms": 5.564299994148314,
+      "pool": 24,
+      "scored": 0,
+      "parents": [
+        "7dacf399ba514b79b900e2454562631b",
+        "812cce4c68464962bf323f81cdfdedb7",
+        "2938466d81d94ddb9252e4bbdab33287"
+      ]
+    },
+    {
+      "route": "ordinary_http",
+      "rerank": true,
+      "query_count": 5,
+      "recall_ms": 114.33809995651245,
+      "score_ms": 7999.4880999438465,
+      "assembly_ms": 10.766600025817752,
+      "pool": 92,
+      "scored": 92,
+      "parents": [
+        "7dacf399ba514b79b900e2454562631b",
+        "f7433362b8c14241a9ebbdba824151fc",
+        "2938466d81d94ddb9252e4bbdab33287"
+      ]
+    }
+  ],
+  "model_calls": [
+    [
+      "rewrite",
+      1510.801799944602
+    ],
+    [
+      "draft",
+      9589.567200047895
+    ],
+    [
+      "audit",
+      4599.818799993955
+    ],
+    [
+      "recheck",
+      1535.1245000492781
+    ]
+  ],
+  "permitted_versions": 51,
+  "usage": [
+    {},
+    {},
+    {},
+    {}
+  ]
+}

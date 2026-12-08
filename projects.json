@@ -82,7 +82,7 @@
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"幕词 Scene 是一款在本机运行的英语学习工具，适合想通过追剧、看视频和读英文原著积累词汇的人。平时看剧遇到生词，切出去查容易打断剧情，顺手记下又常常忘了它出现在哪一幕。幕词把查词、收藏和复习放进同一个应用，让用户从自己感兴趣的内容里学英语。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"8bb934cdad3841f0bd032a0fcb15215c\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"看剧时，点击画面中的英文字幕，就能查看单词的音标、词性和中文释义，也可以顺手收藏，播放会继续。遇到没听清的对白，可以放慢速度，或打开随播放滚动的字幕列表，回看前后几句。字幕支持中英双语、仅英文和仅中文。用户可以导入本地视频或 YouTube 视频，缺少英文字幕时，应用可在本机识别语音并生成机器译文。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"ebafb028684f4395b9e94bc5da72d930\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"收藏单词时，应用会保存它所在的原句和对应的播放时间。同一个词在不同剧集或场景中出现，可以保留多条来源，复习时直接跳回那段对白，听听人物当时怎么说。遇到想学的口语表达，也可以选中短语或整句收藏。应用会根据用户标记的掌握情况安排间隔复习，把看剧时随手存下的内容变成之后能温习的素材。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"除了视频，幕词也提供英文长篇、诗集和杂志阅读。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"ac44a6a57d1a490c8784f2712f1f5e94\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"读到生词可以在正文中点查，喜欢的句子可以连同出处一起收藏，下次打开还能从上次的位置继续。无论是一句台词还是一段原文，用户都能把它带回原来的语境里再读一遍。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"5fbbc6c8d0f44405bf863d3a1c7fc70b\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}}]}",
     "descriptionFormat": "rich",
     "sortOrder": 1,
-    "featuredOrder": 1,
+    "featuredOrder": 2,
     "files": [
       {
         "id": "80f98c6bd48642129c1e7425d9521875",
@@ -119,7 +119,7 @@
   {
     "id": "e1809ab363934228848afadbeb8acd43",
     "title": "DPetty",
-    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"DPetty 是一款桌面效率伴侣。项目的核心是帮助用户用 Status 管理不同工作情境，并尽可能自动恢复相应的应用与窗口环境；桌面宠物提供陪伴，也会随着工作状态呈现相应反馈。提醒、活动统计和 Codex Reset Monitor 则补充了工作过程中的时间与进度管理。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"Status 管理与工作环境恢复是项目的主线。用户可以为学习、工作、游戏或休息等情境创建 Status，并配置关联的应用和窗口布局。切换 Status 时，DPetty 会发现相关应用，启动或复用应用窗口，再尝试匹配窗口并恢复布局。执行结果会逐项呈现，也支持取消。它的作用是把“进入某种工作情境”从逐个打开软件、整理窗口，变成一次有记录、可重复的切换。如开机后自动启动，点击status运行后自动打开相关应用并配置到对应的窗口与虚拟桌面等。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"412adfd28e5d4c589b6e2565aa226960\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"Codex Reset Monitor用于监测 Codex 的重置相关信息。启用后，后台能够事实检测Codex重置相关帖子与信号，帮助用户及时掌握重置情况，为保存进度、安排工作和衔接后续任务提供参考。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"07efb92824144f11aa924e0fb2f9f994\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"提醒管理负责记录需要在指定时间处理的事项。提醒可设置到期时间与独立的提醒时间。应用运行期间，后台会检查到期提醒并显示应用内提示。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"活动统计与软件时长追踪帮助用户回看时间投入。统计可以汇总整体及各 Status 的活跃、空闲时间。在本地保存每日运行时长，统计页按总时长展示常用应用，并区分前台、后台和未分类时间。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"d336290977ab4734a804a1e0b5e60429\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"整体设计上，DPetty 将这些能力围绕本地桌面工作流组织起来：Status 负责定义情境，执行链负责恢复环境，提醒和统计补足时间管理，Codex Reset Monitor关注使用周期，而桌面宠物则提供状态反馈与陪伴。配置和业务状态以本地管理为主，执行能力按系统与应用支持情况启用，并在能力不足时提供相应回退。\"}]}]}",
+    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"DPetty 是一款桌面效率伴侣。项目的核心是帮助用户用 Status 管理不同工作情境，并尽可能自动恢复相应的应用与窗口环境；桌面宠物提供陪伴，也会随着工作状态呈现相应反馈。提醒、活动统计和 Codex Reset Monitor 则补充了工作过程中的时间与进度管理。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"Status 管理与工作环境恢复是项目的主线。用户可以为学习、工作、游戏或休息等情境\"},{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"创建 Status\"},{\"type\":\"text\",\"text\":\"，并配置关联的应用和窗口布局。切换 Status 时，DPetty 会发现相关应用，启动或复用应用窗口，再尝试匹配窗口并恢复布局。执行结果会逐项呈现，也支持取消。它的作用是把“进入某种工作情境”从逐个打开软件、整理窗口，变成一次有记录、可重复的切换。如\"},{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"开机后自动启动，点击status运行后自动打开相关应用并配置到对应的窗口与虚拟桌面等\"},{\"type\":\"text\",\"text\":\"。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"412adfd28e5d4c589b6e2565aa226960\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"Codex Reset Monitor用于\"},{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"监测 Codex 的重置相关信息\"},{\"type\":\"text\",\"text\":\"。启用后，后台能够事实检测Codex重置相关帖子与信号，帮助用户及时掌握重置情况，为保存进度、安排工作和衔接后续任务提供参考。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"07efb92824144f11aa924e0fb2f9f994\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"提醒管理负责记录需要在指定时间处理的事项。提醒可设置到期时间与独立的提醒时间。应用运行期间，后台会检查到期提醒并显示应用内提示。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"3d23456df98f4b65a91b84df88ffaa0e\"}},{\"type\":\"image\",\"attrs\":{\"assetId\":\"de2a8b63671b47feb754d0a6495a3146\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"活动统计与软件时长追踪帮助用户回看时间投入。统计可以汇总整体及各 Status 的活跃、空闲时间。在本地保存每日运行时长，统计页按总时长展示常用应用，并区分前台、后台和未分类时间。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"d336290977ab4734a804a1e0b5e60429\"}},{\"type\":\"image\",\"attrs\":{\"assetId\":\"f1da4b54566a432ea3a8b95a885e1bd5\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"整体设计上，DPetty 将这些能力围绕本地桌面工作流组织起来：Status 负责定义情境，执行链负责恢复环境，提醒和统计补足时间管理，Codex Reset Monitor关注使用周期，而桌面宠物则提供状态反馈与陪伴。配置和业务状态以本地管理为主，执行能力按系统与应用支持情况启用，并在能力不足时提供相应回退。\"}]}]}",
     "descriptionFormat": "rich",
     "sortOrder": 3,
     "featuredOrder": 2,
@@ -147,16 +147,46 @@
         "kind": "cover",
         "name": "exec-b1140119-6f48-453c-aa23-c74f77d88f48.png",
         "url": "./media/8110bc286f604832b3f0d85da8b11262/exec-b1140119-6f48-453c-aa23-c74f77d88f48.png"
+      },
+      {
+        "id": "3d23456df98f4b65a91b84df88ffaa0e",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/3d23456df98f4b65a91b84df88ffaa0e/image.png"
+      },
+      {
+        "id": "9c1e1abd803c49c28896e93308c37d28",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/9c1e1abd803c49c28896e93308c37d28/image.png"
+      },
+      {
+        "id": "de2a8b63671b47feb754d0a6495a3146",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/de2a8b63671b47feb754d0a6495a3146/image.png"
+      },
+      {
+        "id": "6e066f5483f74c5cb2756c09aff72afa",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/6e066f5483f74c5cb2756c09aff72afa/image.png"
+      },
+      {
+        "id": "f1da4b54566a432ea3a8b95a885e1bd5",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/f1da4b54566a432ea3a8b95a885e1bd5/image.png"
       }
     ]
   },
   {
     "id": "5323332e0d2741f4b7161db287b77d60",
     "title": "College Counter",
-    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"College Counter 是一款面向课程学习与研究资料管理的本地资料工作台。它帮助用户把分散在文件夹中的讲义、论文、笔记等资料组织起来，并围绕这些资料进行检索、问答和知识整理。项目以原始文件为事实依据，强调回答能够回到具体资料与原文位置，方便用户核对内容。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"项目的核心功能包括：\"}]},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"资料导入与归档\"},{\"type\":\"text\",\"text\":\"：用户可以设置自己的知识库文件夹，并将资料导入工作台。导入的文件会先复制到应用收件箱，再按课程或研究项目归档；原始资料保持不变，归档操作支持撤销。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"63b1d703111c4738acf8f8e22d299086\"}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"资料解析与检索\"},{\"type\":\"text\",\"text\":\"：系统按文件格式解析资料内容，建立可用于检索的索引。用户可以用关键词或自然语言查找相关内容，并查看匹配资料及其上下文。\"}]}]},{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"基于资料的问答\"},{\"type\":\"text\",\"text\":\"：用户可以针对本地资料提问。回答以检索到的原文证据为基础，并尽可能展示来源文件和位置；当检索覆盖有限时，系统会说明范围限制。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"a1adb2c511784986b545f86cf62e4275\"}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"课程内容提取与比较\"},{\"type\":\"text\",\"text\":\"：系统可以从课程资料中提取主题、概念和重点，也可以比较不同资料中的观点。对于实质不同的说法，会保留各自来源，便于用户判断。\"}]}]},{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"Wiki 知识整理\"},{\"type\":\"text\",\"text\":\"：工作台能够将资料整理成相互关联的知识条目、综述及其原文依赖，帮助用户积累可持续维护的课程或研究知识，而不只是生成一次性摘要。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"16864f57085d49b194ded85ef5a2958c\"}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"来源定位与核验\"},{\"type\":\"text\",\"text\":\"：用户可以从回答或知识条目跳转到相关原文上下文，检查信息是否受到资料支持。若文件被修改或删除，与其相关的旧证据和派生知识也应相应失效。\"}]}]}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"College Counter 的目标，是让资料管理、内容检索和知识积累形成连贯的学习流程：用户既能快速找到需要的信息，也能追溯信息来自哪里，并逐步把零散材料沉淀为可查询、可验证的知识体系。\"}]}]}",
+    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"College Counter 是一款面向课程学习与研究资料管理的本地资料工作台。它帮助用户把分散在文件夹中的讲义、论文、笔记等资料组织起来，并围绕这些资料进行检索、问答和知识整理。项目以原始文件为事实依据，强调回答能够回到具体资料与原文位置，方便用户核对内容。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"项目的核心功能包括：\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"资料导入与归档\"},{\"type\":\"text\",\"text\":\"：用户可以设置自己的知识库文件夹，并将资料导入工作台。导入的文件会先复制到应用收件箱，再按课程或研究项目归档；原始资料保持不变，归档操作支持撤销。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"63b1d703111c4738acf8f8e22d299086\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"资料解析与检索\"},{\"type\":\"text\",\"text\":\"：系统按文件格式解析资料内容，建立可用于检索的索引。用户可以用关键词或自然语言查找相关内容，并查看匹配资料及其上下文。\"}]}]},{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"基于资料的问答\"},{\"type\":\"text\",\"text\":\"：用户可以针对本地资料提问。回答以检索到的原文证据为基础，并尽可能展示来源文件和位置；当检索覆盖有限时，系统会说明范围限制。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"a1adb2c511784986b545f86cf62e4275\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"课程内容提取与比较\"},{\"type\":\"text\",\"text\":\"：系统可以从课程资料中提取主题、概念和重点，也可以比较不同资料中的观点。对于实质不同的说法，会保留各自来源，便于用户判断。\"}]}]},{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"Wiki 知识整理\"},{\"type\":\"text\",\"text\":\"：工作台能够将资料整理成相互关联的知识条目、综述及其原文依赖，帮助用户积累可持续维护的课程或研究知识，而不只是生成一次性摘要。\"}]}]}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"16864f57085d49b194ded85ef5a2958c\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"bulletList\",\"content\":[{\"type\":\"listItem\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"来源定位与核验\"},{\"type\":\"text\",\"text\":\"：用户可以从回答或知识条目跳转到相关原文上下文，检查信息是否受到资料支持。若文件被修改或删除，与其相关的旧证据和派生知识也应相应失效。\"}]}]}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"College Counter 的目标，是让资料管理、内容检索和知识积累形成连贯的学习流程：用户既能快速找到需要的信息，也能追溯信息来自哪里，并逐步把零散材料沉淀为可查询、可验证的知识体系。\"}]}]}",
     "descriptionFormat": "rich",
     "sortOrder": 5,
-    "featuredOrder": 2,
+    "featuredOrder": 0,
     "files": [
       {
         "id": "a1adb2c511784986b545f86cf62e4275",
@@ -183,5 +213,176 @@
         "url": "./media/797da43276d44e63b7fd2add5bbce90e/exec-cb2f06c5-033d-44aa-9680-2b1f409bfb71.png"
       }
     ]
+  },
+  {
+    "id": "8c6114fe7756494fb67b2c417aa11ff1",
+    "title": "融资性贸易风险识别平台",
+    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":null,\"fontSize\":\"25px\"}},{\"type\":\"bold\"}],\"text\":\"发现一笔可疑交易，下一步该查什么？\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"一家企业账面盈利，经营现金却在净流出。进一步查看购销记录，又发现大客户同时也是供应商。两条线索各有可能来自正常经营。对风控和审计人员来说，难点是判断它们是否指向同一批业务，以及哪些订单值得先调合同、交付记录和银行流水。\"}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"我们把这套平台做成面向企业风控与审计人员的研判工作台。面对一批待排查对象，可以先从企业列表和公开信息缩小范围，再打开重点企业的风险画像，沿着指标、交易对手和控制关系找到需要核对的凭证。企业、报告期和资料来源贯穿整个过程，便于后续接着查。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"4d1f977963904d6285e713ae11f511fe\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"风险画像汇总五个维度，右侧给出优先研判方向、主要指标和核查建议。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":3},\"content\":[{\"type\":\"text\",\"text\":\"从企业列表开始，安排核查顺序\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"企业列表把公开初筛等级、深度研判进度、上下游披露情况和更新时间放在同一行。批量排查时，可以按行业、地区、经营规模和风险等级缩小范围，再把需要持续跟进的对象加入关注。初筛等级帮助排定查阅顺序，披露和任务状态则提示哪些企业还需要补资料。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"33133b8f66f04e42a10146af6188e0c4\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"企业列表同时呈现样本概况、初筛等级和资料进度，可搜索、筛选和关注。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"遇到名单外的新交易对手，可以用统一社会信用代码新增企业。导入入口将工商登记与资本、行业信息放在同一张核对表里，便于先确认主体，再把后续取得的年报、上下游明细和补证资料归到对应企业与报告期。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"ca3ef46060e74c1d93c65adac5fc0919\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"企业导入以统一社会信用代码定位主体，并提供工商和资本信息的核对入口。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":3},\"content\":[{\"type\":\"text\",\"text\":\"打开初筛看板，弄清提示从何而来\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"在演示案例「厦门示例29」中，前五大客户和前五大供应商的份额都达到 59%。如果手头只有一张风险标签表，这个结果只能帮助排序。产品把实际占比、触发条件和报告期放进同一张卡片，使用者可以继续核对披露覆盖了哪些交易对手，并追问头部对手是否集中在相同控制关系下。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"b1430569edad468186d9e611f26a9081\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"初筛看板并排显示采购与销售两侧的集中度，也可查看担保、质押及规模匹配等线索。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":3},\"content\":[{\"type\":\"text\",\"text\":\"把分数追到交易和凭证\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"深度研判从交易结构、资金流动、关联关系、文本与披露、财务表现五个维度展开。进入重点指标后，可以看到相关取值、计算口径和核查建议。有些线索来自当期账款，有些需要对照多期财务趋势或监管问询。把指标放回对应企业和报告期，才能判断它们是否在描述同一件事。\"}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"在这个案例里，画像将资金流动列为优先方向。2024 年净利润约 342 万元，经营现金净流出约 75 万元。沿着这一差异，可以先挑出金额较大、回款较慢或有较多采购预付的订单，核对款项占用是由账期、备货还是其他业务安排造成的。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"c6105696c5204924845fe03f91d744ae\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"指标详情把同一报告期的净利润与经营现金流并列，供用户定位后续需要核查的款项。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"把订单与上下游及控制关系一起看，示例里有一个对手既买也卖，且与被核查企业指向同一实际控制人。此时可以抽取同批商品的采购和销售记录，用合同、发票、仓单及签收单核对批次、交付和货权，再用银行流水核对谁付了款、款项去了哪里。平台给出的关系路径缩小了调取凭证的范围。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"82170e04234a419cbd8dcbf6229de16e\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"关系图展示企业与交易对手如何指向共同的实际控制人。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"heading\",\"attrs\":{\"level\":3},\"content\":[{\"type\":\"text\",\"text\":\"把新证据补回企业档案\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"核查往往需要后续补资料。AI Agent 的 Chat 模式可以按企业和报告期查已有档案与研判结果。拿到补充年报或台账后，可以用 Work 模式上传材料，指定要提取的字段，例如营业收入、净利润和经营现金流量净额。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"8e6439322cbf4bc7862634951b719a2d\"}},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Work 模式支持用自然语言指定材料中的报告期与待提取字段。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"系统给出拟归档记录后，由使用者对照原文核对企业、年份、单位和取值，再确认写入。补证完成后可以回到同一报告期复看相关指标，明确哪些异常已有业务解释，哪些还要继续调取交易或付款凭证。\"}]},{\"type\":\"paragraph\"},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"文中的评分和交易关系来自演示案例。实际使用中，风险评分用于安排核查优先级，结论由业务或审计人员结合原始凭证形成。\",\"marks\":[{\"type\":\"textStyle\",\"attrs\":{\"color\":\"#565664\",\"fontSize\":\"14px\"}}]}]}]}",
+    "descriptionFormat": "rich",
+    "sortOrder": 2,
+    "featuredOrder": 3,
+    "files": [
+      {
+        "id": "6a395c8452144f72b03a0a76c7f2be2d",
+        "kind": "photo",
+        "name": "企业档案与股权控制路径.webp",
+        "url": "./media/6a395c8452144f72b03a0a76c7f2be2d/%E4%BC%81%E4%B8%9A%E6%A1%A3%E6%A1%88%E4%B8%8E%E8%82%A1%E6%9D%83%E6%8E%A7%E5%88%B6%E8%B7%AF%E5%BE%84.webp"
+      },
+      {
+        "id": "b1430569edad468186d9e611f26a9081",
+        "kind": "photo",
+        "name": "公开初筛看板.webp",
+        "url": "./media/b1430569edad468186d9e611f26a9081/%E5%85%AC%E5%BC%80%E5%88%9D%E7%AD%9B%E7%9C%8B%E6%9D%BF.webp"
+      },
+      {
+        "id": "c3208c12f81f479c9a866aed31b21441",
+        "kind": "photo",
+        "name": "对外担保的规则与命中详情.webp",
+        "url": "./media/c3208c12f81f479c9a866aed31b21441/%E5%AF%B9%E5%A4%96%E6%8B%85%E4%BF%9D%E7%9A%84%E8%A7%84%E5%88%99%E4%B8%8E%E5%91%BD%E4%B8%AD%E8%AF%A6%E6%83%85.webp"
+      },
+      {
+        "id": "4d1f977963904d6285e713ae11f511fe",
+        "kind": "photo",
+        "name": "五维风险画像.webp",
+        "url": "./media/4d1f977963904d6285e713ae11f511fe/%E4%BA%94%E7%BB%B4%E9%A3%8E%E9%99%A9%E7%94%BB%E5%83%8F.webp"
+      },
+      {
+        "id": "d594dbd0b79440f0b390c30e4701b81c",
+        "kind": "photo",
+        "name": "交易结构｜购销循环路径.webp",
+        "url": "./media/d594dbd0b79440f0b390c30e4701b81c/%E4%BA%A4%E6%98%93%E7%BB%93%E6%9E%84%EF%BD%9C%E8%B4%AD%E9%94%80%E5%BE%AA%E7%8E%AF%E8%B7%AF%E5%BE%84.webp"
+      },
+      {
+        "id": "c6105696c5204924845fe03f91d744ae",
+        "kind": "photo",
+        "name": "资金流动｜净利润与经营现金流背离.webp",
+        "url": "./media/c6105696c5204924845fe03f91d744ae/%E8%B5%84%E9%87%91%E6%B5%81%E5%8A%A8%EF%BD%9C%E5%87%80%E5%88%A9%E6%B6%A6%E4%B8%8E%E7%BB%8F%E8%90%A5%E7%8E%B0%E9%87%91%E6%B5%81%E8%83%8C%E7%A6%BB.webp"
+      },
+      {
+        "id": "82170e04234a419cbd8dcbf6229de16e",
+        "kind": "photo",
+        "name": "关联关系｜共同实际控制人.webp",
+        "url": "./media/82170e04234a419cbd8dcbf6229de16e/%E5%85%B3%E8%81%94%E5%85%B3%E7%B3%BB%EF%BD%9C%E5%85%B1%E5%90%8C%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E4%BA%BA.webp"
+      },
+      {
+        "id": "499fafe61c6447edb4dda51f8ca61557",
+        "kind": "photo",
+        "name": "文本与披露｜监管问询时间线.webp",
+        "url": "./media/499fafe61c6447edb4dda51f8ca61557/%E6%96%87%E6%9C%AC%E4%B8%8E%E6%8A%AB%E9%9C%B2%EF%BD%9C%E7%9B%91%E7%AE%A1%E9%97%AE%E8%AF%A2%E6%97%B6%E9%97%B4%E7%BA%BF.webp"
+      },
+      {
+        "id": "9e2ade70d500403fac93739b0e50654e",
+        "kind": "photo",
+        "name": "财务表现｜营收与经营现金流的跨年走势.webp",
+        "url": "./media/9e2ade70d500403fac93739b0e50654e/%E8%B4%A2%E5%8A%A1%E8%A1%A8%E7%8E%B0%EF%BD%9C%E8%90%A5%E6%94%B6%E4%B8%8E%E7%BB%8F%E8%90%A5%E7%8E%B0%E9%87%91%E6%B5%81%E7%9A%84%E8%B7%A8%E5%B9%B4%E8%B5%B0%E5%8A%BF.webp"
+      },
+      {
+        "id": "8e6439322cbf4bc7862634951b719a2d",
+        "kind": "photo",
+        "name": "AI Agent｜上传材料并指定提取字段.webp",
+        "url": "./media/8e6439322cbf4bc7862634951b719a2d/AI%20Agent%EF%BD%9C%E4%B8%8A%E4%BC%A0%E6%9D%90%E6%96%99%E5%B9%B6%E6%8C%87%E5%AE%9A%E6%8F%90%E5%8F%96%E5%AD%97%E6%AE%B5.webp"
+      },
+      {
+        "id": "ca3ef46060e74c1d93c65adac5fc0919",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/ca3ef46060e74c1d93c65adac5fc0919/image.png"
+      },
+      {
+        "id": "33133b8f66f04e42a10146af6188e0c4",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 212526.png",
+        "url": "./media/33133b8f66f04e42a10146af6188e0c4/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20212526.png"
+      },
+      {
+        "id": "d8983be3cc1646f48330961dc42b2786",
+        "kind": "cover",
+        "name": "05-agent-halo.png",
+        "url": "./media/d8983be3cc1646f48330961dc42b2786/05-agent-halo.png"
+      }
+    ]
+  },
+  {
+    "id": "a280c522c7fa458495734d84e4c0e528",
+    "title": "SourceFold",
+    "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"SourceFold｜可追溯的团队知识工作台\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"从分散的资料里找到答案，点开原文核对，再把确认过的结论留给团队。\"}]},{\"type\":\"heading\",\"attrs\":{\"textAlign\":null,\"level\":3},\"content\":[{\"type\":\"text\",\"text\":\"项目背景\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"在同时推进多个项目的团队里，回答「这条规则现在还适用吗？」往往要翻好几份资料。正式文档写着旧版规则，群聊里有人提过变更，另一个项目还可能沿用同名但不同的做法。查到一段相关内容，只是第一步。成员还需要确认它来自哪里、适用于哪个项目，以及后来有没有更新。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"SourceFold 是为这类场景设计的知识工作台。成员可以按项目和时间提问，直接回到答案引用的原文。经过核验的回答可以沉淀进 Wiki，负责维护知识的成员也可以审核反馈、确认新结论，并用原问题检查更新后的回答。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"italic\"}],\"text\":\"首图建议：用一张问答工作台全景图，中央显示带引用的回答，右侧打开对应原文。让读者第一眼看到答案和依据如何对应。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"1879a5aeb1574c46a95ab2d14b911062\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"团队可以把 PDF、Word、课件、图片和经授权导入的群聊记录，整理到团队通用库或对应项目。系统保留原件、归属和版本，将解析后的内容加入索引。扫描页和截图可以通过 OCR 提取文字，让原本只能逐页翻看的资料也能被检索。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"入库时保留原文位置，后续引用就能定位到具体页码、幻灯片或段落。即使一份课件有几十页，用户也可以直接打开回答所依据的那一页。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"7f3c7a8b978e43898fe2a1d992127eb3\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"提问时，成员可以指定项目、日期范围或附件。例如，先查某个项目的现行要求，再追问「换到另一个项目呢？」SourceFold 会沿用上一轮的问题，在新选定的项目范围内重新查证。系统只检索当前账号有权访问的资料。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"日常问题默认使用普通搜索。当回答缺少某项依据，或用户想进一步查看同一份资料里的相关内容时，可以开启深度搜索，在相同权限和筛选范围内扩大证据候选。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"2c350f48086844029eecd3456dcfd8c2\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"回答中的引用编号可以直接打开右侧原文栏。用户能一边阅读结论，一边核对对应的 PDF 页、幻灯片或 Word 段落，判断原文是否真的支持这条说法。对于包含多个问项的问题，系统会检查结论与引文是否对应，并标明缺少证据的部分。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"852025be81d44441ac59368601c4fc36\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"通过核验的完整答复可以自动沉淀为 Wiki 主题，保留原问题、回答和来源。成员可以按项目查看，也可以按提问次数或最近提问排序，找到团队常查的内容。\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"同一个问题再次出现时，系统会先检查已有回答的引用是否仍然有效、可访问的资料是否发生变化。条件满足时可以直接复用。如果出现新增资料，系统会先检查这些资料是否与问题有关，再决定是否重新检索。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"9e13fc850cdd40e79bfadca932877860\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null},\"content\":[{\"type\":\"text\",\"text\":\"成员发现回答有误时，可以提交反馈。维护者从任务列表回到原问答，核对证据后确认新结论。Wiki 保留前后版本、确认记录和来源，方便后来查阅的人了解结论何时更新，以及为什么更新。\"}]},{\"type\":\"image\",\"attrs\":{\"assetId\":\"ff6b45849a664516a026316536a9938a\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":null}}]}",
+    "descriptionFormat": "rich",
+    "sortOrder": 1,
+    "featuredOrder": 3,
+    "files": [
+      {
+        "id": "c27c8931a1b440df83019db44b7fac36",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/c27c8931a1b440df83019db44b7fac36/image.png"
+      },
+      {
+        "id": "d70d706b5b2a4dc9bd92df5616db6e45",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/d70d706b5b2a4dc9bd92df5616db6e45/image.png"
+      },
+      {
+        "id": "036ee33199594fa1973f398af99ebf6b",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/036ee33199594fa1973f398af99ebf6b/image.png"
+      },
+      {
+        "id": "cad44d9db3d7489d8bd7f0882f85a317",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/cad44d9db3d7489d8bd7f0882f85a317/image.png"
+      },
+      {
+        "id": "9697d18afffc4a2db4b6c91f1e0428c0",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/9697d18afffc4a2db4b6c91f1e0428c0/image.png"
+      },
+      {
+        "id": "1879a5aeb1574c46a95ab2d14b911062",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 214939.png",
+        "url": "./media/1879a5aeb1574c46a95ab2d14b911062/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20214939.png"
+      },
+      {
+        "id": "7f3c7a8b978e43898fe2a1d992127eb3",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 215018.png",
+        "url": "./media/7f3c7a8b978e43898fe2a1d992127eb3/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20215018.png"
+      },
+      {
+        "id": "2c350f48086844029eecd3456dcfd8c2",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 215136.png",
+        "url": "./media/2c350f48086844029eecd3456dcfd8c2/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20215136.png"
+      },
+      {
+        "id": "852025be81d44441ac59368601c4fc36",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 215223.png",
+        "url": "./media/852025be81d44441ac59368601c4fc36/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20215223.png"
+      },
+      {
+        "id": "9e13fc850cdd40e79bfadca932877860",
+        "kind": "photo",
+        "name": "屏幕截图 2026-12-08 215308.png",
+        "url": "./media/9e13fc850cdd40e79bfadca932877860/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-08%20215308.png"
+      },
+      {
+        "id": "ff6b45849a664516a026316536a9938a",
+        "kind": "photo",
+        "name": "image.png",
+        "url": "./media/ff6b45849a664516a026316536a9938a/image.png"
+      },
+      {
+        "id": "3cf3a9a517124885988f19b75b3e1fb7",
+        "kind": "cover",
+        "name": "01-workbench.png",
+        "url": "./media/3cf3a9a517124885988f19b75b3e1fb7/01-workbench.png"
+      }
+    ],
+    "trial": "trials/229a3db23090475f935291c1da8cf19b/index.html"
   }
 ]

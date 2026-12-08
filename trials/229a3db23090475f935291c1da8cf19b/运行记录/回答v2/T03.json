@@ -1,0 +1,359 @@
+{
+  "case": "T03",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "总评成绩由平时成绩 (40%) 和期末闭卷考试成绩 (60%) 组成。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "平时成绩包括考勤，占比为5%。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "平时成绩包括平时作业，占比为20%。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9"
+        ],
+        "平时成绩包括课程大作业成绩，占比为15%。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "课程设有分组大作业，主题涉及各种行业具体问题及典型数据挖掘任务。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "大作业要求提交团队汇报。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "大作业要求提交大作业技术报告。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "大作业小组人数要求为5至7人。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "大作业中小组成员需各司其职，并在报告中写明各人员工作贡献。"
+      ],
+      [
+        [
+          "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e"
+        ],
+        "团队汇报预计时长为10分钟左右。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "7dacf399ba514b79b900e2454562631b:52ffd97543599ac893c641c24072b10b437e52d7a9011264ad2d224b8d5421f9": [
+        {
+          "span_id": "S3",
+          "text": "‣ 总评成绩 = 平时成绩 (40%) + 期末闭卷考试成绩 (60%)"
+        },
+        {
+          "span_id": "S4",
+          "text": "‣ 平时成绩包括："
+        },
+        {
+          "span_id": "S5",
+          "text": "• 考勤 (5%)"
+        },
+        {
+          "span_id": "S6",
+          "text": "• 平时作业 (20%)"
+        },
+        {
+          "span_id": "S7",
+          "text": "• 课程大作业成绩 (15%)"
+        }
+      ],
+      "7dacf399ba514b79b900e2454562631b:cbfe5c785598d15d681292a17a3c6f041f8ecf2c619ed3a4258944a4330a738e": [
+        {
+          "span_id": "S1",
+          "text": "• 主题：各种行业具体问题、典型数据挖掘任务(可参考"
+        },
+        {
+          "span_id": "S2",
+          "text": "Kaggle.com, 和鲸社区，JD/阿里等公司大数据比赛)"
+        },
+        {
+          "span_id": "S12",
+          "text": "关于分组大作业"
+        },
+        {
+          "span_id": "S3",
+          "text": "• 提交：团队汇报 (预计10分钟左右) ，大作业技术报告"
+        },
+        {
+          "span_id": "S4",
+          "text": "• 小组人数要求：5 – 7 人"
+        },
+        {
+          "span_id": "S5",
+          "text": "• 小组成员各司其职"
+        },
+        {
+          "span_id": "S8",
+          "text": "‣ 在报告写明各人员工作贡献；"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "大数据的成绩评定方式",
+        "有什么作业"
+      ],
+      "missing": [],
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full",
+        "C5": "full",
+        "C6": "partial",
+        "C7": "full",
+        "C8": "full"
+      },
+      "repaired": 2,
+      "added": 1,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 3285,
+        "output_tokens": 723,
+        "total_tokens": 4008
+      },
+      "ms": 8036.5,
+      "response": {
+        "status": "answered",
+        "needs": [
+          "大数据的成绩评定方式",
+          "有什么作业"
+        ],
+        "missing": [],
+        "claims": [
+          {
+            "text": "总评成绩由平时成绩 (40%) 和期末闭卷考试成绩 (60%) 组成。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S3"
+              }
+            ]
+          },
+          {
+            "text": "平时成绩包括考勤，占比为5%。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S4"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S5"
+              }
+            ]
+          },
+          {
+            "text": "平时成绩包括平时作业，占比为20%。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S4"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S6"
+              }
+            ]
+          },
+          {
+            "text": "平时成绩包括课程大作业成绩，占比为15%。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S4"
+              },
+              {
+                "evidence_id": "E1",
+                "span_id": "S7"
+              }
+            ]
+          },
+          {
+            "text": "课程设有分组大作业，主题涉及各种行业具体问题及典型数据挖掘任务。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S2"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S12"
+              }
+            ]
+          },
+          {
+            "text": "大作业要求提交团队汇报（预计10分钟左右）和大作业技术报告。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S3"
+              }
+            ]
+          },
+          {
+            "text": "大作业小组人数要求为5至7人。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S4"
+              }
+            ]
+          },
+          {
+            "text": "大作业中小组成员需各司其职，并在报告中写明各人员工作贡献。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S5"
+              },
+              {
+                "evidence_id": "E2",
+                "span_id": "S8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 3987,
+        "output_tokens": 356,
+        "total_tokens": 4343
+      },
+      "ms": 4141.0,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "full"
+          },
+          "C2": {
+            "status": "full"
+          },
+          "C3": {
+            "status": "full"
+          },
+          "C4": {
+            "status": "full"
+          },
+          "C5": {
+            "status": "full"
+          },
+          "C6": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "大作业要求提交团队汇报。",
+                "support": [
+                  {
+                    "evidence_id": "E2",
+                    "span_id": "S3"
+                  }
+                ]
+              },
+              {
+                "text": "大作业要求提交大作业技术报告。",
+                "support": [
+                  {
+                    "evidence_id": "E2",
+                    "span_id": "S3"
+                  }
+                ]
+              }
+            ]
+          },
+          "C7": {
+            "status": "full"
+          },
+          "C8": {
+            "status": "full"
+          }
+        },
+        "additions": [
+          {
+            "text": "团队汇报预计时长为10分钟左右。",
+            "support": [
+              {
+                "evidence_id": "E2",
+                "span_id": "S3"
+              }
+            ]
+          }
+        ],
+        "missing": []
+      }
+    },
+    {
+      "stage": "recheck",
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 36,
+        "total_tokens": 871
+      },
+      "ms": 1434.5,
+      "response": {
+        "verdicts": {
+          "R1": "full",
+          "R2": "full",
+          "R3": "full"
+        }
+      }
+    }
+  ],
+  "time_ms": 13613.6
+}

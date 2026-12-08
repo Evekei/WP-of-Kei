@@ -1,0 +1,513 @@
+{
+  "seconds": 236.29,
+  "result": {
+    "status": "partial",
+    "answer": "战略管理 · 行业分析展示 1 安排在 11月11日。 [2]\n\n战略管理 · 行业分析展示 2 安排在 11月13日。 [7]\n\n战略管理 · 企业案例分析展示 1 安排在 12月28日。 [1]\n\n战略管理 · 企业案例分析展示 2 安排在 1月1日。 [6]",
+    "evidence": [
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "22 | 12月28日 | 企业案例分析展示 1",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 23
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original",
+        "cited_spans": [
+          {
+            "span_id": "S1",
+            "text": "22 | 12月28日 | 企业案例分析展示 1"
+          }
+        ]
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "8 | 11月11日 | 行业分析展示 1",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 9
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original",
+        "cited_spans": [
+          {
+            "span_id": "S1",
+            "text": "8 | 11月11日 | 行业分析展示 1"
+          }
+        ]
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "21 | 12月25日 | 合作战略2",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 22
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:d6895c0367416166ad64699eaa7531b7ddc4d638957de1a081a4fe4672c95be3",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "7 | 11月9日 | 内部环境分析2",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 8
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:c5d21e001f5c541b646342a58038db70cbadcb6be5720546a28bfec4cdd432d1",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "| 日期 | 主题",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 1
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "23 | 1月1日 | 企业案例分析展示 2",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 24
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original",
+        "cited_spans": [
+          {
+            "span_id": "S1",
+            "text": "23 | 1月1日 | 企业案例分析展示 2"
+          }
+        ]
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "9 | 11月13日 | 行业分析展示 2",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 10
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original",
+        "cited_spans": [
+          {
+            "span_id": "S1",
+            "text": "9 | 11月13日 | 行业分析展示 2"
+          }
+        ]
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:3a745a77d041127f2adaafe159c3b1cfb3e5453e1bd4132d2906458a70c91e69",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "10 | 11月16日 | 纵向一体化",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 11
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:84746eaa65ed4d0bb44031194a0aff31d75b8e22e9c4b3409ae6c6138b0c9dcc",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "授课地点 | 东校园兰园6号212",
+        "locator": {
+          "type": "table",
+          "table": 1,
+          "row": 3
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:849875e2562ab35376dc30ca51a4e7eedbf1adf5a65494c43f26fdc2ef3093bd",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "15 | 12月4日 | 平台战略 2",
+        "locator": {
+          "type": "table",
+          "table": 2,
+          "row": 16
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "PPT展示15分钟，讨论5分钟",
+        "locator": {
+          "type": "paragraph",
+          "paragraph": 55,
+          "heading": "1e0591c412aa4f7cb0b5fdd965170d6c"
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      },
+      {
+        "evidence_id": "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+        "source_version_id": "1e0591c412aa4f7cb0b5fdd965170d6c",
+        "kind": "document",
+        "title": "0 战略管理 课程大纲 20261023.docx",
+        "project_id": "4c54938c1252497b83e6989d50722f69",
+        "excerpt": "课程时间 | 周一、周五下午；7-8节：16:30-18:10",
+        "locator": {
+          "type": "table",
+          "table": 1,
+          "row": 2
+        },
+        "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extraction_method": "digital_text",
+        "created_at": "2026-12-01T09:54:14.960707+00:00",
+        "original_url": "/api/v1/sources/1e0591c412aa4f7cb0b5fdd965170d6c/original"
+      }
+    ],
+    "follow_up": "现有资料未能核实「小组作业展示的具体年份」。",
+    "coverage_note": "已展示 12 条证据。另有 62 条候选未展示。",
+    "project_id": "4c54938c1252497b83e6989d50722f69",
+    "as_of": null,
+    "can_confirm": true,
+    "_scopes": [
+      "4c54938c1252497b83e6989d50722f69",
+      "team"
+    ],
+    "_project": "4c54938c1252497b83e6989d50722f69",
+    "_model": {
+      "rewrites": "accepted",
+      "answer": "accepted"
+    },
+    "_topic": null,
+    "_verified": true,
+    "_claims": [],
+    "_retrieval": {
+      "engine": "llamaindex",
+      "rewrites": [
+        "Strategic Management course syllabus group presentation schedule dates",
+        "Strategic Management class session list group project presentations timeline"
+      ],
+      "subquestions": {
+        "Strategic Management course syllabus group presentation schedule dates": "战略管理课程大纲中小组作业展示的具体日期安排",
+        "Strategic Management class session list group project presentations timeline": "战略管理课程各场次小组展示的时间列表"
+      },
+      "stages": [
+        {
+          "query": "战略管理课程大纲里的小组作业分别在哪几天展示？请列出各场次。",
+          "route": "keyword",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:053e14d02489016bfdff1e492bc6962ad5082b3bae642926268a2f067a0bebcd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:2ac9c10dff3cf4d1c56057c617dcc383f0a64bc445d7ad0fe975af93b20a2b63",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d8648142150c77525cdbb0af64e9ee5aafea590983d96b8e6020e6f028cfc4f7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:78d4083cc8a1150d67ea5bfb09af8b2f5cc5b912b98aa353864d95019805f76e",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:42c7a28324c775e38ded2bc2d70e0831d30b2fecb07f86c76af608d5ddc0f2e3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:25c2021e8a1427070c38b6b334ca3f5eaefa914384efe264803131ea50bee17f",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:6f800653708ef8bd22745886c9e31cb15d60f5501a37489a321c2da4a4437a12",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:807dda0c639c4ae49dbf266b76cab21c25e7a7650db360ebd7a90dbd6d682f46",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:127ded430b32ab12b0d35e987d9e3187af2b261e4a6c67d0faa3e17cc3abc92c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d75b58374368dcb318d14c2debf0119fd0e5916041a951eafe06b6403f3e8e74",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:4911ade7b0ce4458cf5190eb606973b74d57904d9c8e6ef7e20cebdb551c0625",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f284b9fa267fba7cfa3eb9bb0c2d80ec031d804fd425c149562a2695d9d78068",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f94885bf991c5d7bd74a70e75a718dc4f71719eb94eb0e8cd533cded3de8d617",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:fa6c0a73f7445c91f9d1715bb1d7dc9c3ac38d7af1eb1d5baa2e20a53b3e25c5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:18b23db996e4cffced17a44a94c6228ad34e354a44dae3661004345859cb83bf",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:0f4214ee01aa045dc89b802de7f0e03db7f4463e5ab06cba4c0bac9756c99c3d",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c5d21e001f5c541b646342a58038db70cbadcb6be5720546a28bfec4cdd432d1",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e6c840a3e2d22642be18a156cd65059cf4db2667377586c788340b52b42d0f1",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:eba1e7c4eed4d7a2e58e614b61b0a06be5d3ffad6470f02a69958053d5743137",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f9d4a3a2dfe2060933a45033e105344ef899976a9010bac718683052ee34d849",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:aa497f1471112c8b51ac9f847958eff19fc5d81e629cfbd79e3d524f978f87fa",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:babf7d6cdcc882c5ab1196532f1e272d29849c861c3c5f7aad56271eb90dd89b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:849875e2562ab35376dc30ca51a4e7eedbf1adf5a65494c43f26fdc2ef3093bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:54e9c4d342368510b57766bb3a919baeaf36a6c32f53729418220c8c3bd60230"
+          ]
+        },
+        {
+          "query": "战略管理课程大纲里的小组作业分别在哪几天展示？请列出各场次。",
+          "route": "semantic",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:42c7a28324c775e38ded2bc2d70e0831d30b2fecb07f86c76af608d5ddc0f2e3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f2d3f6efee6163ecaba6973946cc10620ccd9465b4e5319a0dce49709ca83173",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:7e95383786853485636ce6d4cb5f78f688a58b3ad53ca961f5ae0eb817f4eca7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:cbb1357cafd3256de7d2ad53941212accd6dbde557a67197dd15a6bf6ef9bd36",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:465c0ee3a9050ff819411d6801701ecee7ba269cfa334155b430ad63676ecb90",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:1cf78f994dca07511101c80318b3819e30bb259fff26920b10a3e60e47619779",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:84746eaa65ed4d0bb44031194a0aff31d75b8e22e9c4b3409ae6c6138b0c9dcc",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:053e14d02489016bfdff1e492bc6962ad5082b3bae642926268a2f067a0bebcd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ddae3a705bac3020eff5e0ed871ae293e93a213f4e3c8d2950bc748865d2bd44",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:54bd9a5287e94d045ed0d841f6f55b1cf6340a67e77a922c857e89b1597bfb47",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:e0e0fb556b6b24704401f9cb0e34bd778e4e55d1d26c54696bd8aca17e863987",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5b6444dca028fe863d7998f9a18c31a555d72c5db7a8dff8dfd9d370a6825347",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:20aba3ccb167e82fa2d571db44e4e426b9376e3c4865cd344c86ad9242e64bcb",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d6895c0367416166ad64699eaa7531b7ddc4d638957de1a081a4fe4672c95be3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:849875e2562ab35376dc30ca51a4e7eedbf1adf5a65494c43f26fdc2ef3093bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:3a745a77d041127f2adaafe159c3b1cfb3e5453e1bd4132d2906458a70c91e69"
+          ]
+        },
+        {
+          "route": "selection",
+          "selected": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:42c7a28324c775e38ded2bc2d70e0831d30b2fecb07f86c76af608d5ddc0f2e3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:053e14d02489016bfdff1e492bc6962ad5082b3bae642926268a2f067a0bebcd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:849875e2562ab35376dc30ca51a4e7eedbf1adf5a65494c43f26fdc2ef3093bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:2ac9c10dff3cf4d1c56057c617dcc383f0a64bc445d7ad0fe975af93b20a2b63"
+          ],
+          "related": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7"
+          ],
+          "dropped": 33
+        },
+        {
+          "query": "Strategic Management course syllabus group presentation schedule dates",
+          "route": "keyword",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:351e0f6010be0ddf00c2459fc2669fe69cfe62af8eeee6698abd21435cd87dad",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f284b9fa267fba7cfa3eb9bb0c2d80ec031d804fd425c149562a2695d9d78068",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d4417677f24ea707d01e333beec20b698545820732aa86365d796ffbb18539bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:1bce6a274dbdf54add797c5ef5897354f52553c56df11265a643a3d1f33e1ca6",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:bf6c17090e0c8fb151fd378a2d86a9e3f73f208bc130f0a6feae3a60ac349ebf",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d8648142150c77525cdbb0af64e9ee5aafea590983d96b8e6020e6f028cfc4f7"
+          ]
+        },
+        {
+          "query": "Strategic Management course syllabus group presentation schedule dates",
+          "route": "semantic",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:3a745a77d041127f2adaafe159c3b1cfb3e5453e1bd4132d2906458a70c91e69",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:42c7a28324c775e38ded2bc2d70e0831d30b2fecb07f86c76af608d5ddc0f2e3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:cbb1357cafd3256de7d2ad53941212accd6dbde557a67197dd15a6bf6ef9bd36",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:babf7d6cdcc882c5ab1196532f1e272d29849c861c3c5f7aad56271eb90dd89b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:54bd9a5287e94d045ed0d841f6f55b1cf6340a67e77a922c857e89b1597bfb47",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:e0e0fb556b6b24704401f9cb0e34bd778e4e55d1d26c54696bd8aca17e863987",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:7e95383786853485636ce6d4cb5f78f688a58b3ad53ca961f5ae0eb817f4eca7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5b6444dca028fe863d7998f9a18c31a555d72c5db7a8dff8dfd9d370a6825347",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:84746eaa65ed4d0bb44031194a0aff31d75b8e22e9c4b3409ae6c6138b0c9dcc",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:053e14d02489016bfdff1e492bc6962ad5082b3bae642926268a2f067a0bebcd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:465c0ee3a9050ff819411d6801701ecee7ba269cfa334155b430ad63676ecb90",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ddae3a705bac3020eff5e0ed871ae293e93a213f4e3c8d2950bc748865d2bd44",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:eba1e7c4eed4d7a2e58e614b61b0a06be5d3ffad6470f02a69958053d5743137",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d6895c0367416166ad64699eaa7531b7ddc4d638957de1a081a4fe4672c95be3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5213fd32d6ddf3aec6a5d392bd4defa53d4895ecfc65948412cba77884bc0b42",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:20aba3ccb167e82fa2d571db44e4e426b9376e3c4865cd344c86ad9242e64bcb"
+          ]
+        },
+        {
+          "query": "Strategic Management class session list group project presentations timeline",
+          "route": "keyword",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:351e0f6010be0ddf00c2459fc2669fe69cfe62af8eeee6698abd21435cd87dad",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f284b9fa267fba7cfa3eb9bb0c2d80ec031d804fd425c149562a2695d9d78068",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d4417677f24ea707d01e333beec20b698545820732aa86365d796ffbb18539bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:1bce6a274dbdf54add797c5ef5897354f52553c56df11265a643a3d1f33e1ca6",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:bf6c17090e0c8fb151fd378a2d86a9e3f73f208bc130f0a6feae3a60ac349ebf",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d8648142150c77525cdbb0af64e9ee5aafea590983d96b8e6020e6f028cfc4f7"
+          ]
+        },
+        {
+          "query": "Strategic Management class session list group project presentations timeline",
+          "route": "semantic",
+          "candidates": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:42c7a28324c775e38ded2bc2d70e0831d30b2fecb07f86c76af608d5ddc0f2e3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:84746eaa65ed4d0bb44031194a0aff31d75b8e22e9c4b3409ae6c6138b0c9dcc",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:3a745a77d041127f2adaafe159c3b1cfb3e5453e1bd4132d2906458a70c91e69",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:7e95383786853485636ce6d4cb5f78f688a58b3ad53ca961f5ae0eb817f4eca7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:e0e0fb556b6b24704401f9cb0e34bd778e4e55d1d26c54696bd8aca17e863987",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5b6444dca028fe863d7998f9a18c31a555d72c5db7a8dff8dfd9d370a6825347",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ddae3a705bac3020eff5e0ed871ae293e93a213f4e3c8d2950bc748865d2bd44",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:cbb1357cafd3256de7d2ad53941212accd6dbde557a67197dd15a6bf6ef9bd36",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:053e14d02489016bfdff1e492bc6962ad5082b3bae642926268a2f067a0bebcd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:54bd9a5287e94d045ed0d841f6f55b1cf6340a67e77a922c857e89b1597bfb47",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:20aba3ccb167e82fa2d571db44e4e426b9376e3c4865cd344c86ad9242e64bcb",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:6906554588be72af12e62b7c7630505f75df900507cd2494e67be4a37d81f929",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:97d0ee5e95f7fa8272302a351908dccbc4cf385ee9190bd20008be7aa3874c5b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:babf7d6cdcc882c5ab1196532f1e272d29849c861c3c5f7aad56271eb90dd89b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d6895c0367416166ad64699eaa7531b7ddc4d638957de1a081a4fe4672c95be3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:465c0ee3a9050ff819411d6801701ecee7ba269cfa334155b430ad63676ecb90"
+          ]
+        },
+        {
+          "route": "context_rerank",
+          "mode": "deep",
+          "pool_size": 74,
+          "parents": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c"
+          ],
+          "reused": 0,
+          "elapsed_ms": 195883.2
+        },
+        {
+          "route": "selection",
+          "selected": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:ffdc85d2d7c59b4d3e4124108f1d31b99bf9bf529df2ec94fc912eb67cdfa19c",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:d6895c0367416166ad64699eaa7531b7ddc4d638957de1a081a4fe4672c95be3",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c5d21e001f5c541b646342a58038db70cbadcb6be5720546a28bfec4cdd432d1",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:3a745a77d041127f2adaafe159c3b1cfb3e5453e1bd4132d2906458a70c91e69",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:84746eaa65ed4d0bb44031194a0aff31d75b8e22e9c4b3409ae6c6138b0c9dcc",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:849875e2562ab35376dc30ca51a4e7eedbf1adf5a65494c43f26fdc2ef3093bd",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:02445e4e96a75194e5ea0669c1b2ea0f3d81842d9d7def49abf8949166fd74e7",
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c82fab3869f94777ec79f6561b4469b43da33ff4ced0bc6a2bc0d57870e024b4"
+          ],
+          "related": [
+            "1e0591c412aa4f7cb0b5fdd965170d6c:c5d21e001f5c541b646342a58038db70cbadcb6be5720546a28bfec4cdd432d1"
+          ],
+          "dropped": 62
+        },
+        {
+          "route": "synthesis",
+          "needs": [
+            "战略管理课程大纲中小组作业展示的具体日期（场次）"
+          ],
+          "missing": [
+            "小组作业展示的具体年份"
+          ],
+          "missing_unverified": false,
+          "verdicts": {
+            "C1": "full",
+            "C2": "full",
+            "C3": "full",
+            "C4": "full"
+          },
+          "omitted": {},
+          "repaired": 0,
+          "added": 0,
+          "rejected_repairs": 0,
+          "invalid_draft_claims": 0,
+          "recheck_failed": false
+        }
+      ],
+      "retrieval_ms": 215495.8,
+      "total_ms": 234344.9,
+      "model_usage": [
+        {},
+        {},
+        {}
+      ],
+      "follow_up": "standalone",
+      "follow_up_ms": 31.2
+    },
+    "search_mode": "deep",
+    "time_range": {},
+    "query_id": "f5971855730f4013859d5c4a937748a5",
+    "question": "战略管理课程大纲里的小组作业分别在哪几天展示？请列出各场次。",
+    "session_id": "881b1f4d3e054e4fb18e21d52249e493",
+    "parent_query_id": null,
+    "_source_ids": [
+      "1e0591c412aa4f7cb0b5fdd965170d6c"
+    ],
+    "_lookup": "战略管理课程大纲里的小组作业分别在哪几天展示？请列出各场次。",
+    "_asked_at": "2026-12-05T01:25:54.889694+00:00"
+  }
+}

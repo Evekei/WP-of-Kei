@@ -1,0 +1,211 @@
+{
+  "question": "战略管理的小组作业展示时间是什么时候？",
+  "result": {
+    "status": "partial",
+    "rows": [
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b"
+        ],
+        "战略管理课程第8周（11月11日）安排行业分析展示1。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4"
+        ],
+        "战略管理课程第9周（11月13日）安排行业分析展示2。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5"
+        ],
+        "战略管理课程第22周（12月28日）安排企业案例分析展示1。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953"
+        ],
+        "战略管理课程第23周（1月1日）安排企业案例分析展示2。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b": [
+        {
+          "span_id": "S1",
+          "text": "8 | 11月11日 | 行业分析展示 1"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4": [
+        {
+          "span_id": "S1",
+          "text": "9 | 11月13日 | 行业分析展示 2"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5": [
+        {
+          "span_id": "S1",
+          "text": "22 | 12月28日 | 企业案例分析展示 1"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:5e3aa49f99fe812dcc4e5f757b7e1ef9cb7854fbdeb5e57c7bab66ffa9e12953": [
+        {
+          "span_id": "S1",
+          "text": "23 | 1月1日 | 企业案例分析展示 2"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "战略管理课程小组作业展示的具体时间"
+      ],
+      "missing": [
+        "各次小组作业展示的具体年份"
+      ],
+      "missing_unverified": false,
+      "verdicts": {
+        "C1": "partial",
+        "C2": "partial",
+        "C3": "partial",
+        "C4": "partial"
+      },
+      "omitted": {},
+      "repaired": 4,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "stages": [
+    {
+      "status": "partial",
+      "needs": [
+        "战略管理课程小组作业展示的具体时间"
+      ],
+      "missing": [
+        "各次展示日期的具体年份（证据中仅提供了月日，未明确标注年份）"
+      ],
+      "claims": [
+        {
+          "text": "行业分析展示1安排在11月11日。",
+          "support": [
+            {
+              "evidence_id": "E10",
+              "span_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "行业分析展示2安排在11月13日。",
+          "support": [
+            {
+              "evidence_id": "E5",
+              "span_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "企业案例分析展示1安排在12月28日。",
+          "support": [
+            {
+              "evidence_id": "E9",
+              "span_id": "S1"
+            }
+          ]
+        },
+        {
+          "text": "企业案例分析展示2安排在1月1日。",
+          "support": [
+            {
+              "evidence_id": "E12",
+              "span_id": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verdicts": {
+        "C1": {
+          "status": "partial",
+          "role": "direct",
+          "repairs": [
+            {
+              "text": "战略管理课程第8周（11月11日）安排行业分析展示1。",
+              "support": [
+                {
+                  "evidence_id": "E10",
+                  "span_id": "S1"
+                }
+              ]
+            }
+          ]
+        },
+        "C2": {
+          "status": "partial",
+          "role": "direct",
+          "repairs": [
+            {
+              "text": "战略管理课程第9周（11月13日）安排行业分析展示2。",
+              "support": [
+                {
+                  "evidence_id": "E5",
+                  "span_id": "S1"
+                }
+              ]
+            }
+          ]
+        },
+        "C3": {
+          "status": "partial",
+          "role": "direct",
+          "repairs": [
+            {
+              "text": "战略管理课程第22周（12月28日）安排企业案例分析展示1。",
+              "support": [
+                {
+                  "evidence_id": "E9",
+                  "span_id": "S1"
+                }
+              ]
+            }
+          ]
+        },
+        "C4": {
+          "status": "partial",
+          "role": "direct",
+          "repairs": [
+            {
+              "text": "战略管理课程第23周（1月1日）安排企业案例分析展示2。",
+              "support": [
+                {
+                  "evidence_id": "E12",
+                  "span_id": "S1"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "additions": [],
+      "missing": [
+        "各次小组作业展示的具体年份"
+      ]
+    },
+    {
+      "verdicts": {
+        "R1": "full",
+        "R2": "full",
+        "R3": "full",
+        "R4": "full"
+      }
+    }
+  ],
+  "seconds": 8.14
+}

@@ -1,0 +1,224 @@
+{
+  "case": "T07",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9",
+          "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b",
+          "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5"
+        ],
+        "战略管理课程的小组作业包含两次报告，第一次为行业分析展示，第二次为企业案例分析展示。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b"
+        ],
+        "战略管理课程行业分析展示第1次安排在11月11日。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4"
+        ],
+        "战略管理课程行业分析展示第2次安排在11月13日。"
+      ],
+      [
+        [
+          "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5"
+        ],
+        "战略管理课程企业案例分析展示第1次安排在12月28日。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "1e0591c412aa4f7cb0b5fdd965170d6c:62fbe9efb90f163fce914794e6a604d49fb80b310a2e03aa90f82712497242b9": [
+        {
+          "span_id": "S1",
+          "text": "每个小组需要在2027年1月15前面提交PPT（两次报告的PPT）和书面报告（不超过8页A4纸）"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:f7ba318ccbd76485c7012a301ace52939faefadbb2e4f3a0c5fe9f19ff96595b": [
+        {
+          "span_id": "S1",
+          "text": "8 | 11月11日 | 行业分析展示 1"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:d84ce9404e671d9a07650d3163d3a065e584fe69eabc96bc334777d2415b01f5": [
+        {
+          "span_id": "S1",
+          "text": "22 | 12月28日 | 企业案例分析展示 1"
+        }
+      ],
+      "1e0591c412aa4f7cb0b5fdd965170d6c:8c17e44fcca79287d51d34f55d470f3228b771282d1f8c299a70af24726291d4": [
+        {
+          "span_id": "S1",
+          "text": "9 | 11月13日 | 行业分析展示 2"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "战略管理小组作业展示时间"
+      ],
+      "missing": [],
+      "verdicts": {
+        "C1": "full",
+        "C2": "partial",
+        "C3": "partial",
+        "C4": "partial"
+      },
+      "repaired": 3,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "calls": [
+    {
+      "stage": "draft",
+      "usage": {
+        "input_tokens": 2430,
+        "output_tokens": 362,
+        "total_tokens": 2792
+      },
+      "ms": 3882.6,
+      "response": {
+        "status": "answered",
+        "needs": [
+          "战略管理小组作业展示时间"
+        ],
+        "missing": [],
+        "claims": [
+          {
+            "text": "战略管理课程的小组作业包含两次报告，第一次为行业分析展示，第二次为企业案例分析展示。",
+            "support": [
+              {
+                "evidence_id": "E1",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E12",
+                "span_id": "S1"
+              },
+              {
+                "evidence_id": "E11",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "行业分析展示第1次安排在11月11日。",
+            "support": [
+              {
+                "evidence_id": "E12",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "行业分析展示第2次安排在11月13日。",
+            "support": [
+              {
+                "evidence_id": "E5",
+                "span_id": "S1"
+              }
+            ]
+          },
+          {
+            "text": "企业案例分析展示第1次安排在12月28日。",
+            "support": [
+              {
+                "evidence_id": "E11",
+                "span_id": "S1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "audit",
+      "usage": {
+        "input_tokens": 2849,
+        "output_tokens": 329,
+        "total_tokens": 3178
+      },
+      "ms": 3426.6,
+      "response": {
+        "verdicts": {
+          "C1": {
+            "status": "full"
+          },
+          "C2": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "战略管理课程行业分析展示第1次安排在11月11日。",
+                "support": [
+                  {
+                    "evidence_id": "E12",
+                    "span_id": "S1"
+                  }
+                ]
+              }
+            ]
+          },
+          "C3": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "战略管理课程行业分析展示第2次安排在11月13日。",
+                "support": [
+                  {
+                    "evidence_id": "E5",
+                    "span_id": "S1"
+                  }
+                ]
+              }
+            ]
+          },
+          "C4": {
+            "status": "partial",
+            "repairs": [
+              {
+                "text": "战略管理课程企业案例分析展示第1次安排在12月28日。",
+                "support": [
+                  {
+                    "evidence_id": "E11",
+                    "span_id": "S1"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "additions": [],
+        "missing": []
+      }
+    },
+    {
+      "stage": "recheck",
+      "usage": {
+        "input_tokens": 1118,
+        "output_tokens": 36,
+        "total_tokens": 1154
+      },
+      "ms": 1501.7,
+      "response": {
+        "verdicts": {
+          "R1": "full",
+          "R2": "full",
+          "R3": "full"
+        }
+      }
+    }
+  ],
+  "time_ms": 8812.1
+}

@@ -1,0 +1,589 @@
+{
+  "question": "文化的定义是什么？霍夫斯塔德的模型是怎么样的？",
+  "result": {
+    "status": "answered",
+    "rows": [
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+        ],
+        "文化是由一群人类建立的生活方式，从一代传给下一代。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+        ],
+        "文化包含有意识和无意识的价值观、观念、态度和符号。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+        ],
+        "文化在社会制度中表现出来。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+        ],
+        "文化既包括物理层面（如服装和工具），也包括非物理层面（如宗教、态度、信仰和价值观）。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a"
+        ],
+        "霍夫斯泰德将文化定义为“心灵的集体编程”，它区分了一类人群与另一类人群。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb"
+        ],
+        "霍夫斯坦德跨文化模型最初基于对IBM公司在世界各地72个国家和地区分公司的员工作问卷调查得出，最后选取了40个国家的72215个被试。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb"
+        ],
+        "霍夫斯坦德模型初始结论指出各民族在工作相关的价值观念中有四个明显差别维度：权威等级关系、个人与群体关系、不确定状态规避倾向、男性化倾向。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c"
+        ],
+        "权利距离（Power Distance）是指社会承认的权力在组织机构中不平等分配的范围，也可理解为职工与管理者之间的社会距离。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb"
+        ],
+        "个人主义（Individualism）指社会中个人与群体之间的关系。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb"
+        ],
+        "男性度（Masculinity）指性别角色的期望。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394"
+        ],
+        "不确定性规避（Uncertainty Avoidance）是指一个社会感受到的不确定性和模糊情景的威胁，并试图通过提供职业安全、建立正式规则等手段来避免这些情景的程度。"
+      ],
+      [
+        [
+          "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb"
+        ],
+        "长期导向（Long-term Orientation）是后来新增的第五个维度，强调节俭和坚忍不拔；短期导向强调守常、尊重传统和眼前利益。"
+      ]
+    ],
+    "topics": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "cited_spans": {
+      "facc734e7e2442f496916f41c8bcb53d:f0d7bbce92cb049a4de1d3ac6348f00a5bc741f32ff867ebe427a67d3ea4f88a": [
+        {
+          "span_id": "S4",
+          "text": "• Culture–ways of living, built up by a group of human beings, that are"
+        },
+        {
+          "span_id": "S5",
+          "text": "transmitted from one generation to another"
+        },
+        {
+          "span_id": "S6",
+          "text": "• Culture has both conscious and unconscious values, ideas, attitudes,"
+        },
+        {
+          "span_id": "S7",
+          "text": "and symbols"
+        },
+        {
+          "span_id": "S8",
+          "text": "• Culture is acted out in social institutions"
+        },
+        {
+          "span_id": "S9",
+          "text": "• Culture is both physical (clothing and tools) and nonphysical (religion,"
+        },
+        {
+          "span_id": "S10",
+          "text": "attitudes, beliefs, and values)"
+        },
+        {
+          "span_id": "S12",
+          "text": "“Culture is the collective programming of the mind that distinguishes"
+        },
+        {
+          "span_id": "S13",
+          "text": "the members of one category of people from those of another.”"
+        },
+        {
+          "span_id": "S14",
+          "text": "Geert Hofstede"
+        }
+      ],
+      "facc734e7e2442f496916f41c8bcb53d:44bf06c61cdaea3744eb0b2aeeb75fc2c18ce5e278fed52be585c6cdd8946bbb": [
+        {
+          "span_id": "S5",
+          "text": "• 荷兰心理性家、管理学家霍夫斯坦德(Geere Hofstede )在20世纪60年代末，对IBM公"
+        },
+        {
+          "span_id": "S6",
+          "text": "司在世界各地72个国家和地区的分公司的116000名员工作问卷调查。"
+        },
+        {
+          "span_id": "S7",
+          "text": "最后选取了40个"
+        },
+        {
+          "span_id": "S8",
+          "text": "国家的72215个被试；"
+        },
+        {
+          "span_id": "S10",
+          "text": "• 结论：在与工作有关的种种价值观念中，各民族在下列四方面具有明显差别："
+        },
+        {
+          "span_id": "S11",
+          "text": "1、权威等级关系(power distance)；"
+        },
+        {
+          "span_id": "S12",
+          "text": "2、个人与群体关系(individualism Vs."
+        },
+        {
+          "span_id": "S13",
+          "text": "collectivism)；"
+        },
+        {
+          "span_id": "S14",
+          "text": "3、不确定状态规避倾向(uncertainty avoidance)；"
+        },
+        {
+          "span_id": "S15",
+          "text": "4、男性化倾向(femininity Vs."
+        },
+        {
+          "span_id": "S16",
+          "text": "masculinity)"
+        },
+        {
+          "span_id": "S20",
+          "text": "2.个人主义："
+        },
+        {
+          "span_id": "S21",
+          "text": "社会中个人与群"
+        },
+        {
+          "span_id": "S22",
+          "text": "体之间的关系"
+        },
+        {
+          "span_id": "S25",
+          "text": "3.男性度："
+        },
+        {
+          "span_id": "S26",
+          "text": "性别角色的期望"
+        }
+      ],
+      "facc734e7e2442f496916f41c8bcb53d:b3ffdb4ebcfef7bc06c764003c4578438b189be3bc2d3c4ebf7dfa971c7fb92c": [
+        {
+          "span_id": "S4",
+          "text": "权力距离是指社会承认的权力在组织机构中不平"
+        },
+        {
+          "span_id": "S5",
+          "text": "等分配的范围。"
+        },
+        {
+          "span_id": "S6",
+          "text": "权力距离也可以理解为职工与管理者之间的社会距离 (Power Distance is"
+        },
+        {
+          "span_id": "S7",
+          "text": "the extent to which the less powerful members of a society accept---even expect---power to"
+        },
+        {
+          "span_id": "S8",
+          "text": "be distributed unequally.)"
+        }
+      ],
+      "facc734e7e2442f496916f41c8bcb53d:64d2edc6e8835dd07bd64b58710bf672b41bc264171762222ef5e7050efe5394": [
+        {
+          "span_id": "S14",
+          "text": "•不确定性规避是指一个社会感受到的不确定性和模糊情景的威胁， 并试图提供较大"
+        },
+        {
+          "span_id": "S15",
+          "text": "的职业安全， 建立更正式的规则， 不容忍偏离观点和行为， 相信绝对知识和专家评"
+        },
+        {
+          "span_id": "S16",
+          "text": "定的手段来避免这些情景（Uncertainty Avoidance is the extent to which the members of"
+        },
+        {
+          "span_id": "S17",
+          "text": "society are uncomfortable with unclear, ambiguous, or unstructured situations.）"
+        }
+      ],
+      "facc734e7e2442f496916f41c8bcb53d:8b9cdcaed6c0511d056e4148baec579693d7c4837b796ad21ee08d36a5716cdb": [
+        {
+          "span_id": "S5",
+          "text": "更多的国家和地区,这次研究不仅证实了这四个维度,而且又发现了一"
+        },
+        {
+          "span_id": "S6",
+          "text": "个新的维度,即长远导向与短期导向。"
+        },
+        {
+          "span_id": "S10",
+          "text": "• 长期取向强调节俭和坚忍不拔，为了实现目标，以坚强的毅力恒久忍耐，"
+        },
+        {
+          "span_id": "S11",
+          "text": "拼搏到底。"
+        },
+        {
+          "span_id": "S12",
+          "text": "短期导向强调的是个人的守常，尊重传统，着重眼前的利益，"
+        },
+        {
+          "span_id": "S13",
+          "text": "并注重负担社会责任的价值。"
+        }
+      ]
+    },
+    "coverage": {
+      "needs": [
+        "文化的定义",
+        "霍夫斯塔德模型的内容"
+      ],
+      "missing": [],
+      "missing_unverified": false,
+      "verdicts": {
+        "C1": "full",
+        "C2": "full",
+        "C3": "full",
+        "C4": "full",
+        "C5": "full",
+        "C6": "full",
+        "C7": "full",
+        "C8": "full",
+        "C9": "full",
+        "C10": "full",
+        "C11": "full",
+        "C12": "full"
+      },
+      "omitted": {},
+      "repaired": 0,
+      "added": 0,
+      "rejected_repairs": 0,
+      "invalid_draft_claims": 0,
+      "recheck_failed": false
+    }
+  },
+  "stages": [
+    {
+      "status": "answered",
+      "needs": [
+        "文化的定义",
+        "霍夫斯塔德模型的内容"
+      ],
+      "missing": [],
+      "claims": [
+        {
+          "text": "文化是由一群人类建立的生活方式，从一代传给下一代。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S4"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S5"
+            }
+          ]
+        },
+        {
+          "text": "文化包含有意识和无意识的价值观、观念、态度和符号。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S7"
+            }
+          ]
+        },
+        {
+          "text": "文化在社会制度中表现出来。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S8"
+            }
+          ]
+        },
+        {
+          "text": "文化既包括物理层面（如服装和工具），也包括非物理层面（如宗教、态度、信仰和价值观）。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S9"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S10"
+            }
+          ]
+        },
+        {
+          "text": "霍夫斯泰德将文化定义为“心灵的集体编程”，它区分了一类人群与另一类人群。",
+          "support": [
+            {
+              "evidence_id": "E2",
+              "span_id": "S12"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S13"
+            },
+            {
+              "evidence_id": "E2",
+              "span_id": "S14"
+            }
+          ]
+        },
+        {
+          "text": "霍夫斯坦德跨文化模型最初基于对IBM公司在世界各地72个国家和地区分公司的员工作问卷调查得出，最后选取了40个国家的72215个被试。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S7"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S8"
+            }
+          ]
+        },
+        {
+          "text": "霍夫斯坦德模型初始结论指出各民族在工作相关的价值观念中有四个明显差别维度：权威等级关系、个人与群体关系、不确定状态规避倾向、男性化倾向。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S10"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S11"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S12"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S13"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S14"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S15"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S16"
+            }
+          ]
+        },
+        {
+          "text": "权利距离（Power Distance）是指社会承认的权力在组织机构中不平等分配的范围，也可理解为职工与管理者之间的社会距离。",
+          "support": [
+            {
+              "evidence_id": "E7",
+              "span_id": "S4"
+            },
+            {
+              "evidence_id": "E7",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E7",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E7",
+              "span_id": "S7"
+            },
+            {
+              "evidence_id": "E7",
+              "span_id": "S8"
+            }
+          ]
+        },
+        {
+          "text": "个人主义（Individualism）指社会中个人与群体之间的关系。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S20"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S21"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S22"
+            }
+          ]
+        },
+        {
+          "text": "男性度（Masculinity）指性别角色的期望。",
+          "support": [
+            {
+              "evidence_id": "E1",
+              "span_id": "S25"
+            },
+            {
+              "evidence_id": "E1",
+              "span_id": "S26"
+            }
+          ]
+        },
+        {
+          "text": "不确定性规避（Uncertainty Avoidance）是指一个社会感受到的不确定性和模糊情景的威胁，并试图通过提供职业安全、建立正式规则等手段来避免这些情景的程度。",
+          "support": [
+            {
+              "evidence_id": "E5",
+              "span_id": "S14"
+            },
+            {
+              "evidence_id": "E5",
+              "span_id": "S15"
+            },
+            {
+              "evidence_id": "E5",
+              "span_id": "S16"
+            },
+            {
+              "evidence_id": "E5",
+              "span_id": "S17"
+            }
+          ]
+        },
+        {
+          "text": "长期导向（Long-term Orientation）是后来新增的第五个维度，强调节俭和坚忍不拔；短期导向强调守常、尊重传统和眼前利益。",
+          "support": [
+            {
+              "evidence_id": "E3",
+              "span_id": "S5"
+            },
+            {
+              "evidence_id": "E3",
+              "span_id": "S6"
+            },
+            {
+              "evidence_id": "E3",
+              "span_id": "S10"
+            },
+            {
+              "evidence_id": "E3",
+              "span_id": "S11"
+            },
+            {
+              "evidence_id": "E3",
+              "span_id": "S12"
+            },
+            {
+              "evidence_id": "E3",
+              "span_id": "S13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verdicts": {
+        "C1": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C2": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C3": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C4": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C5": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C6": {
+          "status": "full",
+          "role": "essential"
+        },
+        "C7": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C8": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C9": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C10": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C11": {
+          "status": "full",
+          "role": "direct"
+        },
+        "C12": {
+          "status": "full",
+          "role": "direct"
+        }
+      },
+      "additions": [],
+      "missing": []
+    }
+  ],
+  "seconds": 15.3
+}
