@@ -18,6 +18,7 @@ from backend.public_assets import PUBLIC_KINDS, asset_path
 from backend.storage import DATA, database
 
 FIELDS = ("id", "title", "description", "descriptionFormat", "sortOrder", "featuredOrder")
+LOCAL_ONLY_PROJECT_IDS = {"subway", "spacexpress"}
 MAX_FILE_SIZE = 25 * 1024 * 1024
 
 
@@ -70,7 +71,7 @@ def export_projects(public, examples):
         db.execute("BEGIN")
         for row in db.execute("SELECT id, content FROM projects"):
             project = json.loads(row["content"])
-            if project.get("hidden", False):
+            if row["id"] in LOCAL_ONLY_PROJECT_IDS or project.get("hidden", False):
                 continue
             exported = {field: project[field] for field in FIELDS if field in project}
             assets = list(db.execute("SELECT * FROM assets WHERE project_id = ? ORDER BY rowid", (row["id"],)))

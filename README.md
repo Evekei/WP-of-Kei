@@ -24,7 +24,7 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 
 打开 [本地作品集](http://127.0.0.1:8000)，点击右上角的「管理项目」进入独立管理页，也可以直接打开 [项目管理](http://127.0.0.1:8000/manage)。默认资料、上传文件和运行日志保存在仓库根目录的 `.portfolio-data/`。备份或迁移时先关闭本地后端，再复制该目录。可通过 `PORTFOLIO_DATA_DIR` 指定其他数据目录。
 
-构建前请将「星际快递」案例放在 `examples_test/spacexpress/`。构建脚本读取其中的 `index.html` 和 `previews/campaign-chapter2.png`。后端首次运行时导入两个案例和六个样例作为初始项目。
+本地构建前，将「末班地铁」放在 `examples_test/Subway game/`，将其封面放在 `frontend/public/covers/subway.jpg`，并将「星际快递」放在 `examples_test/spacexpress/`。星际快递需包含 `index.html` 和 `previews/campaign-chapter2.png`。这些游戏文件由 Git 忽略，备份时请另行保存。后端首次运行时导入两个案例和六个样例作为初始项目。
 
 开发时可用 `python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload --reload-dir backend` 启动后端，让 Python 代码变更自动生效。在另一个终端执行 `npm.cmd --prefix frontend run dev`，打开 `http://127.0.0.1:8005`。前端开发和构建预览（`npm.cmd --prefix frontend run preview`）默认使用 8005 端口。Vite 将 `/api` 请求转发到本机 8000 端口。使用上面的普通启动命令时，修改后端代码后需重启服务。提交前运行 `python scripts/check-source-lines.py` 和 `npm --prefix frontend run build`。
 
@@ -58,6 +58,8 @@ python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ## 导出静态 H5
 
 在管理页操作栏勾选「隐藏项目」并保存，该项目及其文件会从后续离线 HTML 导出中排除，项目仍可在本地查看和编辑。取消勾选并保存后，下次导出会重新收录该项目。
+
+「末班地铁」与「星际快递」固定仅供本地使用。静态导出始终排除这两个项目及其游戏和素材。
 
 安装本地后端和前端依赖后，在仓库根目录运行 `python static-release/export.py`。脚本读取当前 SQLite 和素材目录，导出未隐藏的作品及它们当前引用的素材、内置体验和已上传的试用成品。导出时可以关闭 FastAPI。内置体验沿用上述样例构建输入。
 

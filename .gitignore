@@ -1,8 +1,8 @@
 /examples_test/spacexpress/
-/examples_test/Subway game/*
-!/examples_test/Subway game/index.html
-!/examples_test/Subway game/src/
-!/examples_test/Subway game/styles/
+/examples_test/Subway game/
+/examples_test/spacexpress.html
+/examples_test/末班地铁-demo.html
+/frontend/public/covers/subway.jpg
 
 /.portfolio-data/
 /static-release/site/
